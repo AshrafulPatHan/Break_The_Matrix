@@ -1,0 +1,827 @@
+[
+    {
+        "Subject": "পদার্থবিজ্ঞান(20)",
+        "Question": [
+            {
+                "no": 1,
+                "question": "কোন ভেক্টরের ডাইভারজেন্স 2(x+y+z)",
+                "a": "x\\vec{i} + y\\vec{j} + z\\vec{k}",
+                "b": "x^2\\vec{i} + y^2\\vec{j} + z\\vec{k}",
+                "c": "x^2\\vec{i} + y^2\\vec{j} + z^2\\vec{k}",
+                "d": "x\\vec{i} + y^2\\vec{j} + z^2\\vec{k}"
+            },
+            {
+                "no": 2,
+                "question": "4 8 1 ms^{-2}",
+                "a": "60^\\circ",
+                "b": "45^\\circ",
+                "c": "30^\\circ",
+                "d": "0^\\circ"
+            },
+            {
+                "no": 3,
+                "question": "1.0 cms^{-1} 1 cms^{-1}",
+                "a": "1",
+                "b": "2",
+                "c": "3",
+                "d": "4"
+            },
+            {
+                "no": 4,
+                "question": "2 cm ব্যাসার্ধবিশিষ্ট একটি বৃত্তাকার পথে ঘূর্ণায়মান একটি কণার জড়তার ভ্রামক 2 \\text{ gm cm}^2",
+                "a": "2",
+                "b": "4",
+                "c": "1",
+                "d": "0.5"
+            },
+            {
+                "no": 5,
+                "question": "কোন ঘূর্ণায়মান কণার উপর প্রযুক্ত টর্ক 6t",
+                "a": "6t^2",
+                "b": "5t^2",
+                "c": "4t^2",
+                "d": "3t^2"
+            },
+            {
+                "no": 6,
+                "question": "একটি বস্তুকে মুক্তভাবে পড়তে দেওয়া হলো। কিছুক্ষন পর সেটির বেগ 9.8 ms^{-1} 19.6 ms^{-1}",
+                "a": "196",
+                "b": "19.6",
+                "c": "14.7",
+                "d": "9.8"
+            },
+            {
+                "no": 7,
+                "question": "একটি বস্তুর উপর 5.0 1.0 Kgms^{-1}",
+                "a": "1.0",
+                "b": "2.5",
+                "c": "5.0",
+                "d": "10"
+            },
+            {
+                "no": 8,
+                "question": "একটি পরিবাহী রিং-এ চৌম্বক ফ্লাক্স 20s এর ব্যবধান 10 Tm^2",
+                "a": "20",
+                "b": "10",
+                "c": "5",
+                "d": "0.5"
+            },
+            {
+                "no": 9,
+                "question": "একটি তড়িচ্চুম্বকীয় তরঙ্গের চৌম্বক ক্ষেত্রের বিস্তার 4\\times 10^{-6} Vm^{-1}",
+                "a": "2400",
+                "b": "1200",
+                "c": "600",
+                "d": "12"
+            },
+            {
+                "no": 10,
+                "question": "কোন p 0.5 5 \\Omega",
+                "a": "200",
+                "b": "100",
+                "c": "50",
+                "d": "10"
+            },
+            {
+                "no": 11,
+                "question": "\\vec{E} = \\vec{E}_0 \\sin(kx - \\omega t)",
+                "a": "+x",
+                "b": "+z",
+                "c": "-x",
+                "d": "-z"
+            },
+            {
+                "no": 12,
+                "question": "একটি সরল দোলক এক প্রান্ত থেকে অন্য প্রান্তে যেতে সময় 2\\pi",
+                "a": "19.2",
+                "b": "29.2",
+                "c": "39.2",
+                "d": "49.2"
+            },
+            {
+                "no": 13,
+                "question": "6\\times 10^{6} \\frac{6}{6.5} 10^{3} Kgm^2s^{-1} = 6\\times 10^{24}",
+                "a": "6\\times 10^{14}",
+                "b": "36\\times 10^{14}",
+                "c": "6\\times 10^{12}",
+                "d": "6\\times 10^{10}"
+            },
+            {
+                "no": 14,
+                "question": "স্থিতাবস্থা থেকে যাত্রা করে একটি বস্তু প্রথম 2 4 5",
+                "a": "1",
+                "b": "2",
+                "c": "3",
+                "d": "4"
+            },
+            {
+                "no": 15,
+                "question": "30^{\\circ} \\text{ms}^{-1}",
+                "a": "4.9",
+                "b": "9.8",
+                "c": "19.6",
+                "d": "29.4"
+            },
+            {
+                "no": 16,
+                "question": "100 20 9.8 100 watt",
+                "a": "50",
+                "b": "100",
+                "c": "150",
+                "d": "200"
+            },
+            {
+                "no": 17,
+                "question": "1 2 2 -1",
+                "a": "9\\times 10^{9}",
+                "b": "10\\times 10^{8}",
+                "c": "9\\times 10^{8}",
+                "d": "7\\times 10^{9}"
+            },
+            {
+                "no": 18,
+                "question": "একটি হাইড্রোজেন পরমাণুতে ইলেকট্রনের সর্বনিম্ন ব্যাসার্ধ কত A^\\circ",
+                "a": "0.51",
+                "b": "0.53",
+                "c": "0.55",
+                "d": "0.57"
+            },
+            {
+                "no": 19,
+                "question": "আপেক্ষিক রোধের SI Unit কোনটি?",
+                "a": "ওহম",
+                "b": "মিটার",
+                "c": "ওহম-মিটার",
+                "d": ")ওহম/মিটার"
+            },
+            {
+                "no": 20,
+                "question": "+5 \\vec{B} 2 ms^{-1}",
+                "a": "10 N",
+                "b": "5 N",
+                "c": "2 N",
+                "d": "0 N"
+            }
+        ]
+    },
+    {
+        "Subject": "রসায়ন(20)",
+        "Question": [
+            {
+                "no": 1,
+                "question": "নির্দিষ্ট কক্ষপথ বা শক্তিস্তরে আবর্তনরত ইলেকট্রনের কৌণিক ভরবেগ (mvr)",
+                "a": "(\\frac{nh}{2\\pi})",
+                "b": "(\\frac{h}{2\\pi})",
+                "c": "(\\frac{nh}{2\\pi r})",
+                "d": "(\\frac{nh}{2\\pi r})"
+            },
+            {
+                "no": 2,
+                "question": "MSDS এর পূর্ণ নাম কোনটি?",
+                "a": "Mass Safety Data Sheet",
+                "b": "Material Security Data Sheet",
+                "c": "Material Safety Data Sheet",
+                "d": "Master Security Data Sheet"
+            },
+            {
+                "no": 3,
+                "question": "25\\text{ °C} M(OH)_2 (K_{sp} = 5 \\times 10^{-16})) pH",
+                "a": "3",
+                "b": "5",
+                "c": "7",
+                "d": "9"
+            },
+            {
+                "no": 4,
+                "question": "একটি 1\\text{ L} 1 \\times 10^{-2}\\text{ mol}",
+                "a": "35.5\\text{ ppm}",
+                "b": "3.55\\text{ ppm}",
+                "c": "355\\text{ ppm}",
+                "d": "0.35\\text{ ppm}"
+            },
+            {
+                "no": 5,
+                "question": "ইথেন, ইথিন, ইথাইনাল এবং ইথাইনের কার্বন পরমাণুর সংকরাকরণ যথাক্রমে-",
+                "a": "sp^3, sp, sp^2, sp^2",
+                "b": "sp^2, sp^2, sp^3, sp",
+                "c": "sp^3, sp^2, sp^3, sp",
+                "d": "sp^2, sp^3, sp, sp^2"
+            },
+            {
+                "no": 6,
+                "question": "sp^2, sp^3 sp^3d",
+                "a": "সমতলীয় ত্রিভুজাকার, চতুস্তলকীয় ও ত্রিকোণাকার পিরমিড",
+                "b": "চতুস্তলকীয়, ত্রিভুজাকার ও পঞ্চভুজীয়",
+                "c": "ত্রিকোণাকার, চতুস্তলকীয় ও অষ্টতলকীয়",
+                "d": "ত্রিকোণাকার, ত্রিভুজাকার ও পঞ্চভুজীয়"
+            },
+            {
+                "no": 7,
+                "question": "0.005\\text{ M} Ba(OH)_2 pH",
+                "a": "2",
+                "b": "2.3",
+                "c": "11.7",
+                "d": "12"
+            },
+            {
+                "no": 8,
+                "question": "3^\\circ",
+                "a": "অ্যাসিটোন",
+                "b": "অ্যাসিডালডিহাইড",
+                "c": "ফরমালডিহাইড",
+                "d": "প্রোপান্যাল"
+            },
+            {
+                "no": 9,
+                "question": "Mg/Mg^{2+} || Zn^{2+}/Zn E^\\circ = +1.61\\text{ V} Zn^{2+} \\to Zn -0.76\\text{ V} Mg^{2+} \\to Mg",
+                "a": "-2.37\\text{ V}",
+                "b": "+2.37\\text{ V}",
+                "c": "-0.85\\text{ V}",
+                "d": "+0.85\\text{ V}"
+            },
+            {
+                "no": 10,
+                "question": "আবদ্ধ পাত্রে গ্যাসীয় বিক্রিয়া A(g) + 2B(g) \\rightleftharpoons C(g) \\Delta H = -100\\text{ kJ}",
+                "a": "চাপ বাড়ালে উৎপাদ বৃদ্ধি পায়",
+                "b": "চাপ বাড়ালে উৎপাদ হ্রাস পায়",
+                "c": "বিক্রিয়কের পরিমাণ বাড়ালে উৎপাদ বৃদ্ধি পায়",
+                "d": "তাপমাত্রা কমালে উৎপাদ বৃদ্ধি পায়"
+            },
+            {
+                "no": 11,
+                "question": "1.117\\text{ গ্রাম} 50\\% H_2SO_4 100\\text{ mL } KMnO_4 KMnO_4",
+                "a": "0.20\\text{ M}",
+                "b": "0.02\\text{ M}",
+                "c": "0.01\\text{ M}",
+                "d": "0.03\\text{ M}"
+            },
+            {
+                "no": 12,
+                "question": "-COOH, -CN, -OCH_3 -NH_2",
+                "a": "মেটা, মেটা, অর্থো- প্যারা, অর্থো- প্যারা",
+                "b": "অর্থো- প্যারা, মেটা, অর্থো- প্যারা, মেটা",
+                "c": "মেটা, অর্থো- প্যারা, অর্থো- প্যারা, মেটা",
+                "d": "অর্থো- প্যারা, অর্থো- প্যারা, মেটা, মেটা"
+            },
+            {
+                "no": 13,
+                "question": "কোন্ যৌগটি হ্যালোফরম বিক্রিয়া দেয় না?",
+                "a": "CH_3CH_2OH",
+                "b": "CH_3COCH_3",
+                "c": "CH_3CH(OH)CH_3",
+                "d": "CH_3CONH_2"
+            },
+            {
+                "no": 14,
+                "question": "NH_3 PCl_3",
+                "a": "109.5^\\circ 120^\\circ",
+                "b": "107^\\circ 100^\\circ",
+                "c": "109.5^\\circ 100^\\circ",
+                "d": "107^\\circ 120^\\circ"
+            },
+            {
+                "no": 15,
+                "question": "B_2O_3",
+                "a": "HBO_3",
+                "b": "H_2BO_3",
+                "c": "H_3BO_3",
+                "d": "HBO_2"
+            },
+            {
+                "no": 16,
+                "question": "কোন্ অক্সাইডগুলো উভধর্মী?",
+                "a": "PbO, SnO_2, SiO_2",
+                "b": "SiO_2, SnO_2, Al_2O_3",
+                "c": "Al_2O_3, PbO, SnO_2",
+                "d": "Al_2O_3, PbO, SiO_2"
+            },
+            {
+                "no": 17,
+                "question": "SN_2",
+                "a": "RX 1^\\circ RX > 3^\\circ RX",
+                "b": "অস্থায়ী জটিল গঠন হবে",
+                "c": "2^\\circ RX SN_1 SN_2",
+                "d": "দুর্বল নিউক্লিওফাইল গতি নিয়ন্ত্রণ করে"
+            },
+            {
+                "no": 18,
+                "question": "\\mathrm{CH_3CH_2CH_2COONa + NaOH \\xrightarrow{CaO,\\ \\Delta}}",
+                "a": "ইথেন",
+                "b": "প্রোপেন",
+                "c": "বিউটেন",
+                "d": "2"
+            },
+            {
+                "no": 19,
+                "question": "0.25 M ঘনমাত্রার 480 mL NaOH দ্রবণকে প্রশমিত করতে 36.5% (w/w) ভরের 1.20 g/mL ঘনত্বের HCl দ্রবণের কত mL প্রয়োজন?",
+                "a": "100",
+                "b": "50",
+                "c": "20",
+                "d": "10"
+            },
+            {
+                "no": 20,
+                "question": "37^\\circ\\text{C} C_{12}H_{22}O_{11} + H_2O \\xrightarrow{\\text{এনজাইম}} C_6H_{12}O_6 + C_6H_{12}O_6",
+                "a": "জাইমেস",
+                "b": "ইনভারটেস",
+                "c": "মাইকোডার্মা",
+                "d": "মাল্টেস"
+            }
+        ]
+    },
+    {
+        "Subject": "গণিত(20)",
+        "Question": [
+            {
+                "no": 1,
+                "question": "3 × 3 ক্রমের ম্যাট্রিক্স A এর জন্য Trace( AA^{-1}",
+                "a": "3",
+                "b": "2",
+                "c": "1",
+                "d": "0"
+            },
+            {
+                "no": 2,
+                "question": "y = |\\sin x| x |x| = \\pi",
+                "a": "1",
+                "b": "2",
+                "c": "3",
+                "d": "4"
+            },
+            {
+                "no": 3,
+                "question": "[ -\\pi y = \\sin 2x + \\cos 2x",
+                "a": "\\sqrt{3}",
+                "b": "\\frac{2}{\\sqrt{3}}",
+                "c": "\\frac{1}{\\sqrt{2}}",
+                "d": "\\sqrt{2}"
+            },
+            {
+                "no": 4,
+                "question": "a-এর কোন মানের জন্য 3x - 4y + 2 = 0 6x - Ay - 7 = 0",
+                "a": "8",
+                "b": "6",
+                "c": "4",
+                "d": "2"
+            },
+            {
+                "no": 5,
+                "question": "\\lim_{a \\to 0} \\frac{2}{\\sqrt{2+\\sqrt{2+2 \\cos 4a}}}",
+                "a": "-1",
+                "b": "1",
+                "c": "0",
+                "d": "\\infty"
+            },
+            {
+                "no": 6,
+                "question": "\\int_{\\sqrt{2}}^{x} \\frac{dx}{x\\sqrt{x^2-1}} = \\frac{\\pi}{2} x=?",
+                "a": "\\sqrt{2}",
+                "b": "2",
+                "c": "2\\sqrt{3}",
+                "d": "None"
+            },
+            {
+                "no": 7,
+                "question": "x, y অক্ষদ্বয়কে 4 একক সমদূরত্বে ছেদকারী মূলবিন্দুগামী বৃত্তের বৃহত্তম ব্যাস দৈর্ঘ্য কত?",
+                "a": "4",
+                "b": "4\\sqrt{2}",
+                "c": "2\\sqrt{2}",
+                "d": "2"
+            },
+            {
+                "no": 8,
+                "question": "p, q এর কোন মানের জন্য (x-2)(x-p) + (x-p)(x-q) + (x-q)(x-2) = 0",
+                "a": "p=1, q=1",
+                "b": "p=2, q=1",
+                "c": "p=1, q=2",
+                "d": "p=2, q=2"
+            },
+            {
+                "no": 9,
+                "question": "\\int_{-1}^{1} (x + |x|) \\, dx = ?",
+                "a": "2",
+                "b": "1",
+                "c": "0",
+                "d": "-1"
+            },
+            {
+                "no": 10,
+                "question": "(x, y) বিন্দুতে (y-3)^2 = 8(x-4)",
+                "a": "x+4",
+                "b": "x-4",
+                "c": "x+2",
+                "d": "x-2"
+            },
+            {
+                "no": 11,
+                "question": "\\left|\\left(i-\\frac{1}{i}\\right)^3\\right|=?",
+                "a": "2",
+                "b": "4",
+                "c": "8",
+                "d": "16"
+            },
+            {
+                "no": 12,
+                "question": "2\\sin^{-1} x - \\cos^{-1} x = \\frac{\\pi}{2}",
+                "a": "\\frac{2}{\\sqrt{3}}",
+                "b": "\\frac{\\sqrt{3}}{2}",
+                "c": "\\frac{1}{\\sqrt{2}}",
+                "d": "\\sqrt{2}"
+            },
+            {
+                "no": 13,
+                "question": "কোন শর্তে (k-2)bx - ay = 0 \\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1",
+                "a": "k=3",
+                "b": "k=4",
+                "c": "k=5",
+                "d": "k=6"
+            },
+            {
+                "no": 14,
+                "question": "\\frac{x^2}{3} - \\frac{y^2}{4} = 1",
+                "a": "(\\frac{2}{\\cos\\theta}, \\frac{\\sqrt{3}}{\\cot\\theta})",
+                "b": "(\\frac{\\sqrt{3}}{\\cos\\theta}, \\frac{2}{\\cot\\theta})",
+                "c": "(\\frac{2}{\\cos\\theta}, \\frac{\\sqrt{3}}{\\cot\\theta})",
+                "d": "(\\frac{\\sqrt{2}}{\\cos\\theta}, \\frac{\\sqrt{3}}{\\cot\\theta})"
+            },
+            {
+                "no": 15,
+                "question": "\\sin 3x = \\frac{1}{2}",
+                "a": "\\frac{1}{3} n\\pi + (-1)^n \\frac{\\pi}{18}",
+                "b": "\\frac{1}{3} n\\pi - (-1)^{2n} \\frac{\\pi}{18}",
+                "c": "\\frac{1}{3} n\\pi - (-1)^n \\frac{\\pi n}{18}",
+                "d": "\\frac{1}{3} n\\pi - (-1)^{2n} \\frac{\\pi n}{18}"
+            },
+            {
+                "no": 16,
+                "question": "(1,2) বিন্দু থেকে আগত একটি আলোক রশ্মি x-অক্ষের উপর A বিন্দুতে প্রতিফলিত হয় (5,3) বিন্দু দিয়ে যায়। A বিন্দুর স্থানাঙ্ক কোনটি?",
+                "a": "(2.6,0)",
+                "b": "(3.2,0)",
+                "c": "(2.8,0)",
+                "d": "(1.6,0)"
+            },
+            {
+                "no": 17,
+                "question": "x^2 + 4y^2 - 2x - 16y + 14 = 0",
+                "a": "(1,-1)",
+                "b": "(-1,-1)",
+                "c": "(1,2)",
+                "d": "(-1,2)"
+            },
+            {
+                "no": 18,
+                "question": "কোন বিন্দুতে P এবং \\frac{P}{2}",
+                "a": "16",
+                "b": "12",
+                "c": "8",
+                "d": "6"
+            },
+            {
+                "no": 19,
+                "question": "\\frac{\\mathrm{d}}{\\mathrm{dx}} \\left( \\log_{2} x^x \\log_{x} 2 \\right) = ?",
+                "a": "0",
+                "b": "1",
+                "c": "\\frac{1}{2}",
+                "d": "\\infty"
+            },
+            {
+                "no": 20,
+                "question": "ভূমি হতে কত আদিবেগে একটি বস্তু উলম্বভাবে উপরের দিকে নিক্ষেপ করলে উহা সর্বোচ্চ \\frac{9}{2g}",
+                "a": "9 m/s",
+                "b": "6 m/s",
+                "c": "3 m/s",
+                "d": "1 m/s"
+            }
+        ]
+    },
+    {
+        "Subject": "জীববিজ্ঞান(20)",
+        "Question": [
+            {
+                "no": 1,
+                "question": "আলোকরশ্মির কত ন্যানোমিটার তরঙ্গ দৈর্ঘ্যে সালোকসংশ্লেষণ সবচেয়ে বেশী ঘটে?",
+                "a": "625-750",
+                "b": "590-625",
+                "c": "430-450",
+                "d": "565-590"
+            },
+            {
+                "no": 2,
+                "question": "মানবদেহের সারা শরীর লোমে আবৃত থাকে কোন রোগের কারণে?",
+                "a": "Haemophilia",
+                "b": "Hypertrichosis",
+                "c": "Congenital Ichthyosis",
+                "d": "Brachyphalangy"
+            },
+            {
+                "no": 3,
+                "question": "ঘাসফড়িং এর দৈহিক বৃদ্ধির জন্য বারবার খোলস পাল্টানোর প্রক্রিয়াকে কী বলে?",
+                "a": "Ecdyson",
+                "b": "Instar",
+                "c": "Molting",
+                "d": "Metamorphosis"
+            },
+            {
+                "no": 4,
+                "question": "Hydra-র মেসোগ্লিয়ার পুরুত্ব প্রায় কত ন্যানোমিটার?",
+                "a": "50",
+                "b": "100",
+                "c": "150",
+                "d": "200"
+            },
+            {
+                "no": 5,
+                "question": "মাইক্রোনিউট্রিয়েন্টের যুগল কোনটি?",
+                "a": "Na, K",
+                "b": "Ca, Mg",
+                "c": "Fe, Zn",
+                "d": "Mo, K"
+            },
+            {
+                "no": 6,
+                "question": "কোন্ দ্রবণে কোষের প্লাজমোলাইসিস ঘটে?",
+                "a": "Hypertonic",
+                "b": "Hypotonic",
+                "c": "Isotonic",
+                "d": "Isosmotic"
+            },
+            {
+                "no": 7,
+                "question": "মানবদেহে ইনসুলিন উৎপাদনকারী জিনের অবস্থান কত নম্বর ক্রোমোসোমে?",
+                "a": "5",
+                "b": "11",
+                "c": "22",
+                "d": "23"
+            },
+            {
+                "no": 8,
+                "question": "80S রাইবোজোমের অধিকারী হলো-",
+                "a": "Bacillus",
+                "b": "Pseudomonas",
+                "c": "Aspergillus",
+                "d": "Streptomyces"
+            },
+            {
+                "no": 9,
+                "question": "সবাত শ্বসনে গ্লুকোজ থেকে পাইরুভেট তৈরিতে কতটি এনজাইম প্রয়োজন?",
+                "a": "7",
+                "b": "8",
+                "c": "9",
+                "d": "10"
+            },
+            {
+                "no": 10,
+                "question": "করোনা ভাইরাসের নিউক্লিয়িক অ্যাসিডের প্রকৃতি হলো",
+                "a": "ssDNA",
+                "b": "dsDNA",
+                "c": "ssRNA",
+                "d": "dsRNA"
+            },
+            {
+                "no": 11,
+                "question": "কোন্ পিরিয়ডকে মাছের যুগ বলা হয়?",
+                "a": "Cretaceous",
+                "b": "Jurassic",
+                "c": "Permian",
+                "d": "Silurian"
+            },
+            {
+                "no": 12,
+                "question": "সংক্রমণ থেকে সেরে ওঠার পর অর্জিত রোগ প্রতিরোধ ক্ষমতা কী নামে পরিচিত?",
+                "a": "Passive immunity",
+                "b": "Innate immunity",
+                "c": "Adaptive immunity",
+                "d": "Artificial immunity"
+            },
+            {
+                "no": 13,
+                "question": "রক্তে অ্যান্টিজেন ও অ্যান্টিবডির বিক্রিয়ার মাধ্যমে অণুজীবের নিষ্ক্রিয় হওয়ার পদ্ধতিকে কী বলে?",
+                "a": "Lysis",
+                "b": "Opsonization",
+                "c": "Inflammation",
+                "d": "Agglutination"
+            },
+            {
+                "no": 14,
+                "question": "জীবকোষে সর্বাপেক্ষা বড় অণুর ধরন কী?",
+                "a": "Nucleic acid",
+                "b": "Protein",
+                "c": "Carbohydrate",
+                "d": "Fatty acid"
+            },
+            {
+                "no": 15,
+                "question": "Mucoprotein পাওয়া যায় কোনটিতে?",
+                "a": "Escherichia",
+                "b": "Aspergillus",
+                "c": "Spirogyra",
+                "d": "Archaea"
+            },
+            {
+                "no": 16,
+                "question": "Integral protein কোনটির গঠন উপাদান?",
+                "a": "Cell wall",
+                "b": "Cell membrane",
+                "c": "Flagella",
+                "d": "Pili"
+            },
+            {
+                "no": 17,
+                "question": "ধান, গম ও পাটের ক্রোমোসোম সংখ্যা যথাক্রমে-",
+                "a": "14, 24, 42",
+                "b": "24, 14, 42",
+                "c": "42, 24, 14",
+                "d": "24, 42, 14"
+            },
+            {
+                "no": 18,
+                "question": "DNA ও RNA-স্থিত পেন্টোজের পার্থক্য নির্ধারণকারী কার্বনের অবস্থান হলো-",
+                "a": "1",
+                "b": "2",
+                "c": "3",
+                "d": "4"
+            },
+            {
+                "no": 19,
+                "question": "উদ্ভিদের বিভাজনক্ষম যে কোনো সজীব অঙ্গ থেকে পূর্ণাঙ্গ উদ্ভিদ সৃষ্টির ক্ষমতাকে বলে-",
+                "a": "Regeneration",
+                "b": "Micropropagation",
+                "c": "Hybridization",
+                "d": "Totipotentiality"
+            },
+            {
+                "no": 20,
+                "question": "কতগুলো থাইলাকয়েড একসাথে একটার উপর আরেকটি সজ্জিত হয়ে গঠিত কুণ্ডকে কী বলে?",
+                "a": "Grana",
+                "b": "Stroma",
+                "c": "Stroma lamellae",
+                "d": "Lamellae"
+            }
+        ]
+    },
+    {
+        "Subject": "English(17)",
+        "Question": [
+            {
+                "no": 1,
+                "question": "Which phrase best completes the sentence: \"I love to ______ with my friends on weekends\"?",
+                "a": "help up",
+                "b": "hang out",
+                "c": "look after",
+                "d": "put into"
+            },
+            {
+                "no": 2,
+                "question": "Which pair of words is the opposite in meaning?",
+                "a": "Vivid: Vague",
+                "b": "Happy: Joyful",
+                "c": "Transparent: Clear",
+                "d": "Frightening: Terrifying"
+            },
+            {
+                "no": 3,
+                "question": "Which pair of words has similar meanings?",
+                "a": "Quiet: Loud",
+                "b": "Honest: Deceptive",
+                "c": "Generous: Selfish",
+                "d": "Vicious: Cruel"
+            },
+            {
+                "no": 4,
+                "question": "In the text, \"Just got my new phone today! The camera quality is pretty cool, can't wait to try it out!\", what does the phrase \"pretty cool\" mean?",
+                "a": "Very cold or chilly in temperature",
+                "b": "Very boring or uninteresting",
+                "c": "Very impressive",
+                "d": "Very strict or disciplined"
+            },
+            {
+                "no": 5,
+                "question": "What does the phrase \"call off\" mean?",
+                "a": "To start something",
+                "b": "To cancel something",
+                "c": "To organize something",
+                "d": "To invite someone"
+            },
+            {
+                "no": 6,
+                "question": "Which part is the subordinate clause in the sentence \"Say no to bullying because it hurts everyone involved\"?",
+                "a": "Say no to bullying",
+                "b": "Say no",
+                "c": "It hurts everyone involved",
+                "d": "because it hurts everyone involved"
+            },
+            {
+                "no": 7,
+                "question": "Which one is the most similar in meaning to \"etiquette\"?",
+                "a": "Proper behavior",
+                "b": "Ignorance",
+                "c": "Impoliteness",
+                "d": "Composure"
+            },
+            {
+                "no": 8,
+                "question": "What type of verb is \"sang\" in the sentence: \"I sang my heart out at karaoke last night-such a great time with friends.\"?",
+                "a": "Regular Verb",
+                "b": "Modal Verb",
+                "c": "Phrasal Verb",
+                "d": "Irregular Verb"
+            },
+            {
+                "no": 9,
+                "question": "Identify the tense used in the sentence: \"In social media, I have been facing a few problems since the beginning.\"",
+                "a": "Present Simple",
+                "b": "Present Continuous",
+                "c": "Present Perfect Continuous",
+                "d": "Present Perfect"
+            },
+            {
+                "no": 10,
+                "question": "Which one is the most nearly opposite in meaning to the word \"conquer\"?",
+                "a": "Overcome",
+                "b": "Prevail",
+                "c": "Surrender",
+                "d": "Triumph"
+            },
+            {
+                "no": 11,
+                "question": "Choose the sentence with correct tag question.",
+                "a": "You did not attend the program yesterday, did you?",
+                "b": "He works hard, does he?",
+                "c": "He is a patriot, does he?",
+                "d": "He did not commit the crime, didn't he?"
+            },
+            {
+                "no": 12,
+                "question": "Identify the correct compound sentence.",
+                "a": "The villagers are low-income and hardworking.",
+                "b": "The villagers are mostly low-income, but they are hardworking people.",
+                "c": "Because the villagers are mostly low-income, they are hardworking people.",
+                "d": "Although the villagers are mostly low-income, they are hardworking people."
+            },
+            {
+                "no": 13,
+                "question": "Fill in the blank with the correct preposition: \"Education ____ definition is progressive and liberal, teaching us to respect human diversity.\"",
+                "a": "since",
+                "b": "off",
+                "c": "during",
+                "d": "by"
+            },
+            {
+                "no": 14,
+                "question": "Select the correct phrasal verb for the sentence: \"Afterwards, the Gen Z anti-quota movement ______ the anti-fascist movement, where every citizen found themselves as a stakeholder.\"",
+                "a": "turned for",
+                "b": "turned by",
+                "c": "turned to",
+                "d": "turned on"
+            },
+            {
+                "no": 15,
+                "question": "Identify the sentence that meaningfully combines the two sentences: Sentence 1: \"This website contains malware.\"; Sentence 2: \"The users should proceed with caution.\"",
+                "a": "The users should browse the website with caution because it contains malware.",
+                "b": "The users should browse the website with caution containing malware.",
+                "c": "The users should browse the website with caution because of contains malware.",
+                "d": "The users should browse the website with caution because containing malware."
+            },
+            {
+                "no": 16,
+                "question": "Choose the phrasal verb that correctly completes the sentence: \"I wanted mountain air to ______ the malaria.\"",
+                "a": "blow in",
+                "b": "blow out",
+                "c": "blow upon",
+                "d": "blow of"
+            },
+            {
+                "no": 17,
+                "question": "Please read the following paragraph and answer the questions:Bangladesh has a proud history of struggling for freedom. After gaining independence in 1971 through a nine-month war, the people of Bangladesh have continued to fight for their rights. The student-led uprising in July 2024 marked a historic moment in the nation's struggle for justice and freedom. People from all communities protested against discrimination, forced disappearances, vote rigging, and the loss of basic human and political rights under the tyrannical rule of the former prime minister. During the July Revolution, young people played a leading role, demonstrating that the spirit of standing up for justice is stronger than ever. The active participation of Gen Z in the student-led protests was the key factor in forcing the autocratic prime minister to resign and leave the country in August 2024. — 1. Which statement is supported by the paragraph?",
+                "a": "The July Revolution was largely driven by older generations.",
+                "b": "The passion for justice and freedom is stronger than ever.",
+                "c": "Young people were not significantly involved in the revolution.",
+                "d": "The spirit of standing up for justice is weaker than ever."
+            },
+            {
+                "no": 17,
+                "question": "Please read the following paragraph and answer the questions:Bangladesh has a proud history of struggling for freedom. After gaining independence in 1971 through a nine-month war, the people of Bangladesh have continued to fight for their rights. The student-led uprising in July 2024 marked a historic moment in the nation's struggle for justice and freedom. People from all communities protested against discrimination, forced disappearances, vote rigging, and the loss of basic human and political rights under the tyrannical rule of the former prime minister. During the July Revolution, young people played a leading role, demonstrating that the spirit of standing up for justice is stronger than ever. The active participation of Gen Z in the student-led protests was the key factor in forcing the autocratic prime minister to resign and leave the country in August 2024. — 2. Choose the meaning of \"tyrannical\" that is closest to the meaning in the paragraph.",
+                "a": "Benevolent",
+                "b": "Generous",
+                "c": "Compassionate",
+                "d": "Oppressive"
+            },
+            {
+                "no": 17,
+                "question": "Please read the following paragraph and answer the questions:Bangladesh has a proud history of struggling for freedom. After gaining independence in 1971 through a nine-month war, the people of Bangladesh have continued to fight for their rights. The student-led uprising in July 2024 marked a historic moment in the nation's struggle for justice and freedom. People from all communities protested against discrimination, forced disappearances, vote rigging, and the loss of basic human and political rights under the tyrannical rule of the former prime minister. During the July Revolution, young people played a leading role, demonstrating that the spirit of standing up for justice is stronger than ever. The active participation of Gen Z in the student-led protests was the key factor in forcing the autocratic prime minister to resign and leave the country in August 2024. — 3. What is the synonym for the term \"vote rigging\"?",
+                "a": "Electoral fraud",
+                "b": "Fair voting",
+                "c": "Public participation",
+                "d": "Transparent election"
+            },
+            {
+                "no": 17,
+                "question": "Please read the following paragraph and answer the questions:Bangladesh has a proud history of struggling for freedom. After gaining independence in 1971 through a nine-month war, the people of Bangladesh have continued to fight for their rights. The student-led uprising in July 2024 marked a historic moment in the nation's struggle for justice and freedom. People from all communities protested against discrimination, forced disappearances, vote rigging, and the loss of basic human and political rights under the tyrannical rule of the former prime minister. During the July Revolution, young people played a leading role, demonstrating that the spirit of standing up for justice is stronger than ever. The active participation of Gen Z in the student-led protests was the key factor in forcing the autocratic prime minister to resign and leave the country in August 2024. — 4. The phrase \"forced disappearance\" in the paragraph refers to:",
+                "a": "Secret abduction",
+                "b": "Self-destruction",
+                "c": "Self-realization",
+                "d": "Escaping"
+            }
+        ]
+    }
+]

@@ -1,0 +1,827 @@
+[
+    {
+        "Subject": "পদার্থ বিজ্ঞান (Physics)(20)",
+        "Question": [
+            {
+                "no": 1,
+                "question": "বাইনারি সংখ্যা (101001)2",
+                "a": "(21)10",
+                "b": "(27)10",
+                "c": "(41)10",
+                "d": "(25)10"
+            },
+            {
+                "no": 2,
+                "question": "কোন চৌম্বক ক্ষেত্র \\vec{B} \\vec{v} q dW dW",
+                "a": "q(\\vec{v} \\times \\vec{B}) \\cdot \\vec{v}dt",
+                "b": "q(\\vec{v} \\times \\vec{B}) \\times \\vec{B}dt",
+                "c": "q(\\vec{v} \\cdot \\vec{B})\\vec{v}dt",
+                "d": "q(\\vec{v} \\cdot \\vec{B})\\vec{B}dt"
+            },
+            {
+                "no": 3,
+                "question": "পৃথিবী পৃষ্ঠে একটি ড্রোনের দৈর্ঘ্য 1.0 m.যখন এটি আকাশে উড়ছিল তখন পৃথিবীতে অবস্থিত একজন পর্যবেক্ষক এর দৈর্ঘ্য 0.99 m নির্ণয় করলো। ড্রোনের বেগ কত?",
+                "a": "2.23 × 107",
+                "b": "3.30 × 107",
+                "c": "4.23 × 107",
+                "d": "4.45 × 107"
+            },
+            {
+                "no": 4,
+                "question": "একটি বিদ্যুৎ সরবরাহ লাইনে 40 A তড়িৎ প্রবাহিত হলে, সরবরাহ লাইনের 1.0 m নিচে চৌম্বক ক্ষেত্রের মান কত?",
+                "a": "10-5",
+                "b": "8 x 10-6",
+                "c": "4 x 10-5",
+                "d": "1.5 × 10-4"
+            },
+            {
+                "no": 5,
+                "question": "20 \\Omega",
+                "a": "320 \\Omega",
+                "b": "240 \\Omega",
+                "c": "120 \\Omega",
+                "d": "480 \\Omega"
+            },
+            {
+                "no": 6,
+                "question": "একটি তরঙ্গে দুটি কণা 0.159 m ব্যবধানে অবস্থিত। কণা দুটির দশা পার্থক্য 1.85 rad. তরঙ্গ উৎসের কম্পাংক 512 Hz হলে, তরঙ্গের বেগ কত ms-",
+                "a": "138.24",
+                "b": "136.24",
+                "c": "276.48",
+                "d": "452.96"
+            },
+            {
+                "no": 7,
+                "question": "দুটি সরল দোলকের দৈর্ঘ্য যথাক্রমে L ও 3L দ্বিতীয় দোলকের দোলনকাল 3s হলে, প্রথম দোলকের দোলনকাল কত s?",
+                "a": "√3",
+                "b": "3",
+                "c": "√2",
+                "d": "2"
+            },
+            {
+                "no": 8,
+                "question": "40 kg ভরের কোন বস্তুর উপর 500 N বল 5 s ক্রিয়া করে। বস্তুটির ভরবেগের পরিবর্তন কত kgms-",
+                "a": "2.5 × 104",
+                "b": "2.5 × 103",
+                "c": "5× 102",
+                "d": "6.25 x 103"
+            },
+            {
+                "no": 9,
+                "question": "একজন লোক 96.04 ms-",
+                "a": "470.6 m",
+                "b": "235.3 m",
+                "c": "941.0 m",
+                "d": "1002.0 m"
+            },
+            {
+                "no": 10,
+                "question": "যদি একটি গ্রহের কক্ষপথ উপবৃত্ত হয় এবং ফোকাস থেকে এর দূরত্ব r হয়, তবে গ্রহটির ক্ষেত্রিয় দ্রুতি কোনটি? (গ্রহটি dt সময়ে d \\theta",
+                "a": "\\frac{1}{4} r^{2} \\frac{d \\theta}{d t}",
+                "b": "r^{2} \\frac{d \\theta}{d t}",
+                "c": "\\frac{1}{2} r^{2} \\frac{d \\theta}{d t}",
+                "d": "\\frac{1}{2} r^{2} \\left( \\frac{d \\theta}{d t} \\right)^{2}"
+            },
+            {
+                "no": 11,
+                "question": "একটি 9 × 1045",
+                "a": "1.334x 1019",
+                "b": "2.68x 1020",
+                "c": "1.34x 1020",
+                "d": "3.34x 1016"
+            },
+            {
+                "no": 12,
+                "question": "কোনো ধাতুর আলোক তড়িৎ কার্যঅপেক্ষক 2.0 eV। আপতিত ফোটনের তরঙ্গদৈর্ঘ্য 4000 Å হলে, নির্গত ইলেকট্রনের সর্বোচ্চ গতিশক্তি কত eV?",
+                "a": "1.4",
+                "b": "1.2",
+                "c": "1.1",
+                "d": "1.3"
+            },
+            {
+                "no": 13,
+                "question": "20 cm ফোকাস দূরত্ব বিশিষ্ট উত্তল লেন্স থেকে সামনে কত দূরে একটি বস্তু স্থাপন করলে বাস্তব বিম্বের আকার বস্তুর আকারের চার গুণ হবে?",
+                "a": "15 cm",
+                "b": "20 cm",
+                "c": "25 cm",
+                "d": "30 cm"
+            },
+            {
+                "no": 14,
+                "question": "10 পাক বিশিষ্ট একটি তার কুন্ডলীকে 0.1 সেকেন্ডে কোন চৌম্বক ক্ষেত্রের এক স্থান থেকে অন্য স্থানে নেয়া হলে, চৌম্বক ফ্লাক্সের পরিবর্তন হয় 10-4",
+                "a": "3.0 V",
+                "b": "0.01 V",
+                "c": "1.0 V",
+                "d": "0.02 V"
+            },
+            {
+                "no": 15,
+                "question": "কোন স্থানে একই সময়ে একটি তড়িৎ ক্ষেত্র \\vec{E} \\vec{B} \\vec{v} q",
+                "a": "q(\\vec{E} + \\vec{v} \\cdot \\vec{B})",
+                "b": "q(\\vec{B} + \\vec{E} \\cdot \\vec{v})",
+                "c": "q(\\vec{E} + \\vec{v} \\times \\vec{B})",
+                "d": "q(\\vec{B} + \\vec{v} \\times \\vec{E})"
+            },
+            {
+                "no": 16,
+                "question": "কোন তড়িৎ ক্ষেত্রের একটি বিন্দুতে তড়িৎ বিভব V = x - y + 2z হলে, ঐ বিন্দুতে তড়িৎ প্রাবল্য কত?",
+                "a": "-(\\hat{i}-\\hat{j}+2\\hat{k})",
+                "b": "-(x\\hat{i}+y\\hat{j}+z\\hat{k})",
+                "c": "-(\\hat{i}+\\hat{j}+\\hat{k})",
+                "d": "-(1+x+z)"
+            },
+            {
+                "no": 17,
+                "question": "1.013 x 105-23",
+                "a": "20.26 × 103",
+                "b": "10.13",
+                "c": "20.26 x 102",
+                "d": "10.26 × 103"
+            },
+            {
+                "no": 18,
+                "question": "কার্টেসিয়ান সিস্টেমে একটি কণার অবস্থান \\vec{r} \\vec{F} x-y",
+                "a": "|\\vec{r} \\times \\vec{p}|",
+                "b": "|\\vec{r} \\times \\vec{F}|",
+                "c": "|\\vec{r} \\times \\vec{\\omega}|",
+                "d": "|\\vec{r} \\times \\vec{L}|"
+            },
+            {
+                "no": 19,
+                "question": "মহাবিশ্বে ক্রিয়াশীল সবচেয়ে দুর্বল বল কোনটি?",
+                "a": "নিউক্লিয় বল",
+                "b": "তড়িৎচুম্বকীয় বল",
+                "c": "মহাকর্ষ বল",
+                "d": "দুর্বল নিউক্লিয় বল"
+            },
+            {
+                "no": 20,
+                "question": "প্রতিটি 0.1 \\text{ kg} 2 0.2 \\text{ m} 2 \\text{ rads}^{-1} \\text{kgm}^2\\text{s}^{-1}",
+                "a": "0.00628",
+                "b": "0.02512",
+                "c": "0.004",
+                "d": "0.03768"
+            }
+        ]
+    },
+    {
+        "Subject": "রসায়ন (Chemistry)(20)",
+        "Question": [
+            {
+                "no": 1,
+                "question": "এক মোল ২-মিথাইল প্রোপিনকে দস্তার গুড়া ও পানিসহ ওজোনোলাইসিস করলে কী পাওয়া যায়?",
+                "a": "(CH323",
+                "b": "দুই মোল (CH32",
+                "c": "দুই মোল HCHO",
+                "d": "(CH32"
+            },
+            {
+                "no": 2,
+                "question": "একটি এস্টার কোন বিক্রিয়ায় অংশগ্রহণ করে?",
+                "a": "নিউক্লিওফিলিক প্রতিস্থাপন",
+                "b": "নিউক্লিওফিলিক সংযোজন",
+                "c": "ইলেক্ট্রোফিলিক সংযোজন",
+                "d": "ইলেক্ট্রোফিলিক প্রতিস্থাপন"
+            },
+            {
+                "no": 3,
+                "question": "P একটি ফসফোর যা জাল টাকা সনাক্তকরণে ব্যবহার করা হয়। P ফসফোর \\lambda_a \\lambda_e \\lambda_a \\lambda_e",
+                "a": "\\lambda_a = 310nm, \\lambda_e = 690nm",
+                "b": "\\lambda_a = 690nm, \\lambda_e = 310nm",
+                "c": "\\lambda_a = 310nm, \\lambda_e = 310nm",
+                "d": "\\lambda_a = 510nm, \\lambda_e = 690nm"
+            },
+            {
+                "no": 4,
+                "question": "[\\text{Fe(CN)}_6]^{4-} \\rightarrow [\\text{Fe(CN)}_6]^{3-} + 1e^-",
+                "a": "Fe এর d অরবিটালের সংকরণ",
+                "b": "জ্যামিতিক গঠন",
+                "c": "চৌম্বক ধর্ম",
+                "d": "ঘনত্ব"
+            },
+            {
+                "no": 5,
+                "question": "অ্যালিন (CH22",
+                "a": "sp",
+                "b": "sp²",
+                "c": "sp3",
+                "d": "sp²d"
+            },
+            {
+                "no": 6,
+                "question": "কোন্ রাসায়নিক যৌগের লঘুকরণের ফলে তুল্যপরিবাহিতা বক্র আকারে বৃদ্ধি পাবে?",
+                "a": "NaCl",
+                "b": "CH3",
+                "c": "NH4",
+                "d": "CH32"
+            },
+            {
+                "no": 7,
+                "question": "একটি বিক্রিয়ার সক্রিয়ন শক্তি নির্ণয় করতে গিয়ে একজন শিক্ষার্থী logk vs. \\frac{1}{T} -220K",
+                "a": "8.314 \\text{ Jmol}^{-1}",
+                "b": "1.83 \\text{ k/mol}^{-1}",
+                "c": "26.46 \\text{ J/mol}^{-1}",
+                "d": "4.21 \\text{ klmol}^{-1}"
+            },
+            {
+                "no": 8,
+                "question": "N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g) K_c = 1.7 \\times 10^2 \\frac{1}{2}N_2(g) + \\frac{3}{2}H_2(g) \\rightleftharpoons NH_3(g) 1L 1.0 H_2 1.0 N_2 17.0 NH_3",
+                "a": "Q_c < K_c",
+                "b": "Q_c > K_c",
+                "c": "Q_c = K_c",
+                "d": "K_p = K_c"
+            },
+            {
+                "no": 9,
+                "question": "MgO এবং CO₂ দিয়ে দুইটি সম্পৃক্ত দ্রবণ তৈরি করা হয়েছে যাদের pH মেপেযথাক্রমে x এবং y পাওয়া গেল। এক্ষেত্রে x এবং y এর তুলনামূলক মান কেমন হবে?",
+                "a": "x>7.0, y<7.0",
+                "b": "x>7.0, y>7.0",
+                "c": "x<7.0, y<7.0",
+                "d": "x=7.0, y=7.0"
+            },
+            {
+                "no": 10,
+                "question": "একটি হাইড্রোজেন পরমাণুতে চতুর্থ শক্তিস্তর থেকে দ্বিতীয় শক্তিস্তরে ইলেকট্রন স্থানান্তরিত হলে, বিকিরিত রশ্মির তরঙ্গ দৈর্ঘ্যের মান হবে-",
+                "a": "\\frac{16}{3R_H}",
+                "b": "\\frac{3}{16R_H}",
+                "c": "\\frac{16R_H}{3}",
+                "d": "\\frac{4}{R_H}"
+            },
+            {
+                "no": 11,
+                "question": "অ্যানিলিন থেকে ডায়াজোনিয়াম ক্লোরাইড তৈরিতেকোন্ বিকারক ব্যবহার করা হয়?",
+                "a": "NaNO2",
+                "b": "NaNO3",
+                "c": "HNO3",
+                "d": "HCI"
+            },
+            {
+                "no": 12,
+                "question": "কোন্ যৌগের স্ফুটনাংক (boiling point) সবচেয়ে বেশি?",
+                "a": "CH32",
+                "b": "CH3",
+                "c": "CH32",
+                "d": "CH33"
+            },
+            {
+                "no": 13,
+                "question": "তিনটি গ্যাস Ar, N₂ এবং H₂আলাদা সমান আয়তনের তিনটি পাত্রে 10 atm চাপে রাখা আছে। একই রকম ছিদ্র দিয়ে গ্যাসপাত্রগুলো খালি হওয়ার সময় যথাক্রমে tArN₂H₂",
+                "a": "t_{\\text{Ar}} > t_{N_2} > t_{H_2}",
+                "b": "t_{\\text{Ar}} < t_{N_2} < t_{H_2}",
+                "c": "​​ t_{\\text{Ar}} < t_{N_2} = t_{H_2}",
+                "d": "t_{\\text{Ar}} = t_{N_2} = t_{H_2}"
+            },
+            {
+                "no": 14,
+                "question": "দুইটি মৌলের ইলেক্ট্রন বিন্যাস যথাক্রমে [Ar] 3d6",
+                "a": "P এবং Q উভয়ই রঙিন",
+                "b": "P এবং Q উভয়ই বর্ণহীন",
+                "c": "P বর্ণহীন কিন্তু Q রঙিন",
+                "d": "P রঙিন কিন্তু Q বর্ণহীন"
+            },
+            {
+                "no": 15,
+                "question": "পানিতে H-O-H বন্ধন কোণের মান যদি 180° হতো,তাহলে কোন্‌টি সত্য?",
+                "a": "পানির পোলারিটি বেড়ে যেত",
+                "b": "পানি গ্যাসীয় হতো ফলে জীবনধারণ অসম্ভব হতো",
+                "c": "হাইড্রোজেন বন্ধন শক্তি বেড়ে যেত",
+                "d": "পানিতে লবণের দ্রাব্যতা বেড়ে যেত"
+            },
+            {
+                "no": 16,
+                "question": "যদি প্রমাণ বিজারণ তড়িৎ দ্বার বিভব মান E_{Al^{3+}|Al}^{0} = -1.66V E_{Sn^{2+}|Sn}^{0} = -0.14V E_{Ni^{2+}|Ni}^{0} = -0.25V E_{Ag^{+}|Ag}^{0} = +0.8V E_{Cd^{2+}|Cd}^{0} = -0.4V CdSO_4",
+                "a": "Ni",
+                "b": "Ag",
+                "c": "Sn",
+                "d": "Al"
+            },
+            {
+                "no": 17,
+                "question": "একটি আদর্শ গ্যাসের ক্ষেত্রে 0.5 atm, 1 atm এবং 2 atm সবগুলো চাপেই গ্যাসটির আয়তন ও তাপমাত্রা কমার সাথে সাথে সরলরৈখিকভাবে কমে যায়। কত তাপমাত্রায় সরলরেখাগুলো তিনটি চাপেই একই বিন্দুতে মিলিত হবে?",
+                "a": "0°C",
+                "b": "0 K",
+                "c": "-273K",
+                "d": "0°F"
+            },
+            {
+                "no": 18,
+                "question": "ফেনলকে দস্তার গুড়া দিয়ে তাপ দিলে কী পাওয়া যায়?",
+                "a": "বেনজিন",
+                "b": "মিথাইল বেনজিন",
+                "c": "বেনজাইল এলকোহল",
+                "d": "সাইক্রোহেক্সেন"
+            },
+            {
+                "no": 19,
+                "question": "A + B \\rightleftharpoons C + 20 \\text{kJ}",
+                "a": "20 kJ শক্তি সরাতে হবে",
+                "b": "20 kJ শক্তি প্রদান করতে হবে",
+                "c": "100 kJ শক্তি প্রদান করতে হবে",
+                "d": "60 kJ শক্তি প্রদান করতে হবে"
+            },
+            {
+                "no": 20,
+                "question": "50 ml 0.1M বেনজয়িক এসিডের সাথে 50 ml 0.05M KOH মিশ্রিত করলে, মিশ্রণের pH গণনা করার যথার্থ সুত্রটি হবে–",
+                "a": "pH = -log [H+",
+                "b": "pH = 14-рОH",
+                "c": "pH = pKa",
+                "d": "pH = \\frac{1}{2}(pK_w + pK_a + logC)"
+            }
+        ]
+    },
+    {
+        "Subject": "ইংরেজি (English)(17)",
+        "Question": [
+            {
+                "no": 1,
+                "question": "In literature, \"point of view\" refers to -",
+                "a": "the conclusion of a story",
+                "b": "the arguments in a story",
+                "c": "who is telling the story and through whose eyes the readers see the events",
+                "d": "the opinion of the protagonist of a story"
+            },
+            {
+                "no": 2,
+                "question": "The idiom \"cry over spilt milk\" is synonymous to-",
+                "a": "to feel sorry or sad about something that has already happened.",
+                "b": "to regret for the spilt milk",
+                "c": "to desire to have more milk",
+                "d": "to request to heat the milk at a low temperature."
+            },
+            {
+                "no": 3,
+                "question": "Which of the following is a correct sentence?",
+                "a": "We lived in an apartment that overlooking a beautiful lake.",
+                "b": "We lived in an apartment overlooked a beautiful lake.",
+                "c": "We lived in an apartment overlooking a beautiful lake.",
+                "d": "We lived in an apartment that was overlooked a beautiful lake."
+            },
+            {
+                "no": 4,
+                "question": "Identify the sentence that shows correct use of verb.",
+                "a": "The patients were gave blood by some students.",
+                "b": "The injured person sent to hospital last night.",
+                "c": "Another bridge will make over the Padma River.",
+                "d": "The students wrote their term papers without making any errors because they had been provided with detailed guidelines."
+            },
+            {
+                "no": 5,
+                "question": "Did you believe what he said? The underlined part of the sentence is:",
+                "a": "an adjective clause",
+                "b": "a noun clause",
+                "c": "an adverbial clause",
+                "d": "none"
+            },
+            {
+                "no": 6,
+                "question": "The teacher was angry......... the students for cheating in the exam hall. A suitable preposition for the sentence is-",
+                "a": "on",
+                "b": "with",
+                "c": "by",
+                "d": "to"
+            },
+            {
+                "no": 7,
+                "question": "In poetry, \"alliteration\" refers to -",
+                "a": "translation of a poem from one language to another",
+                "b": "occurrence of the same letter or sound at the beginning of adjacent words.",
+                "c": "allusions in a poem",
+                "d": "repetition of the same line in a poem"
+            },
+            {
+                "no": 8,
+                "question": "Which one shows incorrect use of modals?",
+                "a": "They used to travel by bus before buying a car.",
+                "b": "We were used to walking because we did not have a car.",
+                "c": "She would rather reads a book than watches television.",
+                "d": "My father used to walk to his office until his retirement."
+            },
+            {
+                "no": 9,
+                "question": "Choose a suitable word or phrase to complete the following sentence : \"The students and the teachers........ in the Milestone School building were rescued by the firefighters.\"",
+                "a": "stranded",
+                "b": "were stranded",
+                "c": "have stranded",
+                "d": "will be stranding"
+            },
+            {
+                "no": 10,
+                "question": "Which of the following shows the correct use of punctuation marks?",
+                "a": "\"Lets go to the park,\" they proposed",
+                "b": "\"Let's go the park?\" they proposed.",
+                "c": "\"Let's go to the park,\" they proposed.",
+                "d": "We watched a movie visited the zoo, and enjoyed a cricket match in the stadium while we were in Dhaka."
+            },
+            {
+                "no": 11,
+                "question": "Which one completes the following sentence correctly and meaningfully: \"If the students had followed the instructions ……\"",
+                "a": "they will not make the mistakes",
+                "b": "they would not made the mistakes",
+                "c": "they would not have made the mistakes",
+                "d": "they made the mistakes"
+            },
+            {
+                "no": 12,
+                "question": "The teacher said to me, \"Did you submit your assignment before the deadline?\" The indirect narration of the speech is -",
+                "a": "The teacher asked me did I submit my assignment before the deadline.",
+                "b": "The teacher said to me if I submitted your assignment before the deadline.",
+                "c": "The teacher asked me had I submitted my assignment before the deadline",
+                "d": "The teacher asked me if I had submitted my assignment before the deadline."
+            },
+            {
+                "no": 13,
+                "question": "\"A Mother in Mannville\" is -",
+                "a": "a novel",
+                "b": "a poem",
+                "c": "an essay",
+                "d": "a short story"
+            },
+            {
+                "no": 14,
+                "question": "Below is an excerpt of the speech made by Martin Luther King Jr. Read the text of the speech and answer the questions:\"The Negro is still not free. The life of the Negro is still sadly crippled by the manacles of segregation and the chains of discrimination. The Negro lives on a lonely island of poverty in the midst of a vast ocean of material prosperity. The Negro is still languishing in the corners of American society and finds himself an exile in his own land. So we have come here today to dramatize a shameful condition.\" — 1. Which of the following statements agrees with the information in the text?",
+                "a": "The Black people live in an island of an ocean.",
+                "b": "American black people are deprived of their fundamental rights.",
+                "c": "The Negro are aggressive people.",
+                "d": "Negro people enjoy drama."
+            },
+            {
+                "no": 14,
+                "question": "Below is an excerpt of the speech made by Martin Luther King Jr. Read the text of the speech and answer the questions:\"The Negro is still not free. The life of the Negro is still sadly crippled by the manacles of segregation and the chains of discrimination. The Negro lives on a lonely island of poverty in the midst of a vast ocean of material prosperity. The Negro is still languishing in the corners of American society and finds himself an exile in his own land. So we have come here today to dramatize a shameful condition.\" — 2. \"Manacles\" is synonymous with -",
+                "a": "memoirs",
+                "b": "ornaments",
+                "c": "shackles",
+                "d": "managers"
+            },
+            {
+                "no": 14,
+                "question": "Below is an excerpt of the speech made by Martin Luther King Jr. Read the text of the speech and answer the questions:\"The Negro is still not free. The life of the Negro is still sadly crippled by the manacles of segregation and the chains of discrimination. The Negro lives on a lonely island of poverty in the midst of a vast ocean of material prosperity. The Negro is still languishing in the corners of American society and finds himself an exile in his own land. So we have come here today to dramatize a shameful condition.\" — 3. The opposite word for \"segregation\" is -",
+                "a": "inclusion",
+                "b": "dramatization",
+                "c": "oppression",
+                "d": "discrimination"
+            },
+            {
+                "no": 14,
+                "question": "Below is an excerpt of the speech made by Martin Luther King Jr. Read the text of the speech and answer the questions:\"The Negro is still not free. The life of the Negro is still sadly crippled by the manacles of segregation and the chains of discrimination. The Negro lives on a lonely island of poverty in the midst of a vast ocean of material prosperity. The Negro is still languishing in the corners of American society and finds himself an exile in his own land. So we have come here today to dramatize a shameful condition.\" — 4. The word \"exile\" refers to -",
+                "a": "an American dictator",
+                "b": "a dramatist",
+                "c": "an ousted leader who is imprisoned in his or her own country.",
+                "d": "someone who is forced to leave his/her own country and live in another country."
+            },
+            {
+                "no": 15,
+                "question": "The word \"sweltering\" means -",
+                "a": "uncomfortably cold",
+                "b": "discriminating",
+                "c": "hallucinating",
+                "d": "uncomfortably hot"
+            },
+            {
+                "no": 16,
+                "question": "Choose a pair of words and phrases to complete the following sentence: \"They....the station by the time the train........\"",
+                "a": "will have reached, arrives",
+                "b": "will have reached, arrived",
+                "c": "reach, arriving",
+                "d": "will have been reached, is arrived"
+            },
+            {
+                "no": 17,
+                "question": "Choose a suitable connector for the following text: \"Many believe that success depends only on intelligence......... consistent effort and discipline play a much more important role in becoming a successful person in life.\"",
+                "a": "such as",
+                "b": "in fact",
+                "c": "consequently",
+                "d": "in spite of"
+            }
+        ]
+    },
+    {
+        "Subject": "গণিত(20)",
+        "Question": [
+            {
+                "no": 1,
+                "question": "\\frac{x^2}{\\cos^2 \\alpha} - \\frac{y^2}{\\sin^2 \\alpha} = 1 \\alpha",
+                "a": "শীর্ষদ্বয়ের স্থানাঙ্ক",
+                "b": "ফোকাসদ্বয়ের স্থানাঙ্ক",
+                "c": "উৎকেন্দ্রিকতা",
+                "d": "নিয়ামক রেখা"
+            },
+            {
+                "no": 2,
+                "question": "\\lim_{x \\to a} (x^{3/2} - a^{3/2}) / (\\sqrt{x} - \\sqrt{a})",
+                "a": "0",
+                "b": "a",
+                "c": "2a",
+                "d": "3a"
+            },
+            {
+                "no": 3,
+                "question": "যদি কোন কণার উপর ক্রিয়াশীল Q এবং 2Q Q (i) বল দুটির মধ্যবর্তী কোণ 120^\\circ (ii) লব্ধিবলের মান \\sqrt{3}Q (iii) Q 2Q 3Q নিচের কোনটি সঠিক?",
+                "a": "i ও ii",
+                "b": "ii ও iii",
+                "c": "i ও iii",
+                "d": "i, ii ও iii"
+            },
+            {
+                "no": 4,
+                "question": "a এবং b যদি x² -p(x + 1) +c = 0 সমীকরণকে সিদ্ধ করে, তাহলে (a + 1) (b + 1) = কত?",
+                "a": "1-c",
+                "b": "c-1",
+                "c": "1+c",
+                "d": "c"
+            },
+            {
+                "no": 5,
+                "question": "যদি \\tan 15^\\circ + \\frac{1}{\\tan 75^\\circ} + \\frac{1}{\\tan 105^\\circ} + \\tan 195^\\circ = 2a (a - \\frac{1}{a})",
+                "a": "-\\sqrt{3}",
+                "b": "\\sqrt{3}",
+                "c": "-2\\sqrt{3}",
+                "d": "2\\sqrt{3}"
+            },
+            {
+                "no": 6,
+                "question": "x = 2 তে f(x) = ax² + bx + c এর সর্বোচ্চ মান 20 এবং f(-1) = 11 হলে, a, b, c মান যথাক্রমে –",
+                "a": "-1,4,16",
+                "b": "1,-4,16",
+                "c": "-1,4,8",
+                "d": "1,-4,8"
+            },
+            {
+                "no": 7,
+                "question": "[0, \\pi] f(x) = \\sin x g(x) = \\cos x",
+                "a": "2",
+                "b": "\\sqrt{2}",
+                "c": "2\\sqrt{2}",
+                "d": "\\pi"
+            },
+            {
+                "no": 8,
+                "question": "\\triangle ABC \\cos B = \\sin C - \\cos A",
+                "a": "A+B = -C",
+                "b": "A+B=\\pi/2",
+                "c": "B+2C=\\pi/2",
+                "d": "A=\\frac{\\pi}{2} B=\\frac{\\pi}{2}"
+            },
+            {
+                "no": 9,
+                "question": "x² + y² = 25 বৃত্তের ax – y = 6 জ্যা'টি (3,-3) তে সমদ্বিখণ্ডিত হলে, a = কত?",
+                "a": "1",
+                "b": "-1",
+                "c": "3",
+                "d": "-3"
+            },
+            {
+                "no": 10,
+                "question": "(2,2) ও (0,n) বিন্দুদ্বয়গামী রেখা এবং (m - 1)x + y = m রেখা দুটির y- অক্ষের খণ্ডিতাংশদ্বয় সমান হলে, কোন্‌টি সঠিক?",
+                "a": "m = 2n",
+                "b": "m +n = 0",
+                "c": "m =n",
+                "d": "n = 2m"
+            },
+            {
+                "no": 11,
+                "question": "A একটি 3 × 3 বর্গ ম্যাট্রিক্স হলে, k এর কোন্ মানের জন্য adj(2A) = k adj(A)?",
+                "a": "4",
+                "b": "3",
+                "c": "2",
+                "d": "1"
+            },
+            {
+                "no": 12,
+                "question": "k এর কোন্ মানের জন্য y² = 8x পরাবৃত্ত x²+y²+ 4kx = 0 বৃত্ত স্পর্শ করবে?",
+                "a": "-1",
+                "b": "1",
+                "c": "-2",
+                "d": "2"
+            },
+            {
+                "no": 13,
+                "question": "m এর কোন্ মানের জন্য (m, 3) বিন্দু হতে 4x^2 + 9y^2 = 36",
+                "a": "\\pm",
+                "b": "\\pm",
+                "c": "\\pm",
+                "d": "\\pm"
+            },
+            {
+                "no": 14,
+                "question": "যদি A = \\begin{pmatrix} 1 & 1 \\\\ p & -1 \\end{pmatrix} b = \\begin{pmatrix} 2 \\\\ 2 \\end{pmatrix} X = \\begin{pmatrix} x \\\\ y \\end{pmatrix} p AX = b",
+                "a": "-1",
+                "b": "0",
+                "c": "1",
+                "d": "2"
+            },
+            {
+                "no": 15,
+                "question": "X ও Y দুইজন খেলোয়াড়ের উচ্চতা যথাক্রমে 1.8 m এবং 1.7 m। খেলোয়াড় X 39.2 ms-1",
+                "a": "120.471 m",
+                "b": "196.471 m",
+                "c": "78.792 m",
+                "d": "136.471 m"
+            },
+            {
+                "no": 16,
+                "question": "\\int \\frac{dx}{x+\\sqrt{x}}",
+                "a": "\\ln(x + \\sqrt{x}) + c",
+                "b": "2 \\ln(1+\\sqrt{x}) + c",
+                "c": "2\\ln(x+\\sqrt{x}) + c",
+                "d": "\\tan^{-1} (x + \\sqrt{x}) + c"
+            },
+            {
+                "no": 17,
+                "question": "9x² - 16y² – 18x -64y -199 = 0 অধিবৃত্তের আড়অক্ষ ও অনুবন্ধী অক্ষের দৈর্ঘ্য যথাক্রমে –",
+                "a": "3 ও 4",
+                "b": "4 ও 3",
+                "c": "6 ও 8",
+                "d": "8 ও 6"
+            },
+            {
+                "no": 18,
+                "question": "p এর কোন মানের জন্য Arg \\left( \\frac{p-i}{1-2i} \\right) = \\frac{\\pi}{4}",
+                "a": "2",
+                "b": "3",
+                "c": "4",
+                "d": "0"
+            },
+            {
+                "no": 19,
+                "question": "r = 2 \\sin \\theta",
+                "a": "(0, 0)",
+                "b": "(1,0)",
+                "c": "(0, 1)",
+                "d": "(2, 0)"
+            },
+            {
+                "no": 20,
+                "question": "x এর কোন্ মানের জন্য মূল বিন্দুর সাথে (3,90^\\circ) (3, x^\\circ)",
+                "a": "15^\\circ",
+                "b": "30^\\circ",
+                "c": "45^\\circ",
+                "d": "60^\\circ"
+            }
+        ]
+    },
+    {
+        "Subject": "জীববিজ্ঞান(20)",
+        "Question": [
+            {
+                "no": 1,
+                "question": "ক্লোভার লিফ মডেল অনুযায়ী t-RNA তে বাহু ও লুপ সংখ্যা হলো –",
+                "a": "5 ও 3",
+                "b": "4 ও 4",
+                "c": "5 ও 4",
+                "d": "4 ও 5"
+            },
+            {
+                "no": 2,
+                "question": "প্রোপিয়নিক এসিডের Respiratory Quotient কত?",
+                "a": "0.68",
+                "b": "0.86",
+                "c": "1.68",
+                "d": "1.03"
+            },
+            {
+                "no": 3,
+                "question": "কীভাবে Bt-বেগুন এর ক্রিস্টাল প্রোটিন পোকা প্রতিরোধ করে?",
+                "a": "শরীর ক্ষত করে",
+                "b": "মুখের কোষ ঝিল্লি ধ্বংস করে",
+                "c": "অন্ত্রের ঝিল্লি ধ্বংস করে",
+                "d": "DNA ও RNA ধ্বংস করে"
+            },
+            {
+                "no": 4,
+                "question": "কোনটির বিপাকে Hyperuricosuria তৈরি হয়?",
+                "a": "Arginine",
+                "b": "Guanine",
+                "c": "Cytosine",
+                "d": "Uracil"
+            },
+            {
+                "no": 5,
+                "question": "মানব দেহের তৃতীয় প্রতিরক্ষা স্তরে নিয়োজিত ডাইমারিক ও পেন্টামারিক এন্টিবডি মোট এন্টিবডির কতশতাংশ?",
+                "a": "70-80 ও 10-15",
+                "b": "5-10 ও 10-15",
+                "c": "10-15 ও 5-10",
+                "d": "5-15 ও 10-15"
+            },
+            {
+                "no": 6,
+                "question": "রোগমুক্ত গাছের চারা কোন্প্রক্রিয়ায় উৎপাদন করা সম্ভব?",
+                "a": "কক্ষমুকুল কালচার",
+                "b": "মেরিস্টেম কালচার",
+                "c": "ক্যালাস কালচার",
+                "d": "ভ্রূণ কালচার"
+            },
+            {
+                "no": 7,
+                "question": "ক্রোমোজোম বহির্ভূত DNA হলো –",
+                "a": "লম্বাকার একসূত্রক",
+                "b": "লম্বাকার দ্বিসূত্রক",
+                "c": "গোলাকার একসূত্রক",
+                "d": "গোলাকার দ্বিসূত্রক"
+            },
+            {
+                "no": 8,
+                "question": "Tiechoic acid থাকে কোনটিতে?",
+                "a": "Amoeba proteus",
+                "b": "Staphylococcus aureus",
+                "c": "Hydra vulgaris",
+                "d": "Drosophila melanogaster"
+            },
+            {
+                "no": 9,
+                "question": "Biological knives- এর গঠন উপাদান হলো –",
+                "a": "প্রোটিন",
+                "b": "কার্বোহাইড্রেট",
+                "c": "লিপিড",
+                "d": "নিউক্লিক এসিড"
+            },
+            {
+                "no": 10,
+                "question": "ক্রোমোজোমে নিউক্লিক এসিড ও প্রোটিনের পরিমাণের অনুপাত প্রায় –",
+                "a": "5:7",
+                "b": "7:9",
+                "c": "9:11",
+                "d": "11:13"
+            },
+            {
+                "no": 11,
+                "question": "বাংলাদেশে কোন্ পাখিটি বিলুপ্তপ্রায়?",
+                "a": "Ardea purpurea",
+                "b": "Buceros bicornis",
+                "c": "Francolinus francolinus",
+                "d": "Coturnix coturnix"
+            },
+            {
+                "no": 12,
+                "question": "কোন্ প্রক্রিয়া হৃদরোগের সম্ভাবনা বাড়িয়ে দেয়?",
+                "a": "Lipogenesis",
+                "b": "Glycogenesis",
+                "c": "Gluconeogenesis",
+                "d": "Glycogenolysis"
+            },
+            {
+                "no": 13,
+                "question": "হিমোফিলিক পুত্র সন্তান জন্মের সম্ভাবনা কন্যা সন্তানের চেয়ে কত গুণ বেশী?",
+                "a": "10",
+                "b": "100",
+                "c": "1000",
+                "d": "10000"
+            },
+            {
+                "no": 14,
+                "question": "আধুনিক ক্রেবস চক্রের কোন্ ধাপে উদ্ভিদ ও প্রাণীর পার্থক্য পরিলক্ষিত হয়?",
+                "a": "5 ও 8",
+                "b": "6 ও 8",
+                "c": "3 ও 5",
+                "d": "5 ও 7"
+            },
+            {
+                "no": 15,
+                "question": "প্রাণীজগতে মুখ্য ও গৌণ পর্বের সংখ্যা কোন্ অংকের গুণিতক?",
+                "a": "9",
+                "b": "6",
+                "c": "5",
+                "d": "3"
+            },
+            {
+                "no": 16,
+                "question": "কোষের জেনেটিক্যালি নিয়ন্ত্রিত মৃত্যুকে বলে –",
+                "a": "Apoptosis",
+                "b": "Cytokinesis",
+                "c": "Karyokinesis",
+                "d": "Necrosis"
+            },
+            {
+                "no": 17,
+                "question": "রুই মাছের ফুলকাছিদ্রে খাদ্য প্রবেশে বাধা দিয়ে ছাকনি হিসেবে কাজ করে কোন্টি?",
+                "a": "Gill arch",
+                "b": "Gill raker",
+                "c": "Gill lamellae",
+                "d": "Gill filament"
+            },
+            {
+                "no": 18,
+                "question": "কী পরিমাণ সৌরশক্তি সালোক-সংশ্লেষণে ব্যবহৃত হয়?",
+                "a": "0.01%",
+                "b": "0.001%",
+                "c": "0.02%",
+                "d": "0.002%"
+            },
+            {
+                "no": 19,
+                "question": "বাণিজ্যিকভাবে \\alpha",
+                "a": "Bacillus cereus",
+                "b": "B.subtilis",
+                "c": "B.thuringiensis",
+                "d": "B. licheniformis"
+            },
+            {
+                "no": 20,
+                "question": "RNA-এর আধিক্য কোথায়?",
+                "a": "ক্রোমোজোমে",
+                "b": "রাইবোজোমে",
+                "c": "লাইসোজোমে",
+                "d": "মাইটোকন্ড্রিয়ায়"
+            }
+        ]
+    }
+]

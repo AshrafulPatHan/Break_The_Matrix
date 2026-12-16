@@ -1,0 +1,794 @@
+{
+  "meta": {
+    "title": "সূত্রাবলি ও নিয়মাবলি — SUST ইউনিট A",
+    "subtitle": "২০২৪–২৫ ও ২০২৫–২৬ প্রশ্ন বিশ্লেষণ থেকে বাছাই করা উচ্চ-প্রাপ্তিস্থান সূত্র, নিয়ম, একক, ট্র্যাপ ও শর্টকাট।",
+    "note": "প্রতিটি কার্ডের “Seen in” অংশে ২০২৪–২৫/২০২৫–২৬ সেশনের প্রশ্ন নম্বর দেওয়া আছে। সূত্রগুলো KaTeX দিয়ে রেন্ডার হয়; বাক্যাংশে বাংলা ব্যাখ্যা আলাদা রাখা হয়েছে।",
+    "totalCards": 53,
+    "subjects": [
+      {
+        "id": "physics",
+        "label": "পদার্থবিজ্ঞান",
+        "count": 12
+      },
+      {
+        "id": "chemistry",
+        "label": "রসায়ন",
+        "count": 13
+      },
+      {
+        "id": "math",
+        "label": "উচ্চতর গণিত",
+        "count": 13
+      },
+      {
+        "id": "biology",
+        "label": "জীববিজ্ঞান",
+        "count": 10
+      },
+      {
+        "id": "english",
+        "label": "ইংরেজি",
+        "count": 5
+      }
+    ]
+  },
+  "subjects": {
+    "physics": {
+      "label": "পদার্থবিজ্ঞান",
+      "cards": [
+        {
+          "id": "phy-faraday",
+          "title": "ফ্যারাডে–লেনজ সূত্র (EMI)",
+          "formula": "\\varepsilon=-N\\frac{d\\Phi}{dt},\\qquad \\Phi=BA\\cos\\theta",
+          "seenIn": [
+            "২৪–২৫ Q8",
+            "২৫–২৬ Q14"
+          ],
+          "units": "\\(\\Phi\\) ওয়েবার (Wb = T·m²), \\(\\varepsilon\\) ভোল্ট (V), \\(t\\) সেকেন্ড।",
+          "trap": "টার্ন সংখ্যা \\(N\\) গুণ করতে ভুলবেন না; \\(\\theta\\) হলো চৌম্বকক্ষেত্র \\(\\vec B\\) ও ক্ষেত্রফল ভেক্টরের (লম্ব) মধ্যবর্তী কোণ।",
+          "shortcut": "\\(\\varepsilon=N|\\Delta\\Phi|/\\Delta t\\)। ১০ টার্ন, \\(\\Delta\\Phi=10^{-4}\\) Wb, \\(\\Delta t=0.1\\) s → \\(10\\times10^{-4}/0.1=0.01\\) V।",
+          "subject": "physics",
+          "subjectLabel": "পদার্থবিজ্ঞান"
+        },
+        {
+          "id": "phy-magnetic-force",
+          "title": "চৌম্বক/লরেন্টজ বল ও সোজা তারের ক্ষেত্র",
+          "formula": "F=qvB\\sin\\theta,\\qquad \\vec F=q(\\vec E+\\vec v\\times\\vec B),\\qquad B=\\frac{\\mu_0 I}{2\\pi r}",
+          "seenIn": [
+            "২৪–২৫ Q20",
+            "২৫–২৬ Q2, Q4, Q15"
+          ],
+          "units": "\\(B\\) টেসলা (T), \\(E\\) V/m, \\(F\\) নিউটন (N), \\(\\mu_0=4\\pi\\times10^{-7}\\) T·m·A⁻¹।",
+          "trap": "\\(\\vec v\\parallel\\vec B\\) হলে \\(F=0\\); চৌম্বক বল সর্বদা \\(\\vec v\\)-এর লম্ব, তাই চৌম্বক বলের কাজ \\(dW=0\\)।",
+          "shortcut": "সোজা তার: ৪০ A, ১ m → \\((4\\pi\\times10^{-7}\\times40)/(2\\pi\\times1)=8\\times10^{-6}\\) T।",
+          "subject": "physics",
+          "subjectLabel": "পদার্থবিজ্ঞান"
+        },
+        {
+          "id": "phy-em-wave",
+          "title": "তড়িচ্চুম্বকীয় তরঙ্গ",
+          "formula": "E_0=cB_0,\\qquad c=3\\times10^8\\ \\text{ms}^{-1},\\qquad \\vec E\\times\\vec B\\ \\text{(propagation)}",
+          "seenIn": [
+            "২৪–২৫ Q9, Q11"
+          ],
+          "units": "\\(E\\) V/m, \\(B\\) T, \\(c\\) m/s।",
+          "trap": "\\(E\\) ও \\(B\\) সমদশায় ও পরস্পর লম্ব; তরঙ্গের অগ্রগতির দিক \\(\\vec E\\times\\vec B\\), শুধু \\(\\vec B\\) নয়।",
+          "shortcut": "\\(E=cB\\): \\(B=4\\times10^{-6}\\) T → \\(E\\approx1200\\) V/m; \\(4/3\\approx1.33\\times10^2\\) মানে দ্রুত হিসাব করুন।",
+          "subject": "physics",
+          "subjectLabel": "পদার্থবিজ্ঞান"
+        },
+        {
+          "id": "phy-rotation",
+          "title": "ঘূর্ণন গতি ও জড়তার ভ্রামক",
+          "formula": "\\tau=I\\alpha,\\qquad L=I\\omega,\\qquad \\tau=\\frac{dL}{dt},\\qquad I=\\sum mr^2,\\qquad I=I_{cm}+Mh^2",
+          "seenIn": [
+            "২৪–২৫ Q4, Q5, Q7, Q13",
+            "২৫–২৬ Q8, Q18, Q20"
+          ],
+          "units": "\\(\\tau\\) N·m, \\(I\\) kg·m², \\(L\\) kg·m²/s, \\(\\omega\\) rad/s।",
+          "trap": "\\(I\\) অক্ষের উপর নির্ভর করে; g·cm² → kg·m² করতে \\(10^{-7}\\) গুণ; ভরবেগের পরিবর্তন \\(\\Delta p=F\\Delta t\\)।",
+          "shortcut": "\\(\\tau=6t\\) হলে \\(L=\\int6t\\,dt=3t^2\\); দুই ভরের \\(m,r,\\omega\\): \\(L=2mr^2\\omega=2\\times0.1\\times0.01\\times2=0.004\\)।",
+          "subject": "physics",
+          "subjectLabel": "পদার্থবিজ্ঞান"
+        },
+        {
+          "id": "phy-kinematics",
+          "title": "গতিবিদ্যা, মুক্ত পতন ও প্রাস",
+          "formula": "v=u+at,\\quad s=ut+\\tfrac12at^2,\\quad v^2=u^2+2as,\\quad R=\\frac{u^2\\sin2\\theta}{g},\\quad T=\\frac{2u\\sin\\theta}{g},\\quad H=\\frac{u^2\\sin^2\\theta}{2g}",
+          "seenIn": [
+            "২৪–২৫ Q2, Q6, Q14, Q15",
+            "২৫–২৬ Q9"
+          ],
+          "units": "\\(s,H,R\\) মিটার, \\(u,v\\) m/s, \\(g=9.8\\) m/s² (প্রায় ১০ নিলেও শেষে যাচাই করুন)।",
+          "trap": "উপরের দিকে গতিতে \\(g\\) ঋণাত্মক ধরুন; সর্বোচ্চ পাল্লা \\(45^\\circ\\)-এ; পরিপূরক কোণে পাল্লা সমান।",
+          "shortcut": "বিশ্রাম থেকে সমান সময়ে দূরত্ব \\(1:3:5:7\\dots\\); মুক্ত পতনে \\(v=\\sqrt{2gh}\\); খাড়া নিক্ষেপে \\(R=0\\)।",
+          "subject": "physics",
+          "subjectLabel": "পদার্থবিজ্ঞান"
+        },
+        {
+          "id": "phy-current",
+          "title": "চল তড়িৎ — রোধ ও ক্ষমতা",
+          "formula": "R=\\rho\\frac{L}{A},\\qquad P=VI=I^2R=\\frac{V^2}{R},\\qquad \\frac1R=\\sum\\frac1{R_i}\\ (\\text{parallel})",
+          "seenIn": [
+            "২৪–২৫ Q10, Q19",
+            "২৫–২৬ Q5"
+          ],
+          "units": "রোধকত্ব \\(\\rho\\)-এর একক Ω·m (Ω/m নয়), \\(R\\) Ω, \\(P\\) W।",
+          "trap": "\\(\\rho\\) পদার্থের ধর্ম — দৈর্ঘ্য/ক্ষেত্রফলের উপর নির্ভর করে না; তাপমাত্রা বাড়লে ধাতুর রোধ বাড়ে।",
+          "shortcut": "দুই রোধে সমান্তরাল: গুণফল/যোগফল; একক প্রশ্নে resistivity-এর একক Ω·m দেখেই Ω ও Ω/m বাদ দিন।",
+          "subject": "physics",
+          "subjectLabel": "পদার্থবিজ্ঞান"
+        },
+        {
+          "id": "phy-photoelectric-bohr",
+          "title": "ফটোইলেকট্রিক ক্রিয়া ও বোর পরমাণু",
+          "formula": "KE_{\\max}=\\frac{hc}{\\lambda}-\\phi,\\qquad E(\\text{eV})\\approx\\frac{1240}{\\lambda(\\text{nm})},\\qquad r_n=0.53n^2\\ \\text{Å},\\qquad E_n=-\\frac{13.6Z^2}{n^2}\\ \\text{eV},\\qquad L=\\frac{nh}{2\\pi}",
+          "seenIn": [
+            "২৪–২৫ Q18",
+            "২৫–২৬ Q3, Q12"
+          ],
+          "units": "\\(1\\) eV \\(=1.6\\times10^{-19}\\) J; \\(hc\\approx1240\\) eV·nm; \\(r_n\\) Å, \\(E_n\\) eV।",
+          "trap": "নিঃসরণ ঘটে শুধু \\(hf>\\phi\\) হলে; \\(\\lambda\\) অবশ্যই nm-এ নিন; দৈর্ঘ্য সংকোচন \\(L=L_0\\sqrt{1-v^2/c^2}\\)।",
+          "shortcut": "\\(4000\\) Å \\(=400\\) nm → \\(1240/400=3.1\\) eV; \\(\\phi=2.0\\) eV হলে \\(KE=1.1\\) eV। \\(0.99c\\) → \\(\\sqrt{1-0.99^2}\\approx0.141\\)।",
+          "subject": "physics",
+          "subjectLabel": "পদার্থবিজ্ঞান"
+        },
+        {
+          "id": "phy-gas",
+          "title": "আদর্শ গ্যাস ও গতিতত্ত্ব",
+          "formula": "PV=nRT=NkT,\\qquad \\bar{KE}=\\tfrac32kT,\\qquad v_{rms}=\\sqrt{\\frac{3RT}{M}}",
+          "seenIn": [
+            "২৫–২৬ Q11, Q17"
+          ],
+          "units": "\\(T\\) কেলভিন; \\(R=8.314\\) J·mol⁻¹·K⁻¹; SI-তে \\(M\\) kg/mol।",
+          "trap": "\\(0^\\circ\\text{C}=273\\) K, শূন্য নয়; স্থির চাপে \\(V\\propto T\\); সব আইসোবার \\(0\\) K-এ মেলে।",
+          "shortcut": "\\(v_{rms}\\propto\\sqrt T\\); অনুপাত প্রশ্নে \\(T\\)-এর অনুপাত নিন, ধ্রুবক বাদ দিন।",
+          "subject": "physics",
+          "subjectLabel": "পদার্থবিজ্ঞান"
+        },
+        {
+          "id": "phy-gravitation",
+          "title": "মহাকর্ষ, কেপলার ও ক্ষেত্রীয় বেগ",
+          "formula": "F=\\frac{Gm_1m_2}{r^2},\\qquad g=\\frac{GM}{R^2},\\qquad v_{orb}=\\sqrt{\\frac{GM}{r}},\\qquad v_{esc}=\\sqrt{\\frac{2GM}{R}},\\qquad \\frac{dA}{dt}=\\frac12r^2\\frac{d\\theta}{dt}=\\frac{L}{2m}",
+          "seenIn": [
+            "২৫–২৬ Q10, Q19"
+          ],
+          "units": "\\(G=6.67\\times10^{-11}\\) N·m²/kg²; \\(r\\) কেন্দ্র-থেকে-কেন্দ্র দূরত্ব।",
+          "trap": "মহাকর্ষ সবচেয়ে দুর্বল মৌলিক বল; ক্ষেত্রীয় বেগ ধ্রুবক — \\(r^2d\\theta/dt\\) বা বর্গ নয়।",
+          "shortcut": "\\(F\\propto1/r^2\\), \\(v_{orb}\\propto1/\\sqrt r\\), \\(v_{esc}=\\sqrt2\\,v_{orb}\\); অনুপাত দিয়ে সরাসরি উত্তর।",
+          "subject": "physics",
+          "subjectLabel": "পদার্থবিজ্ঞান"
+        },
+        {
+          "id": "phy-oscillation-wave",
+          "title": "পর্যাবৃত্ত গতি ও তরঙ্গ",
+          "formula": "T=2\\pi\\sqrt{\\frac{L}{g}},\\qquad v=f\\lambda,\\qquad \\Delta\\phi=\\frac{2\\pi\\Delta x}{\\lambda}",
+          "seenIn": [
+            "২৪–২৫ Q3, Q12",
+            "২৫–২৬ Q6, Q7"
+          ],
+          "units": "\\(T\\) s, \\(f\\) Hz, \\(\\lambda\\) m, \\(\\Delta\\phi\\) rad, \\(\\Delta x\\) m।",
+          "trap": "সরল দোলকের পর্যায়কাল ভর ও ছোট বিস্তারের উপর নির্ভর করে না; \\(T\\propto\\sqrt L\\)।",
+          "shortcut": "\\(L\\to3L\\) হলে \\(T\\to\\sqrt3\\,T\\); \\(\\lambda=\\frac{\\Delta x}{2\\pi}\\Delta\\phi\\): \\(1.85/(2\\pi)\\times0.159\\approx0.54\\) m, \\(v=512\\times0.54\\approx276.5\\) m/s।",
+          "subject": "physics",
+          "subjectLabel": "পদার্থবিজ্ঞান"
+        },
+        {
+          "id": "phy-electro-optics",
+          "title": "স্থির তড়িৎ ও জ্যামিতিক আলোকবিজ্ঞান",
+          "formula": "F=\\frac{kq_1q_2}{r^2},\\quad E=\\frac{kq}{r^2},\\quad V=\\frac{kq}{r},\\quad \\vec E=-\\nabla V,\\quad \\frac1f=\\frac1u+\\frac1v,\\quad m=\\frac vu",
+          "seenIn": [
+            "২৪–২৫ Q17",
+            "২৫–২৬ Q13, Q16"
+          ],
+          "units": "\\(k=9\\times10^9\\) N·m²/C²; \\(E\\) V/m = N/C; লেন্সে \\(u,v,f\\) cm-এ নিলে অনুপাত ঠিক থাকে।",
+          "trap": "\\(E\\) ভেক্টর, \\(V\\) স্কেলার; লেন্সে বাস্তব বিম্ব উল্টো; চিহ্ন নিয়ম মেনে চলুন।",
+          "shortcut": "\\(V=x-y+2z\\Rightarrow\\vec E=-(\\hat i-\\hat j+2\\hat k)\\); \\(m=4\\) বাস্তব বিম্বে \\(u=\\frac{m+1}{m}f=\\frac54\\times20=25\\) cm।",
+          "subject": "physics",
+          "subjectLabel": "পদার্থবিজ্ঞান"
+        },
+        {
+          "id": "phy-vector-ict",
+          "title": "ভেক্টর অপারেটর ও সংখ্যা পদ্ধতি",
+          "formula": "\\nabla\\cdot\\vec A=\\frac{\\partial A_x}{\\partial x}+\\frac{\\partial A_y}{\\partial y}+\\frac{\\partial A_z}{\\partial z},\\qquad (101001)_2=1\\cdot2^5+0\\cdot2^4+1\\cdot2^3+0\\cdot2^2+0\\cdot2^1+1\\cdot2^0=41_{10}",
+          "seenIn": [
+            "২৪–২৫ Q1",
+            "২৫–২৬ Q1"
+          ],
+          "units": "ডাইভারজেন্স স্কেলার; বাইনারি সংখ্যায় স্থানীয় মান \\(2^0,2^1,2^2,\\dots\\)।",
+          "trap": "ডাইভারজেন্সে প্রতিটি উপাংশকে তার নিজ নিজ চলক দিয়ে অন্তরীকরণ করতে হবে; বর্গের চলক নয়।",
+          "shortcut": "\\(\\vec A=x^2\\hat i+y^2\\hat j+z^2\\hat k\\Rightarrow\\nabla\\cdot\\vec A=2x+2y+2z\\); \\(101001_2=32+8+1=41\\)।",
+          "subject": "physics",
+          "subjectLabel": "পদার্থবিজ্ঞান"
+        }
+      ]
+    },
+    "chemistry": {
+      "label": "রসায়ন",
+      "cards": [
+        {
+          "id": "chem-vsepr",
+          "title": "হাইব্রিডাইজেশন ও VSEPR বন্ধন কোণ",
+          "formula": "sp^3:109.5^\\circ,\\qquad sp^2:120^\\circ,\\qquad sp:180^\\circ,\\qquad sp^3d:\\text{TBP},\\qquad sp^3d^2:90^\\circ/180^\\circ",
+          "seenIn": [
+            "২৪–২৫ Q5, Q6, Q14",
+            "২৫–২৬ Q4, Q5, Q14, Q15"
+          ],
+          "units": "ডোমেইন সংখ্যা = σ বন্ধন + নিঃসঙ্গ ইলেকট্রন জোড়া; একাধিক বন্ধন (দ্বি/ত্রি) একটি ডোমেইন হিসেবে গোনা হয়।",
+          "trap": "নিঃসঙ্গ জোড়ার বিকর্ষণে কোণ কমে: NH₃ ১০৭°, H₂O ১০৪.৫°, PCl₃ ≈১০০°; \\(sp^3d\\) = ত্রিকোণ দ্বিপিরামিড, \\(sp^3d^2\\) = অষ্টতলীয়।",
+          "shortcut": "ডোমেইন গুনুন: ৪→\\(sp^3\\), ৩→\\(sp^2\\), ২→\\(sp\\); নিঃসঙ্গ জোড়া থাকলে কোণ থেকে কয়েক ডিগ্রি বাদ দিন।",
+          "subject": "chemistry",
+          "subjectLabel": "রসায়ন"
+        },
+        {
+          "id": "chem-organic-tests",
+          "title": "জৈব শনাক্তকরণ ও গুরুত্বপূর্ণ বিক্রিয়া",
+          "formula": "\\text{Haloform: }CH_3COCH_3+3I_2+4NaOH\\to CHI_3+CH_3COONa+3NaI+3H_2O",
+          "seenIn": [
+            "২৪–২৫ Q8, Q12, Q13, Q17, Q18, Q20",
+            "২৫–২৬ Q1, Q2, Q11, Q12, Q18"
+          ],
+          "units": "হ্যালোফর্ম: CH₃CO– বা CH₃CH(OH)– গ্রুপ প্রয়োজন; ক্যানিজারো: α-H নেই; SN2 হার ∝ [RX][Nu], ১° কার্বনে সুবিধাজনক; ওজোনোলাইসিস: C=C ভেঙে ২টি C=O।",
+          "trap": "CH₃CONH₂-এ মিথাইল কিটোন পরিবেশ নেই; CH₃CHO-তে α-H থাকায় ক্যানিজারো দেয় না; CH₃CHO হ্যালোফর্ম দেয় (CHI₃)।",
+          "shortcut": "২-মিথাইলপ্রোপিন → অ্যাসিটোন + HCHO; ফেনল + Zn → বেনজিন; সুক্রোজ → ইনভার্টেজ → গ্লুকোজ + ফ্রুক্টোজ; অ্যানিলিন + NaNO₂/HCl (ঠান্ডা) → ডায়াজোনিয়াম লবণ।",
+          "subject": "chemistry",
+          "subjectLabel": "রসায়ন"
+        },
+        {
+          "id": "chem-directing-decarb",
+          "title": "দিকনির্দেশক মূলক ও ডিকার্বক্সিলেশন",
+          "formula": "RCOONa+NaOH\\xrightarrow{CaO,\\ \\Delta}RH+Na_2CO_3,\\qquad \\text{o,p-directors: }-OH,-NH_2,-OCH_3,-CH_3,-X",
+          "seenIn": [
+            "২৪–২৫ Q12, Q18"
+          ],
+          "units": "m-নির্দেশক: –NO₂, –CN, –COOH, –CHO, –COR, –SO₃H; হ্যালোজেন o,p-নির্দেশক হলেও নিষ্ক্রিয়কারী।",
+          "trap": "–COOH, –CN, –CHO, –NO₂ কখনো o,p-নির্দেশক নয়; ডিকার্বক্সিলেশনে কার্বন সংখ্যা ১ কমে।",
+          "shortcut": "m-সেট মুখস্থ: NO₂, CN, COOH, CHO, COR, SO₃H; সোডিয়াম প্রোপিয়ানেট → ইথেন (CO₂ বেরিয়ে যায়)।",
+          "subject": "chemistry",
+          "subjectLabel": "রসায়ন"
+        },
+        {
+          "id": "chem-bonding-special",
+          "title": "অ্যামফোটেরিক অক্সাইড, বোরিক অ্যাসিড ও জটিল যৌগ",
+          "formula": "B_2O_3+3H_2O\\to2H_3BO_3,\\qquad [Fe(CN)_6]^{4-}:\\ Fe^{2+}\\ d^6\\ \\text{low-spin }t_{2g}^6\\ \\text{diamagnetic}",
+          "seenIn": [
+            "২৪–২৫ Q15, Q16",
+            "২৫–২৬ Q4"
+          ],
+          "units": "অ্যামফোটেরিক অক্সাইড: Al₂O₃, PbO, SnO₂, ZnO (অ্যাসিড ও ক্ষার উভয়ের সঙ্গে বিক্রিয়া করে)।",
+          "trap": "রং ও চুম্বকত্বের জন্য আংশিক পূর্ণ d-অরবিটাল/অযুগ্ম ইলেকট্রন দরকার; [Fe(CN)₆]⁴⁻ ডায়াম্যাগনেটিক, [Fe(CN)₆]³⁻ (d⁵) প্যারাম্যাগনেটিক।",
+          "shortcut": "B₂O₃ + 3H₂O → 2H₃BO₃; অ্যামফোটেরিক চিনতে Al, Pb, Sn, Zn মনে রাখুন; শক্ত ক্ষেত্র CN⁻ → নিম্ন স্পিন।",
+          "subject": "chemistry",
+          "subjectLabel": "রসায়ন"
+        },
+        {
+          "id": "chem-ph-ksp",
+          "title": "pH–pOH, Kw ও দ্রাব্যতা গুণফল (Ksp)",
+          "formula": "pH+pOH=14\\ (25^\\circ\\text{C}),\\quad pOH=-\\log[OH^-],\\quad K_w=10^{-14},\\quad M(OH)_2:\\ K_{sp}=4s^3,\\ [OH^-]=2s",
+          "seenIn": [
+            "২৪–২৫ Q3, Q7",
+            "২৫–২৬ Q9"
+          ],
+          "units": "\\(s\\) mol/L; \\(K_{sp}\\) ঘনমাত্রার সূচক অনুযায়ী একক; ২৫°C-এ \\(K_w=10^{-14}\\)।",
+          "trap": "M(OH)₂-এর জন্য \\(K_{sp}=s(2s)^2=4s^3\\), শুধু \\(s^3\\) নয়; Ba(OH)₂-এ [OH⁻] = 2×ঘনমাত্রা।",
+          "shortcut": "০.০০৫ M Ba(OH)₂ → [OH⁻]=০.০১ M → pOH ২ → pH ১২; MgO দ্রবণ ক্ষারীয় (pH>৭), CO₂ দ্রবণ অম্লীয় (pH<৭)।",
+          "subject": "chemistry",
+          "subjectLabel": "রসায়ন"
+        },
+        {
+          "id": "chem-buffer",
+          "title": "বাফার দ্রবণ — হেন্ডারসন–হ্যাসেলবালখ",
+          "formula": "pH=pK_a+\\log\\frac{[A^-]}{[HA]}",
+          "seenIn": [
+            "২৫–২৬ Q20"
+          ],
+          "units": "ঘনমাত্রা একই এককে (mol/L); অর্ধ-প্রশমনে \\([A^-]=[HA]\\)।",
+          "trap": "লগ অনুপাত মোলের অনুপাত; দুর্বল অ্যাসিড ও শক্ত ক্ষারের মিশ্রণে অর্ধ-সমতুল্য বিন্দুতে pH = pKa।",
+          "shortcut": "সমান মোল অ্যাসিড ও লবণ হলে লগ পদ ০ → pH = pKa; KOH+বেনজয়িক অ্যাসিড ১:১ হলে pH = pKa।",
+          "subject": "chemistry",
+          "subjectLabel": "রসায়ন"
+        },
+        {
+          "id": "chem-lechatelier",
+          "title": "ল্য শাতেলিয়ার নীতি, Kp–Kc ও তাপরসায়ন",
+          "formula": "K_p=K_c(RT)^{\\Delta n},\\qquad \\Delta H=\\Delta E+\\Delta nRT,\\qquad \\Delta H=\\sum\\Delta H_f(\\text{prod})-\\sum\\Delta H_f(\\text{react})",
+          "seenIn": [
+            "২৪–২৫ Q10",
+            "২৫–২৬ Q8, Q19"
+          ],
+          "units": "\\(\\Delta n\\) = গ্যাসীয় উৎপাদের মোল − গ্যাসীয় বিক্রিয়কের মোল; \\(R=0.0821\\) L·atm·mol⁻¹·K⁻¹ বা 8.314 J·mol⁻¹·K⁻¹।",
+          "trap": "চাপ বাড়লে কম গ্যাস-মোলের দিকে সরে; তাপ বাড়লে তাপশোষী দিকে; অনুঘটক K বা সাম্য অবস্থান বদলায় না; Q>K → পশ্চাৎমুখী, Q<K → সম্মুখমুখী।",
+          "shortcut": "তাপোৎপাদী বিক্রিয়ায় তাপ উৎপাদ পাশে; তাপমাত্রা কমালে ডান দিকে সরে; ΔHf-এর সূত্রে মৌলগুলোর ΔHf=0।",
+          "subject": "chemistry",
+          "subjectLabel": "রসায়ন"
+        },
+        {
+          "id": "chem-arrhenius",
+          "title": "কাইনেটিকস ও অ্যারেনিয়াস সমীকরণ",
+          "formula": "k=Ae^{-E_a/RT},\\qquad \\log k=\\log A-\\frac{E_a}{2.303RT},\\qquad \\text{slope}=-\\frac{E_a}{2.303R}",
+          "seenIn": [
+            "২৫–২৬ Q7"
+          ],
+          "units": "\\(E_a\\) J/mol (অথবা kJ/mol), \\(T\\) K, ঢালের একক K।",
+          "trap": "প্রাকৃতিক লগ \\(\\ln k\\)-এর ঢাল \\(-E_a/R\\); ভিত্তি-১০ \\(\\log k\\)-এর ঢাল \\(-E_a/(2.303R)\\) — গুলিয়ে ফেলবেন না।",
+          "shortcut": "ঢাল থেকে \\(E_a=2.303\\times8.314\\times220\\approx4210\\) J/mol = ৪.২১ kJ/mol।",
+          "subject": "chemistry",
+          "subjectLabel": "রসায়ন"
+        },
+        {
+          "id": "chem-bohr-spectrum",
+          "title": "বোর পরমাণু ও বর্ণালি",
+          "formula": "mvr=\\frac{nh}{2\\pi},\\qquad E_n=-\\frac{13.6Z^2}{n^2}\\ \\text{eV},\\qquad \\frac1\\lambda=R_H\\left(\\frac1{n_1^2}-\\frac1{n_2^2}\\right)",
+          "seenIn": [
+            "২৪–২৫ Q1",
+            "২৫–২৬ Q10"
+          ],
+          "units": "\\(R_H=1.097\\times10^7\\) m⁻¹; নিঃসরণে \\(n_2>n_1\\); কৌণিক ভরবেগের একক J·s।",
+          "trap": "কৌণিক ভরবেগ \\(nh/2\\pi\\), \\(h/2\\pi\\) বা \\(nh/2\\pi r\\) নয়; হাইড্রোজেনের \\(Z=1\\) বসাতে ভুলবেন না।",
+          "shortcut": "4→2: \\(1/\\lambda=R_H(1/4-1/16)=3R_H/16\\Rightarrow\\lambda=16/(3R_H)\\)।",
+          "subject": "chemistry",
+          "subjectLabel": "রসায়ন"
+        },
+        {
+          "id": "chem-graham-gas",
+          "title": "গ্রাহামের সূত্র ও গ্যাস সূত্র",
+          "formula": "\\frac{r_1}{r_2}=\\sqrt{\\frac{M_2}{M_1}},\\qquad \\frac{t_1}{t_2}=\\sqrt{\\frac{M_1}{M_2}},\\qquad PV=nRT",
+          "seenIn": [
+            "২৫–২৬ Q13, Q17"
+          ],
+          "units": "\\(M\\) g/mol; একই P,V,T-তে \\(r\\propto1/\\sqrt M\\), \\(t\\propto\\sqrt M\\); আদর্শ গ্যাস রেখা 0 K-এ মেলে।",
+          "trap": "হালকা গ্যাস দ্রুত নির্গত হয়, তাই খালি হতে সময় বেশি লাগে ভারী গ্যাসের: \\(t_{Ar}>t_{N_2}>t_{H_2}\\)।",
+          "shortcut": "\\(M\\): Ar 40, N₂ 28, H₂ 2 → \\(\\sqrt M\\) তুলনা করুন; সব আইসোবার ০ K = −২৭৩°C-এ মেলে।",
+          "subject": "chemistry",
+          "subjectLabel": "রসায়ন"
+        },
+        {
+          "id": "chem-quantitative",
+          "title": "পরিমাণগত রসায়ন — ppm, মোলারিটি ও টাইট্রেশন",
+          "formula": "ppm\\approx mg/L,\\qquad M=\\frac{10\\times\\%w/w\\times d}{M_w},\\qquad \\frac{M_1V_1}{n_1}=\\frac{M_2V_2}{n_2}",
+          "seenIn": [
+            "২৪–২৫ Q4, Q11, Q19"
+          ],
+          "units": "বিরল জলীয় দ্রবণে ppm ≈ mg/L; ১% = \\(10^4\\) ppm; \\(M\\) mol/L।",
+          "trap": "n-ফ্যাক্টর ভুলই বেশিরভাগ ভুলের মূল: অম্লীয় মাধ্যমে KMnO₄ n=5, H₂SO₄ n=2, NaOH n=1; ঘনমাত্রা ও আয়তনের একক মিলিয়ে নিন।",
+          "shortcut": "\\(1\\times10^{-2}\\) mol Cl⁻ = 0.355 g/L = 355 ppm; টাইট্রেশনে মোল অনুপাতের সমতুল্যতা ব্যবহার করুন।",
+          "subject": "chemistry",
+          "subjectLabel": "রসায়ন"
+        },
+        {
+          "id": "chem-electrochem",
+          "title": "তড়িৎ রসায়ন — কোষ বিভব, ΔG ও নের্নস্ট",
+          "formula": "E^\\circ_{cell}=E^\\circ_{cathode}-E^\\circ_{anode},\\qquad \\Delta G^\\circ=-nFE^\\circ,\\qquad E=E^\\circ-\\frac{0.059}{n}\\log Q",
+          "seenIn": [
+            "২৪–২৫ Q9",
+            "২৫–২৬ Q6, Q16"
+          ],
+          "units": "\\(E^\\circ\\) ভোল্ট, \\(F=96500\\) C/mol, ২৫°C-এ 0.059 V ধ্রুবক।",
+          "trap": "জারণ বিভব দেওয়া থাকলে চিহ্ন উল্টাতে হবে; স্যাক্রিফিশিয়াল অ্যানোডকে সুরক্ষিত ধাতুর চেয়ে বেশি সক্রিয় (কম \\(E^\\circ\\)) হতে হবে।",
+          "shortcut": "\\(E^\\circ_{cell}=E^\\circ_{red(cathode)}-E^\\circ_{red(anode)}\\): Cd²⁺/Cd −0.40 V; Al −1.66 V বেশি সক্রিয় → Cd-কে রক্ষা করে, Ni (−0.25 V) নয়।",
+          "subject": "chemistry",
+          "subjectLabel": "রসায়ন"
+        },
+        {
+          "id": "chem-lab-msds",
+          "title": "ল্যাবরেটরির নিরাপত্তা ও MSDS",
+          "formula": "\\text{MSDS}=\\text{Material Safety Data Sheet}",
+          "seenIn": [
+            "২৪–২৫ Q2"
+          ],
+          "units": "রাসায়নিকের ঝুঁকি, প্রথম চিকিৎসা, আগুন-নির্বাপণ ও সুরক্ষা তথ্যের নথি।",
+          "trap": "“Material” — Mass/Master নয়; “Safety Data Sheet”।",
+          "shortcut": "সরাসরি রিকল প্রশ্ন; MSDS-এর পূর্ণরূপ ও কাজ মনে রাখলেই যথেষ্ট।",
+          "subject": "chemistry",
+          "subjectLabel": "রসায়ন"
+        }
+      ]
+    },
+    "math": {
+      "label": "উচ্চতর গণিত",
+      "cards": [
+        {
+          "id": "math-conic-forms",
+          "title": "কনিকের প্রমিত রূপ ও উৎকেন্দ্রিকতা",
+          "formula": "y^2=4ax\\ (\\text{focus }(a,0),\\ \\text{directrix }x=-a);\\quad \\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1,\\ e=\\sqrt{1-\\frac{b^2}{a^2}};\\quad \\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1,\\ e=\\sqrt{1+\\frac{b^2}{a^2}}",
+          "seenIn": [
+            "২৪–২৫ Q10, Q13, Q14, Q17",
+            "২৫–২৬ Q1, Q12, Q13, Q17, Q19, Q20"
+          ],
+          "units": "উপবৃত্তে \\(0<e<1\\), অধিবৃত্তে \\(e>1\\); \\(a\\) সর্বদা ধনাত্মক পদের হর; আড়অক্ষ \\(2a\\), অনুবন্ধী অক্ষ \\(2b\\) (অধিবৃত্ত)।",
+          "trap": "স্থানান্তরিত কনিকে আগে complete square করুন; \\(x^2\\)-এর নিচের হর সবসময় \\(a^2\\) নয় — বড় হরটি \\(a^2\\)।",
+          "shortcut": "\\(25x^2+16y^2=400\\Rightarrow x^2/16+y^2/25=1\\): \\(b=4,a=5,e=3/5\\); \\(9x^2-16y^2-18x-64y-199=0\\Rightarrow (y+2)^2/9-(x-1)^2/16=1\\): অক্ষ ৬ ও ৮।",
+          "subject": "math",
+          "subjectLabel": "উচ্চতর গণিত"
+        },
+        {
+          "id": "math-conic-params",
+          "title": "কনিকের প্যারামেট্রিক রূপ, মেরু রূপ ও স্পর্শ শর্ত",
+          "formula": "\\text{Hyperbola: }(a\\sec\\theta,b\\tan\\theta);\\quad r=2a\\sin\\theta\\ (\\text{circle});\\quad c^2=a^2m^2-b^2\\ (\\text{hyperbola}),\\quad c=\\frac am\\ (\\text{parabola}),\\quad c^2=a^2m^2+b^2\\ (\\text{ellipse})",
+          "seenIn": [
+            "২৪–২৫ Q10, Q14",
+            "২৫–২৬ Q13, Q17, Q20"
+          ],
+          "units": "\\(y=mx+c\\) রেখার ক্ষেত্রে \\(c\\) y-অক্ষচ্ছেদ, \\(m\\) ঢাল; মেরু সমীকরণ \\(r=2a\\sin\\theta\\) একটি বৃত্ত নির্দেশ করে।",
+          "trap": "উপবৃত্ত ও অধিবৃত্তের স্পর্শ শর্তে চিহ্ন আলাদা; পরাবৃত্তে \\(c=a/m\\) (অর্থাৎ \\(cm=a\\)); \\(e>1\\) হলে কনিক অধিবৃত্ত।",
+          "shortcut": "\\(e\\) থেকে কনিকের ধরন আগে ঠিক করুন; স্পর্শ শর্তে সরাসরি \\(a,b,m\\) বসিয়ে \\(c\\) যাচাই করুন।",
+          "subject": "math",
+          "subjectLabel": "উচ্চতর গণিত"
+        },
+        {
+          "id": "math-circle",
+          "title": "বৃত্ত, কেন্দ্র, ব্যাসার্ধ ও জ্যা",
+          "formula": "x^2+y^2+2gx+2fy+c=0:\\ C=(-g,-f),\\ r=\\sqrt{g^2+f^2-c}",
+          "seenIn": [
+            "২৪–২৫ Q7",
+            "২৫–২৬ Q9"
+          ],
+          "units": "বৃত্তের সাধারণ সমীকরণে \\(x^2,y^2\\)-এর সহগ সমান ও \\(xy\\)-পদ শূন্য হতে হবে।",
+          "trap": "জ্যার মধ্যবিন্দু ও কেন্দ্র যোগ করা রেখা জ্যার লম্ব; মূলবিন্দুগামী বৃত্তের ক্ষেত্রে ধ্রুবক \\(c=0\\)।",
+          "shortcut": "মূলবিন্দুগামী ও অক্ষদ্বয়কে ৪ এককে ছেদকারী বৃত্তের কেন্দ্র (২,২), ব্যাসার্ধ \\(2\\sqrt2\\), ব্যাস \\(4\\sqrt2\\)।",
+          "subject": "math",
+          "subjectLabel": "উচ্চতর গণিত"
+        },
+        {
+          "id": "math-differentiation",
+          "title": "অন্তরীকরণের মৌলিক সূত্র ও সর্বোচ্চ-সর্বনিম্ন",
+          "formula": "(x^n)^\\prime=nx^{n-1},\\quad (\\sin x)^\\prime=\\cos x,\\quad (\\cos x)^\\prime=-\\sin x,\\quad (\\ln x)^\\prime=\\frac1x,\\quad (uv)^\\prime=u^\\prime v+uv^\\prime",
+          "seenIn": [
+            "২৪–২৫ Q2, Q5, Q19",
+            "২৫–২৬ Q2, Q6"
+          ],
+          "units": "\\(f^\\prime(x)=0\\) শুধু প্রয়োজনীয় শর্ত; সর্বোচ্চ/সর্বনিম্ন নিশ্চিত করতে \\(f^{\\prime\\prime}(x)\\)-এর চিহ্ন দেখুন।",
+          "trap": "\\(|\\sin x|\\), \\(x=n\\pi\\)-তে অন্তরীকরণযোগ্য নয় (cusp); দ্বিঘাত ফাংশনের শীর্ষবিন্দু \\(x=-b/(2a)\\); চেইন রুলে ভেতরের ফাংশনের অন্তরক গুণ করতে ভুলবেন না।",
+          "shortcut": "\\(\\sin(3\\sin^{-1}x)\\)-এ \\(\\sin3\\theta\\) সূত্র দ্রুত; \\(f^{\\prime\\prime}>0\\) হলে সর্বনিম্ন, \\(f^{\\prime\\prime}<0\\) হলে সর্বোচ্চ।",
+          "subject": "math",
+          "subjectLabel": "উচ্চতর গণিত"
+        },
+        {
+          "id": "math-limits-logdiff",
+          "title": "লিমিট ও লগারিদমিক অন্তরীকরণ",
+          "formula": "\\lim_{x\\to0}\\frac{\\sin x}{x}=1,\\qquad \\lim_{x\\to0}\\frac{1-\\cos x}{x^2}=\\frac12,\\qquad \\frac{d}{dx}(x\\ln x)=\\ln x+1",
+          "seenIn": [
+            "২৫–২৬ Q2, Q6",
+            "২৪–২৫ Q19"
+          ],
+          "units": "লিমিটে \\(0/0\\) বা \\(\\infty/\\infty\\) হলে সরলীকরণ/উৎপাদক বিশ্লেষণ বা লগ নিন।",
+          "trap": "\\(\\frac{1-\\cos x}{\\sin^2 2x}\\)-এ \\(\\sin^2 2x\\approx4x^2\\) এবং \\(1-\\cos x\\approx x^2/2\\) — অনুপাত \\(1/8\\); লগের ভিত্তি বদলালে ধ্রুবক গুণক আসে।",
+          "shortcut": "ছোট \\(x\\)-এ \\(\\sin x\\approx x,\\ 1-\\cos x\\approx x^2/2\\); \\(\\ln f\\)-এর অন্তরক \\(f^\\prime/f\\)।",
+          "subject": "math",
+          "subjectLabel": "উচ্চতর গণিত"
+        },
+        {
+          "id": "math-integration",
+          "title": "যোগজীকরণ ও জোড়-বিজোড় শর্টকাট",
+          "formula": "\\int x^n dx=\\frac{x^{n+1}}{n+1}+C\\ (n\\neq-1),\\quad \\int\\frac{dx}{x}=\\ln|x|+C,\\quad \\int_{-a}^{a}f(x)dx=0\\ (\\text{odd}),\\quad =2\\int_0^a f(x)dx\\ (\\text{even})",
+          "seenIn": [
+            "২৪–২৫ Q6, Q9",
+            "২৫–২৬ Q16"
+          ],
+          "units": "নির্দিষ্ট যোগজে সীমা বসিয়ে ঊর্ধ্বসীমা − নিম্নসীমা; অনির্দিষ্ট যোগজে \\(C\\) যোগ করুন।",
+          "trap": "\\(x^{-1}\\)-এর জন্য \\(\\ln|x|\\), সাধারণ সূত্র \\(x^0/0\\) নয়; জোড়/বিজোড় চেনার আগে ফাংশনটি \\(f(-x)\\) দিয়ে যাচাই করুন।",
+          "shortcut": "\\(\\int_{-1}^1(x+|x|)dx\\): \\(x\\) বিজোড় অংশ ০, \\(|x|\\) জোড় অংশ \\(2\\times\\frac12=1\\); \\(\\int\\frac{dx}{x+\\sqrt x}\\)-এ \\(t=\\sqrt x\\) ধরুন → \\(2\\ln(1+\\sqrt x)+C\\)।",
+          "subject": "math",
+          "subjectLabel": "উচ্চতর গণিত"
+        },
+        {
+          "id": "math-trig-identities",
+          "title": "ত্রিকোণমিতিক অভেদ ও সর্বোচ্চ-সর্বনিম্ন",
+          "formula": "\\sin3\\theta=3\\sin\\theta-4\\sin^3\\theta,\\quad \\tan(A\\pm B)=\\frac{\\tan A\\pm\\tan B}{1\\mp\\tan A\\tan B},\\quad a\\sin x+b\\cos x\\leq\\sqrt{a^2+b^2}",
+          "seenIn": [
+            "২৪–২৫ Q3, Q15",
+            "২৫–২৬ Q5, Q7, Q8"
+          ],
+          "units": "ত্রিভুজে \\(A+B+C=\\pi\\); \\(\\tan15^\\circ=2-\\sqrt3\\), \\(\\tan75^\\circ=2+\\sqrt3\\); রেডিয়ান ও ডিগ্রি মিশাবেন না।",
+          "trap": "\\(\\sin3\\theta\\)-এর সহগ \\(3,-4\\) মনে রাখুন; \\(\\tan(A+B)\\)-এর হরে \\(1-\\tan A\\tan B\\), \\(\\tan(A-B)\\)-তে \\(1+\\tan A\\tan B\\)।",
+          "shortcut": "\\(a\\sin x+b\\cos x\\)-এর সর্বোচ্চ \\(\\sqrt{a^2+b^2}\\), সর্বনিম্ন \\(-\\sqrt{a^2+b^2}\\); \\(\\cos3\\theta=4\\cos^3\\theta-3\\cos\\theta\\)।",
+          "subject": "math",
+          "subjectLabel": "উচ্চতর গণিত"
+        },
+        {
+          "id": "math-trig-equations",
+          "title": "সাধারণ সমাধান ও বিপরীত ত্রিকোণমিতি",
+          "formula": "\\sin\\theta=\\sin\\alpha\\Rightarrow\\theta=n\\pi+(-1)^n\\alpha,\\quad \\cos\\theta=\\cos\\alpha\\Rightarrow\\theta=2n\\pi\\pm\\alpha,\\quad \\sin^{-1}x+\\cos^{-1}x=\\frac\\pi2",
+          "seenIn": [
+            "২৪–২৫ Q12, Q15",
+            "২৫–২৬ Q7"
+          ],
+          "units": "\\(\\sin^{-1}x\\)-এর প্রধান মান \\([-\\pi/2,\\pi/2]\\), \\(\\cos^{-1}x\\)-এর \\([0,\\pi]\\); \\(n\\in\\mathbb{Z}\\)।",
+          "trap": "\\(\\sin\\)-এর সাধারণ সমাধানে \\(n\\pi+(-1)^n\\alpha\\), \\(\\cos\\)-এ \\(2n\\pi\\pm\\alpha\\); বিপরীত ত্রিকোণমিতির সমীকরণে ডোমেন ও মান পরীক্ষা করুন।",
+          "shortcut": "\\(2\\sin^{-1}x-\\cos^{-1}x=\\pi/2\\): \\(\\cos^{-1}x=\\pi/2-\\sin^{-1}x\\) বসিয়ে \\(3\\sin^{-1}x=\\pi\\) → \\(x=\\sqrt3/2\\)।",
+          "subject": "math",
+          "subjectLabel": "উচ্চতর গণিত"
+        },
+        {
+          "id": "math-matrix",
+          "title": "ম্যাট্রিক্স, নির্ণায়ক ও ট্রেস",
+          "formula": "A^{-1}=\\frac{\\operatorname{adj}A}{|A|},\\quad \\operatorname{adj}(kA)=k^{n-1}\\operatorname{adj}A,\\quad |kA|=k^n|A|,\\quad \\operatorname{Tr}(AA^{-1})=\\operatorname{Tr}(I_n)=n",
+          "seenIn": [
+            "২৪–২৫ Q1",
+            "২৫–২৬ Q11, Q14"
+          ],
+          "units": "\\(n\\times n\\) ম্যাট্রিক্সের জন্য সূত্র; \\(|A|\\neq0\\) হলে \\(A^{-1}\\) বিদ্যমান; \\(3\\times3\\)-এ \\(\\operatorname{adj}(2A)=4\\operatorname{adj}A\\)।",
+          "trap": "\\(|A+B|\\neq|A|+|B|\\) এবং \\(A^2=I\\Rightarrow A=\\pm I\\) নয়; \\(A^{-1}A=I\\)-এর ট্রেস \\(n\\), শূন্য নয়।",
+          "shortcut": "\\(\\operatorname{Tr}(I_3)=3\\); ঘূর্ণন ম্যাট্রিক্সের নির্ণায়ক \\(\\cos^2\\theta+\\sin^2\\theta=1\\)।",
+          "subject": "math",
+          "subjectLabel": "উচ্চতর গণিত"
+        },
+        {
+          "id": "math-complex",
+          "title": "জটিল সংখ্যা",
+          "formula": "i^2=-1,\\quad \\frac1i=-i,\\quad |z|=\\sqrt{x^2+y^2},\\quad \\arg\\left(\\frac{z_1}{z_2}\\right)=\\arg z_1-\\arg z_2",
+          "seenIn": [
+            "২৪–২৫ Q11",
+            "২৫–২৬ Q18"
+          ],
+          "units": "\\(z=x+iy\\); মডুলাস \\(|z|\\geq0\\); আর্গুমেন্ট চতুর্ভাগ অনুযায়ী ঠিক করুন (radian)।",
+          "trap": "\\((i-1/i)=i-(-i)=2i\\), শূন্য নয়; \\(\\arg z_1z_2=\\arg z_1+\\arg z_2\\), ভাগে বিয়োগ।",
+          "shortcut": "\\((i-1/i)^3=(2i)^3=-8i\\), মডুলাস ৮; \\(\\sqrt{-1}=i\\)।",
+          "subject": "math",
+          "subjectLabel": "উচ্চতর গণিত"
+        },
+        {
+          "id": "math-polynomial",
+          "title": "বহুপদী সমীকরণের মূল",
+          "formula": "\\alpha+\\beta=-\\frac ba,\\qquad \\alpha\\beta=\\frac ca;\\qquad x^2-p(x+1)+c=0\\Rightarrow x^2-px+(c-p)=0",
+          "seenIn": [
+            "২৪–২৫ Q8",
+            "২৫–২৬ Q4"
+          ],
+          "units": "দ্বিঘাত \\(ax^2+bx+c=0\\)-এর মূল \\(\\alpha,\\beta\\); সমীকরণ গঠনে \\(x^2-(\\text{মূলের যোগফল})x+(\\text{গুণফল})=0\\)।",
+          "trap": "চিহ্ন ভুল এড়াতে যোগফল \\(-b/a\\) ও গুণফল \\(c/a\\) সূত্রে বসান; মূল প্রতিস্থাপনে \\(x\\to1/x\\) করলে সমীকরণের সহগ উল্টে যায়।",
+          "shortcut": "মূলদ্বয়ের প্রতিস্থাপিত রাশি \\((a+1)(b+1)=ab+a+b+1=(c-p)+p+1=c+1\\)।",
+          "subject": "math",
+          "subjectLabel": "উচ্চতর গণিত"
+        },
+        {
+          "id": "math-line",
+          "title": "সরলরেখা ও প্রতিফলন",
+          "formula": "m=\\frac{y_2-y_1}{x_2-x_1},\\qquad y-y_1=m(x-x_1),\\qquad m_1=m_2\\ (\\parallel),\\qquad m_1m_2=-1\\ (\\perp)",
+          "seenIn": [
+            "২৪–২৫ Q4, Q16",
+            "২৫–২৬ Q10"
+          ],
+          "units": "\\(y=mx+c\\)-এ \\(m\\) ঢাল, \\(c\\) y-অক্ষচ্ছেদ; লম্ব দূরত্ব \\(\\frac{|ax_1+by_1+c|}{\\sqrt{a^2+b^2}}\\)।",
+          "trap": "ঢাল অসীম হলে রেখা উল্লম্ব; প্রতিফলনে x-অক্ষে প্রতিফলিত বিন্দু \\((x,-y)\\) এবং রেখার সমীকরণে y-এর চিহ্ন বদলায়।",
+          "shortcut": "দুটি বিন্দু দিয়ে রেখা: সরাসরি দুই-বিন্দু রূপ; প্রতিফলন প্রশ্নে প্রথমে প্রতিবিম্ব বিন্দু বের করে মূল রেখার সঙ্গে ছেদ করুন।",
+          "subject": "math",
+          "subjectLabel": "উচ্চতর গণিত"
+        },
+        {
+          "id": "math-statics-projectile",
+          "title": "স্থিতিবিদ্যা, লব্ধি বল ও প্রাস",
+          "formula": "R=\\sqrt{F_1^2+F_2^2+2F_1F_2\\cos\\theta},\\quad \\tan\\alpha=\\frac{F_2\\sin\\theta}{F_1+F_2\\cos\\theta},\\quad T=\\frac{2u\\sin\\theta}{g},\\quad H=\\frac{u^2\\sin^2\\theta}{2g},\\quad R=\\frac{u^2\\sin2\\theta}{g}",
+          "seenIn": [
+            "২৪–২৫ Q18, Q20",
+            "২৫–২৬ Q3, Q15"
+          ],
+          "units": "বল নিউটন (N), কোণ ডিগ্রি/রেডিয়ান, প্রাসের উচ্চতা ও পাল্লা মিটার, সময় সেকেন্ড।",
+          "trap": "\\(120^\\circ\\)-এ \\(\\cos\\theta=-1/2\\) (ধনাত্মক নয়); খাড়া নিক্ষেপে পাল্লা ০; সর্বোচ্চ পাল্লা \\(45^\\circ\\)-এ।",
+          "shortcut": "\\(Q\\) ও \\(2Q\\) বল \\(120^\\circ\\)-এ: \\(R^2=Q^2+4Q^2+2(Q)(2Q)(-1/2)=3Q^2\\Rightarrow R=\\sqrt3Q\\)।",
+          "subject": "math",
+          "subjectLabel": "উচ্চতর গণিত"
+        }
+      ]
+    },
+    "biology": {
+      "label": "জীববিজ্ঞান",
+      "cards": [
+        {
+          "id": "bio-cell-membrane",
+          "title": "কোষঝিল্লি, পরিবহন ও রাইবোসোম",
+          "formula": "\\text{Fluid mosaic: phospholipid bilayer + integral/peripheral proteins};\\quad 70S\\to\\text{prokaryote},\\quad 80S\\to\\text{eukaryote}",
+          "seenIn": [
+            "২৪–২৫ Q6, Q8, Q16",
+            "২৫–২৬ Q16"
+          ],
+          "units": "অতিপারmeable/hypertonic দ্রবণে জল বেরিয়ে যায় → প্লাজমোলাইসিস; হাইপোটনিক দ্রবণে কোষ ফুলে ওঠে/ফেটে যায়।",
+          "trap": "70S রাইবোসোম prokaryote (ব্যাকটেরিয়া), 80S eukaryote (ছত্রাক/প্রোটিস্ট); integral protein ঝিল্লিতে অন্তর্নিহিত, peripheral বাইরে।",
+          "shortcut": "“70 prokaryote, 80 eukaryote”; hyper = shrink, hypo = swell।",
+          "subject": "biology",
+          "subjectLabel": "জীববিজ্ঞান"
+        },
+        {
+          "id": "bio-biomolecules",
+          "title": "DNA–RNA ও নিউক্লিক অ্যাসিড",
+          "formula": "\\text{DNA: deoxyribose, }A=T,\\ G\\equiv C;\\quad \\text{RNA: ribose, }A=U;\\quad \\text{tRNA: cloverleaf};\\quad \\text{rRNA: most abundant in ribosome}",
+          "seenIn": [
+            "২৪–২৫ Q14, Q18",
+            "২৫–২৬ Q1, Q7, Q9, Q10, Q20"
+          ],
+          "units": "পেন্টোজ শর্করার পার্থক্য \\(2^\\prime\\)-কার্বনে: RNA-তে OH আছে, DNA-তে নেই; tRNA ত্রিপত্রক/ক্লোভারলিফ।",
+          "trap": "DNA সাধারণত দ্বিসূত্রক হেলিক্স, RNA সাধারণত একসূত্রক; রাইবোসোমে সবচেয়ে বেশি RNA হলো rRNA; “biological knives” = প্রোটিন/restriction endonuclease।",
+          "shortcut": "“DNA has T ও deoxyribose; RNA has U ও ribose”; প্লাজমিড = বৃত্তাকার দ্বিসূত্রক DNA।",
+          "subject": "biology",
+          "subjectLabel": "জীববিজ্ঞান"
+        },
+        {
+          "id": "bio-cell-division-genetics",
+          "title": "অ্যাপোপটোসিস, ক্রোমোজোম সংখ্যা ও জিনতত্ত্ব",
+          "formula": "\\text{Apoptosis = programmed cell death; necrosis = uncontrolled};\\quad \\text{rice }2n=24,\\quad \\text{wheat }42,\\quad \\text{jute }14;\\quad \\text{insulin gene: chr }11",
+          "seenIn": [
+            "২৪–২৫ Q2, Q7, Q17",
+            "২৫–২৬ Q13, Q16"
+          ],
+          "units": "হিমোফিলিয়া X-লিঙ্কড রিসেসিভ; হাইপারট্রাইকোসিস Y-লিঙ্কড; মাইটোসিসে ২টি সমজাতীয় ডিপ্লয়েড কোষ, মায়োসিসে ৪টি হ্যাপ্লয়েড।",
+          "trap": "অ্যাপোপটোসিস প্রোগ্রামড/নিয়ন্ত্রিত, নেক্রোসিস অনিয়ন্ত্রিত; ছেলের হিমোফিলিয়া বাহকের মা থেকে একটি X পেলেই প্রকাশ পায়, মেয়ের জন্য বাবা রোগী + মা বাহক প্রয়োজন।",
+          "shortcut": "ধান ২৪, গম ৪২, পাট ১৪; ইনসুলিন জিন ১১ নম্বর ক্রোমোজোমে।",
+          "subject": "biology",
+          "subjectLabel": "জীববিজ্ঞান"
+        },
+        {
+          "id": "bio-photosynthesis",
+          "title": "সালোকসংশ্লেষণ ও উদ্ভিদ পুষ্টি",
+          "formula": "\\text{Light reaction: grana (thylakoid)};\\quad \\text{Dark reaction: stroma};\\quad \\lambda_{\\text{peak}}\\approx430\\text{–}450\\ \\text{nm (blue-violet)}",
+          "seenIn": [
+            "২৪–২৫ Q1, Q5, Q20",
+            "২৫–২৬ Q18"
+          ],
+          "units": "সালোকসংশ্লেষণের সর্বোচ্চ হার নীল-বেগুনি ৪৩০–৪৫০ nm; ক্লোরোফিল সবুজ প্রতিফলিত করে।",
+          "trap": "গ্রানা = থাইলাকয়েডের স্তূপ (আলোক বিক্রিয়া), স্ট্রোমা = তরল (অন্ধকার বিক্রিয়া); অণুপুষ্টি: Fe, Zn, Mn, Cu, B, Mo, Cl; N, P, K, Ca, Mg, S ব্যাপক পুষ্টি।",
+          "shortcut": "আলো হলে গ্রানা, অন্ধকার হলে স্ট্রোমা; Fe ও Zn অণুপুষ্টি — মুখস্থ রাখুন।",
+          "subject": "biology",
+          "subjectLabel": "জীববিজ্ঞান"
+        },
+        {
+          "id": "bio-biotech",
+          "title": "জীবপ্রযুক্তি — টিস্যু কালচার, Bt ও প্লাজমিড",
+          "formula": "\\text{Totipotency}\\to\\text{tissue culture};\\quad \\text{meristem culture}\\to\\text{virus-free plant};\\quad \\text{Bt Cry toxin}\\to\\text{gut membrane damage};\\quad \\text{plasmid = circular dsDNA}",
+          "seenIn": [
+            "২৪–২৫ Q19",
+            "২৫–২৬ Q3, Q6, Q7, Q19"
+          ],
+          "units": "মেরিস্টেম টিস্যু দ্রুত বিভাজনশীল ও ভাইরাসমুক্ত; Bt জিন ব্যাকটেরিয়া Bacillus thuringiensis থেকে; বাণিজ্যিক α-অ্যামাইলেজ Bacillus licheniformis/subtilis থেকে।",
+          "trap": "Bt বেগুনের Cry প্রোটিন পোকার অন্ত্রের ঝিল্লি নষ্ট করে (পোকার DNA নয়); প্লাজমিড ক্রোমোজোমের বাইরে আলাদা বৃত্তাকার dsDNA; ইনসুলিন জিন ১১ নম্বর ক্রোমোজোমে।",
+          "shortcut": "“মেরিস্টেম = ভাইরাসমুক্ত; Bt = অন্ত্রের ঝিল্লি; প্লাজমিড = বৃত্তাকার dsDNA”।",
+          "subject": "biology",
+          "subjectLabel": "জীববিজ্ঞান"
+        },
+        {
+          "id": "bio-immunity-microbes",
+          "title": "অণুজীব, অনাক্রম্যতা ও ইমিউনোগ্লোবিউলিন",
+          "formula": "\\text{Coronavirus: ssRNA};\\quad \\text{IgG }70\\text{–}80\\%,\\ \\text{IgA mucosa/milk},\\ \\text{IgM pentamer first},\\ \\text{IgE allergy};\\quad \\text{Gram+ teichoic acid}",
+          "seenIn": [
+            "২৪–২৫ Q10, Q12, Q13",
+            "২৫–২৬ Q5, Q8"
+          ],
+          "units": "কোষ-মধ্যস্থ অনাক্রম্যতায় T-কোষ; অ্যান্টিবডি-মধ্যস্থতায় B-কোষ → প্লাজমা কোষ → ইমিউনোগ্লোবিউলিন।",
+          "trap": "করোনাভাইরাস ssRNA (dsRNA নয়); IgG রক্তে সর্বাধিক, IgA শ্লেষ্মা ও মায়ের দুধে (secretory IgA), IgM প্রথম প্রতিক্রিয়ায় পেন্টামার, IgE অ্যালার্জিতে; Gram-positive ব্যাকটেরিয়ায় টিকোয়িক অ্যাসিড (Staphylococcus aureus)।",
+          "shortcut": "“I-G-G most, I-g-A mucosal, I-g-M first, I-g-E allergy”; agglutination = অ্যান্টিজেন-অ্যান্টিবডি জমাট, opsonization = ফ্যাগোসাইটোসিস সহজ করা।",
+          "subject": "biology",
+          "subjectLabel": "জীববিজ্ঞান"
+        },
+        {
+          "id": "bio-respiration-rq",
+          "title": "শ্বসন, গ্লাইকোলাইসিস ও শ্বসনিক হার (RQ)",
+          "formula": "\\text{Glycolysis: cytoplasm, 10 enzymes}:\\ \\text{glucose}\\to2\\text{ pyruvate}+2\\text{ ATP}+2\\text{ NADH};\\quad RQ=\\frac{CO_2}{O_2}",
+          "seenIn": [
+            "২৪–২৫ Q9",
+            "২৫–২৬ Q2, Q14"
+          ],
+          "units": "RQ: শর্করা ১.০, প্রোটিন ≈০.৮, চর্বি ০.৭, প্রোপিয়নিক অ্যাসিড ≈০.৮৬; ক্রেবস চক্র মাইটোকন্ড্রিয়ায়।",
+          "trap": "গ্লাইকোলাইসিস অক্সিজেন ছাড়াই সাইটোপ্লাজমে ঘটে; প্রোপিয়নিক অ্যাসিডের RQ হিসাব: \\(C_3H_6O_2+3.5O_2\\to3CO_2+3H_2O\\), \\(RQ=3/3.5\\approx0.86\\)।",
+          "shortcut": "শর্করা ১, প্রোটিন ০.৮, চর্বি ০.৭; গ্লাইকোলাইসিসে ১০টি এনজাইম ও নিট ATP ২।",
+          "subject": "biology",
+          "subjectLabel": "জীববিজ্ঞান"
+        },
+        {
+          "id": "bio-animal-diversity",
+          "title": "প্রাণীর বিভিন্নতা ও শারীরতাত্ত্বিক বৈশিষ্ট্য",
+          "formula": "\\text{Porifera: choanocyte};\\quad \\text{Cnidaria (Hydra): nematocyst};\\quad \\text{Platyhelminthes: flame cell};\\quad \\text{grasshopper: ecdysone/molting};\\quad \\text{rohu: gill raker}",
+          "seenIn": [
+            "২৪–২৫ Q3, Q4",
+            "২৫–২৬ Q15, Q17"
+          ],
+          "units": "Hydra-র মেসোগ্লিয়া ≈১০০ nm; ঘাসফড়িংয়ে মোল্টিং/ইনস্টার/একডাইসোন; রুই মাছে গিল রেকার খাদ্য ছেঁকে; মৌমাছিতে প্রোপোলিস।",
+          "trap": "Porifera-তে কোয়ানোসাইট, Cnidaria-তে নেমাটোসিস্ট, Platyhelminthes-এ ফ্লেম সেল; গিল রেকার = ছাকনি, গিল ল্যামেলা = শ্বাসকার্য।",
+          "shortcut": "“Porifera→choanocyte, Cnidaria→nematocyst, Platyhelminthes→flame cell”।",
+          "subject": "biology",
+          "subjectLabel": "জীববিজ্ঞান"
+        },
+        {
+          "id": "bio-digestion-metabolism",
+          "title": "পরিপাক, বিপাক ও রোগ",
+          "formula": "\\text{Lipogenesis}\\to\\text{fat/cholesterol}\\to\\text{atherosclerosis/heart disease};\\quad \\text{hyperuricosuria}=\\text{uric acid excess from purine (guanine)}",
+          "seenIn": [
+            "২৫–২৬ Q4, Q11, Q12"
+          ],
+          "units": "অতিরিক্ত গ্লুকোজ লাইপোজেনেসিসে চর্বিতে রূপান্তরিত হয়; পিউরিন (গুয়ানিন) বিপাকে ইউরিক অ্যাসিড বেশি হলে হাইপারইউরিকোসুরিয়া/গাউট।",
+          "trap": "হাইপারইউরিকোসুরিয়া ≠ ইউরিয়া বেশি; লাইপোজেনেসিস চর্বি তৈরি করে, প্রোটিন নয়; হৃদরোগের ঝুঁকি কোলেস্টেরল/চর্বি জমার সঙ্গে সম্পর্কিত।",
+          "shortcut": "“লাইপো = চর্বি → প্লাক → হৃদরোগ; পিউরিন/গুয়ানিন → ইউরিক অ্যাসিড”।",
+          "subject": "biology",
+          "subjectLabel": "জীববিজ্ঞান"
+        },
+        {
+          "id": "bio-ecology-conservation",
+          "title": "পরিবেশ, বিস্তার ও সংরক্ষণ",
+          "formula": "\\text{Endangered bird in Bangladesh: }Buceros\\ bicornis\\ \\text{(great hornbill)}",
+          "seenIn": [
+            "২৫–২৬ Q11"
+          ],
+          "units": "জীবমণ্ডল (biosphere) = পৃথিবীর জীবজগৎ ও পরিবেশের সমন্বিত অংশ; বিপন্ন প্রজাতি সংরক্ষণে অভয়ারণ্য/জাতীয় উদ্যান ভূমিকা রাখে।",
+          "trap": "*Buceros bicornis* = great hornbill (দুই শিংওয়ালা ধনেশ), বাংলাদেশের বিপন্ন পাখি; বৈজ্ঞানিক নাম সঠিকভাবে মনে রাখুন।",
+          "shortcut": "বিপন্ন পাখি প্রশ্নে *Buceros bicornis* (great hornbill) চিনলেই উত্তর।",
+          "subject": "biology",
+          "subjectLabel": "জীববিজ্ঞান"
+        }
+      ]
+    },
+    "english": {
+      "label": "ইংরেজি",
+      "cards": [
+        {
+          "id": "eng-tense-conditional",
+          "title": "Tense, Conditional ও Verb Form",
+          "formula": "\\text{If}+\\text{had}+V_3,\\ \\text{would have}+V_3;\\qquad \\text{have/has been}+V\\text{-ing};\\qquad \\text{will have}+V_3",
+          "seenIn": [
+            "২৫–২৬ Q11 (conditional perfect)",
+            "২৫–২৬ Q16 (future perfect)",
+            "Grammar — tense items"
+          ],
+          "units": "Third conditional: অতীতের অপ্রকৃত শর্ত → If + past perfect, would have + past participle; Present perfect continuous: কাজ চলছে বা সদ্য শেষ হয়েছে।",
+          "trap": "Conditional-এ “would have” এর পরে V₃ বসে, V-ing নয়; Future perfect-এ “will have + V₃”; since/for-এর সঙ্গে present perfect continuous।",
+          "shortcut": "“Had followed … would not have made” প্যাটার্নটি মুখস্থ রাখুন; “by + future time” দেখলে future perfect।",
+          "subject": "english",
+          "subjectLabel": "ইংরেজি"
+        },
+        {
+          "id": "eng-clauses-transform",
+          "title": "Clause, Narration ও Sentence Transformation",
+          "formula": "\\text{Tag: }\\ldots,\\ \\text{is it not?};\\quad \\text{Compound: clause}+\\text{and/but/so}+\\text{clause};\\quad \\text{Indirect: said that}+\\text{backshift}",
+          "seenIn": [
+            "২৪–২৫ Q11, Q12, Q15",
+            "২৫–২৬ Q5, Q10, Q12, Q17"
+          ],
+          "units": "Noun clause: what/how/that + clause (কর্তা/কর্ম হিসেবে); Connector: because/although/so that; Direct narration → indirect-এ tense এক ধাপ পিছিয়ে যায়।",
+          "trap": "Tag question-এ মূল verb ও subject অনুযায়ী auxiliary ঠিক করুন (negative statement → positive tag); compound sentence-এ দুটি স্বাধীন clause, নয়তো complex/subordinate।",
+          "shortcut": "Combine করার সময় কারণ বোঝালে “because”, বিপরীত বোঝালে “but/although”; reported speech-এ প্রশ্ন হলে asked + wh-word + subject + verb।",
+          "subject": "english",
+          "subjectLabel": "ইংরেজি"
+        },
+        {
+          "id": "eng-vocab-phrasal",
+          "title": "Vocabulary, Phrasal Verb ও Idiom",
+          "formula": "\\text{call off = cancel};\\quad \\text{hang out = spend time};\\quad \\text{blow off = ignore};\\quad \\text{cry over spilt milk = regret uselessly}",
+          "seenIn": [
+            "২৪–২৫ Q1–5, Q7, Q10, Q14, Q16",
+            "২৫–২৬ Q2, Q15"
+          ],
+          "units": "Context-এ শব্দের অর্থ: “pretty cool” = quite calm/impressive, “tyrannical” = oppressive, “exigent” = demanding; synonym/antonym জোড়া: conquer ↔ surrender, vicious ↔ cruel।",
+          "trap": "Phrasal verb-এর preposition বদলালে অর্থ বদলায় (turn to/turn on/turn by); idiom আক্ষরিক অনুবাদ করবেন না; passage-এ “manacles” = shackles, “exile” = নির্বাসন।",
+          "shortcut": "“call off = cancel, blow off = ignore, turn to = seek help”; “cry over spilt milk” = অনুতাপ করে লাভ নেই।",
+          "subject": "english",
+          "subjectLabel": "ইংরেজি"
+        },
+        {
+          "id": "eng-reading",
+          "title": "Reading Comprehension — Unseen Passage",
+          "formula": "\\text{Main idea}+\\text{inference}+\\text{synonym/antonym in context};\\quad \\text{manacles}=\\text{shackles},\\quad \\text{segregation}\\leftrightarrow\\text{inclusion}",
+          "seenIn": [
+            "২৪–২৫ Q17.1–17.4",
+            "২৫–২৬ Q14.1–14.4"
+          ],
+          "units": "প্রতিটি প্যাসেজ স্টেমের নিচে ৪টি উপ-প্রশ্ন (context meaning, supported statement, inference); vote rigging = electoral fraud।",
+          "trap": "উত্তর প্যাসেজে থাকা তথ্যের মাধ্যমেই যাচাই করুন, নিজের ধারণা থেকে নয়; synonym বেছে নেওয়ার সময় প্যাসেজে ব্যবহৃত অর্থ ধরুন।",
+          "shortcut": "প্রথমে প্রশ্ন পড়ে keyword চিহ্নিত করুন → প্যাসেজে সেই অংশ খুঁজুন → option বাদ দিন; বিপরীত/অপ্রাসঙ্গিক option বাদ দিন।",
+          "subject": "english",
+          "subjectLabel": "ইংরেজি"
+        },
+        {
+          "id": "eng-literature",
+          "title": "Literature ও Literary Terms",
+          "formula": "\\text{Point of view = who tells the story};\\quad \\text{Alliteration = repetition of same initial sound};\\quad \\text{“A Mother in Mannville” = short story}",
+          "seenIn": [
+            "২৫–২৬ Q1, Q7, Q13",
+            "Literature items"
+          ],
+          "units": "Point of view (1st/3rd person), alliteration, short story recognition ও HSC নির্বাচিত পাঠের লেখক/চরিত্র/ভাবার্থ।",
+          "trap": "Alliteration = একই প্রাথমিক ধ্বনির পুনরাবৃত্তি (অক্ষরের নয়); point of view = কে গল্প বলছে, কোন দৃষ্টিকোণ থেকে।",
+          "shortcut": "“A Mother in Mannville” (Marjorie Kinnan Rawlings) ও “I Died for Beauty” (Emily Dickinson) — সাহিত্য প্রশ্নের প্রস্তুতির জন্য প্রধান।",
+          "subject": "english",
+          "subjectLabel": "ইংরেজি"
+        }
+      ]
+    }
+  }
+}

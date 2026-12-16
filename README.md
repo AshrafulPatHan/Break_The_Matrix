@@ -5,3 +5,5 @@ Jagannath university Admission Suggestion
 S.U.S.T Admission Suggestion
 [SUST Guidelines](sust-dk-review.md)
 
+
+[Web app](sust-question.html)

@@ -1,0 +1,3040 @@
+{
+  "title": "JNU A Unit — 5-Session Chapter Frequency (2017–18 to 2025–26)",
+  "sessions": [
+    "25-26",
+    "24-25",
+    "19-20",
+    "18-19",
+    "17-18"
+  ],
+  "notes": [
+    "avg_per_40 = chapter 5-session total / subject 5-session total * 40; chapter rows within each subject sum to 40.",
+    "trend delta = mean(scaled per-40 rate in 24-25 and 25-26) - mean(scaled per-40 rate in 17-18, 18-19 and 19-20).",
+    "trend mark: up if delta >= +2.0, down if delta <= -2.0, stable otherwise; — when the subject did not appear in both old and recent sessions (Bangla/English appeared only in 17-18).",
+    "Counts are items, not unique stems. 19-20 Higher Math includes one CQ_3 item with 3 sub-questions stored in sub_questions.",
+    "17-18 English includes one comprehension passage (type PASSAGE) with no attached sub-questions."
+  ],
+  "subject_order": [
+    "পদার্থবিজ্ঞান",
+    "রসায়ন",
+    "উচ্চতর গণিত",
+    "জীববিজ্ঞান",
+    "বাংলা",
+    "ইংরেজি"
+  ],
+  "subject_totals": {
+    "পদার্থবিজ্ঞান": 98,
+    "রসায়ন": 98,
+    "উচ্চতর গণিত": 97,
+    "জীববিজ্ঞান": 97,
+    "বাংলা": 18,
+    "ইংরেজি": 14
+  },
+  "subjects": {
+    "পদার্থবিজ্ঞান": {
+      "total_5_sessions": 98,
+      "session_totals": {
+        "25-26": 32,
+        "24-25": 36,
+        "19-20": 6,
+        "18-19": 6,
+        "17-18": 18
+      },
+      "chapters": [
+        {
+          "book": "১ম পত্র",
+          "chapter": "নিউটনিয়ান বলবিদ্যা",
+          "display_name": "১ম পত্র — নিউটনিয়ান বলবিদ্যা",
+          "total_5_sessions": 9,
+          "avg_per_40": 3.7,
+          "by_session": {
+            "25-26": 3,
+            "24-25": 4,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 2
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 3.75,
+            "24-25": 4.44,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 4.44
+          },
+          "trend": {
+            "delta": 2.6,
+            "mark": "↑",
+            "comparable": true
+          },
+          "question_ids": [
+            "TD3Q_gJqWtwUfVDg",
+            "pfTWYSv8YJda2O6A",
+            "AGB7dqgIYMRXRxtl",
+            "97N1cBtfswC8F7Rw",
+            "FtqaUNU6KytVsf9r",
+            "MYOyS2OT-QRF7FAt",
+            "17nGvey28K-om9hQ",
+            "9xykdF_st7BKuoOH",
+            "0gMVWqSvSgx36dZ0"
+          ]
+        },
+        {
+          "book": "১ম পত্র",
+          "chapter": "মহাকর্ষ ও অভিকর্ষ",
+          "display_name": "১ম পত্র — মহাকর্ষ ও অভিকর্ষ",
+          "total_5_sessions": 8,
+          "avg_per_40": 3.3,
+          "by_session": {
+            "25-26": 3,
+            "24-25": 4,
+            "19-20": 0,
+            "18-19": 1,
+            "17-18": 0
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 3.75,
+            "24-25": 4.44,
+            "19-20": 0.0,
+            "18-19": 6.67,
+            "17-18": 0.0
+          },
+          "trend": {
+            "delta": 1.9,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "sNdyAEX0NK15VS_I",
+            "QJ0l_yMkkTlX2GP0",
+            "cBkLvHaAWX6Y2OjJ",
+            "e2vOfcSWj-mdNyTD",
+            "FXDllcSpSpRHg4dt",
+            "HFTdjXJyfWiDRioU",
+            "ffA2xlRcCwWqTTWm",
+            "abc-P5wZ--hh3EKAlWDq"
+          ]
+        },
+        {
+          "book": "১ম পত্র",
+          "chapter": "ভেক্টর",
+          "display_name": "১ম পত্র — ভেক্টর",
+          "total_5_sessions": 7,
+          "avg_per_40": 2.9,
+          "by_session": {
+            "25-26": 1,
+            "24-25": 4,
+            "19-20": 0,
+            "18-19": 1,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 1.25,
+            "24-25": 4.44,
+            "19-20": 0.0,
+            "18-19": 6.67,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": -0.1,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "CogRb6vAgq54C6k0",
+            "TA3bLrq7711WkNKm",
+            "C_sFEqwcj0Kx-HRx",
+            "qjQiTqLuwYWrbmYa",
+            "HHHYdneOYJ3E4jhp",
+            "abc-NAqgBpxk3B2gPG0o",
+            "fxB5IcHu04-pNZE_"
+          ]
+        },
+        {
+          "book": "২য় পত্র",
+          "chapter": "তাপগতিবিদ্যা",
+          "display_name": "২য় পত্র — তাপগতিবিদ্যা",
+          "total_5_sessions": 7,
+          "avg_per_40": 2.9,
+          "by_session": {
+            "25-26": 2,
+            "24-25": 3,
+            "19-20": 1,
+            "18-19": 0,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 2.5,
+            "24-25": 3.33,
+            "19-20": 6.67,
+            "18-19": 0.0,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": -0.0,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "EIut404INj38e-Jt",
+            "dwlZOu",
+            "-Zax4bLh3CkvFuft",
+            "tXdnROtXVHVdhfZn",
+            "aWUHlr-Mzly0JrBj",
+            "dyJrTfZROgrhwUeP",
+            "XGQwZmiRAliRYIa4"
+          ]
+        },
+        {
+          "book": "২য় পত্র",
+          "chapter": "পরমাণুর মডেল ও নিউক্লিয়ার পদার্থবিজ্ঞান",
+          "display_name": "২য় পত্র — পরমাণুর মডেল ও নিউক্লিয়ার পদার্থবিজ্ঞান",
+          "total_5_sessions": 7,
+          "avg_per_40": 2.9,
+          "by_session": {
+            "25-26": 2,
+            "24-25": 2,
+            "19-20": 1,
+            "18-19": 1,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 2.5,
+            "24-25": 2.22,
+            "19-20": 6.67,
+            "18-19": 6.67,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": -2.8,
+            "mark": "↓",
+            "comparable": true
+          },
+          "question_ids": [
+            "oHTHnx34ZBujuPTP",
+            "dauhIB0bRANYVhw8",
+            "9vtAWuUJeRfAsiNb",
+            "18MiHYXdQ8MYy1s4",
+            "li_CwoaowdYOdLUj",
+            "abc-7QjGAZbVi-LI-kIn",
+            "noT_vlP3axuah4J0"
+          ]
+        },
+        {
+          "book": "২য় পত্র",
+          "chapter": "চল তড়িৎ",
+          "display_name": "২য় পত্র — চল তড়িৎ",
+          "total_5_sessions": 6,
+          "avg_per_40": 2.4,
+          "by_session": {
+            "25-26": 4,
+            "24-25": 1,
+            "19-20": 1,
+            "18-19": 0,
+            "17-18": 0
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 5.0,
+            "24-25": 1.11,
+            "19-20": 6.67,
+            "18-19": 0.0,
+            "17-18": 0.0
+          },
+          "trend": {
+            "delta": 0.8,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "b8khCLypp-APjpy0",
+            "IdAfLYtrNMXGhcMQ",
+            "yc20I2NDSk45PJ3H",
+            "5d9S62OKCQ4G-FFp",
+            "LZSyg2UBfheLutof",
+            "abc-_Ro_lgQ-GNXv2h0I"
+          ]
+        },
+        {
+          "book": "১ম পত্র",
+          "chapter": "কাজ, ক্ষমতা, ও শক্তি",
+          "display_name": "১ম পত্র — কাজ, ক্ষমতা, ও শক্তি",
+          "total_5_sessions": 5,
+          "avg_per_40": 2.0,
+          "by_session": {
+            "25-26": 2,
+            "24-25": 2,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 2.5,
+            "24-25": 2.22,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": 1.6,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "DtQu3ofKNFOmP5Jz",
+            "AKXbqz1B4Z-9zNru",
+            "DzM7qtbU1MFaNrHe",
+            "VI5gHkhq3D8uHkBP",
+            "E0WStOnWZ5KkNpbT"
+          ]
+        },
+        {
+          "book": "১ম পত্র",
+          "chapter": "তরঙ্গ",
+          "display_name": "১ম পত্র — তরঙ্গ",
+          "total_5_sessions": 5,
+          "avg_per_40": 2.0,
+          "by_session": {
+            "25-26": 2,
+            "24-25": 0,
+            "19-20": 0,
+            "18-19": 1,
+            "17-18": 2
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 2.5,
+            "24-25": 0.0,
+            "19-20": 0.0,
+            "18-19": 6.67,
+            "17-18": 4.44
+          },
+          "trend": {
+            "delta": -2.5,
+            "mark": "↓",
+            "comparable": true
+          },
+          "question_ids": [
+            "Eej0a8LHvb8hBrTI",
+            "vo_iJP4RQw_7daPs",
+            "x7w7fXDOhiMBSbtJ",
+            "liTRak7gL-rYYZc7",
+            "B86hT-aTJ_VnpXSg"
+          ]
+        },
+        {
+          "book": "২য় পত্র",
+          "chapter": "আধুনিক পদার্থ বিজ্ঞান",
+          "display_name": "২য় পত্র — আধুনিক পদার্থ বিজ্ঞান",
+          "total_5_sessions": 5,
+          "avg_per_40": 2.0,
+          "by_session": {
+            "25-26": 1,
+            "24-25": 2,
+            "19-20": 0,
+            "18-19": 1,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 1.25,
+            "24-25": 2.22,
+            "19-20": 0.0,
+            "18-19": 6.67,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": -1.2,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "OngfMdUasVm5pq7m",
+            "MmeQLaECIZTJeWS6",
+            "FEZq5ycxr35K9F7a",
+            "RL0Uqs2QTaZbRf3s",
+            "AiCzu5OFcBoZn4t6"
+          ]
+        },
+        {
+          "book": "১ম পত্র",
+          "chapter": "আদর্শ গ্যাস ও গ্যাসের গতিতত্ত্ব",
+          "display_name": "১ম পত্র — আদর্শ গ্যাস ও গ্যাসের গতিতত্ত্ব",
+          "total_5_sessions": 4,
+          "avg_per_40": 1.6,
+          "by_session": {
+            "25-26": 2,
+            "24-25": 2,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 0
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 2.5,
+            "24-25": 2.22,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 0.0
+          },
+          "trend": {
+            "delta": 2.4,
+            "mark": "↑",
+            "comparable": true
+          },
+          "question_ids": [
+            "mJEnx3uv8SbC6iUn",
+            "QqzbUivnYPhHUJRq",
+            "mPvRjueoisDK_T2J",
+            "Hk3ONUW4RhLFClIp"
+          ]
+        },
+        {
+          "book": "১ম পত্র",
+          "chapter": "পর্যায়বৃত্ত গতি",
+          "display_name": "১ম পত্র — পর্যায়বৃত্ত গতি",
+          "total_5_sessions": 4,
+          "avg_per_40": 1.6,
+          "by_session": {
+            "25-26": 0,
+            "24-25": 1,
+            "19-20": 0,
+            "18-19": 1,
+            "17-18": 2
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 0.0,
+            "24-25": 1.11,
+            "19-20": 0.0,
+            "18-19": 6.67,
+            "17-18": 4.44
+          },
+          "trend": {
+            "delta": -3.1,
+            "mark": "↓",
+            "comparable": true
+          },
+          "question_ids": [
+            "gwHKmfPJ6-y-IUN-",
+            "abc-09vILVw_GA3bV_E-",
+            "9p5vDAQiCIX_jTSk",
+            "DFkA1q3PDoM1KBQo"
+          ]
+        },
+        {
+          "book": "২য় পত্র",
+          "chapter": "তড়িৎ প্রবাহের চৌম্বক ক্রিয়া ও চৌম্বকত্ব",
+          "display_name": "২য় পত্র — তড়িৎ প্রবাহের চৌম্বক ক্রিয়া ও চৌম্বকত্ব",
+          "total_5_sessions": 4,
+          "avg_per_40": 1.6,
+          "by_session": {
+            "25-26": 1,
+            "24-25": 1,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 2
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 1.25,
+            "24-25": 1.11,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 4.44
+          },
+          "trend": {
+            "delta": -0.3,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "Dz5ewxZcGuSki3hr",
+            "BowGePXqexQC7Zxy",
+            "K_ml0ALq4bhhe-if",
+            "lX23ahfz7ez5az8v"
+          ]
+        },
+        {
+          "book": "২য় পত্র",
+          "chapter": "তড়িৎচৌম্বকীয় আবেশ",
+          "display_name": "২য় পত্র — তড়িৎচৌম্বকীয় আবেশ",
+          "total_5_sessions": 4,
+          "avg_per_40": 1.6,
+          "by_session": {
+            "25-26": 0,
+            "24-25": 3,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 0.0,
+            "24-25": 3.33,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": 0.9,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "LsnrT4a6Ze4S2a9W",
+            "Pd1_NmcWprT6-9Se",
+            "wJKwGp5KzQKsGic2",
+            "FPMaZVGiVuIGYeWk"
+          ]
+        },
+        {
+          "book": "২য় পত্র",
+          "chapter": "ভৌত আলোকবিজ্ঞান",
+          "display_name": "২য় পত্র — ভৌত আলোকবিজ্ঞান",
+          "total_5_sessions": 4,
+          "avg_per_40": 1.6,
+          "by_session": {
+            "25-26": 1,
+            "24-25": 2,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 1.25,
+            "24-25": 2.22,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": 1.0,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "pqtBU0qASnEJj5_x",
+            "AtZB15wesU2g4mG8",
+            "dzbzhzVT5LqocVAx",
+            "fPVtYHcSNPeyaOO-"
+          ]
+        },
+        {
+          "book": "২য় পত্র",
+          "chapter": "সেমিকন্ডাক্টর ও ইলেক্ট্রনিক্স",
+          "display_name": "২য় পত্র — সেমিকন্ডাক্টর ও ইলেক্ট্রনিক্স",
+          "total_5_sessions": 4,
+          "avg_per_40": 1.6,
+          "by_session": {
+            "25-26": 3,
+            "24-25": 1,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 0
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 3.75,
+            "24-25": 1.11,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 0.0
+          },
+          "trend": {
+            "delta": 2.4,
+            "mark": "↑",
+            "comparable": true
+          },
+          "question_ids": [
+            "VUGG2TtR8JwGPA6B",
+            "cvxq407gy3pwA5Ei",
+            "4Mqpdh92xOgKd3sv",
+            "_D76rrMitreBQpBP"
+          ]
+        },
+        {
+          "book": "১ম পত্র",
+          "chapter": "গতিবিদ্যা",
+          "display_name": "১ম পত্র — গতিবিদ্যা",
+          "total_5_sessions": 3,
+          "avg_per_40": 1.2,
+          "by_session": {
+            "25-26": 0,
+            "24-25": 1,
+            "19-20": 2,
+            "18-19": 0,
+            "17-18": 0
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 0.0,
+            "24-25": 1.11,
+            "19-20": 13.33,
+            "18-19": 0.0,
+            "17-18": 0.0
+          },
+          "trend": {
+            "delta": -3.9,
+            "mark": "↓",
+            "comparable": true
+          },
+          "question_ids": [
+            "XGfoxpotTGfN6tYR",
+            "alrh_P0NEgI_dRtv",
+            "oI7QFO2Qno0_osJx"
+          ]
+        },
+        {
+          "book": "১ম পত্র",
+          "chapter": "পদার্থের গাঠনিক ধর্ম",
+          "display_name": "১ম পত্র — পদার্থের গাঠনিক ধর্ম",
+          "total_5_sessions": 3,
+          "avg_per_40": 1.2,
+          "by_session": {
+            "25-26": 2,
+            "24-25": 0,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 2.5,
+            "24-25": 0.0,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": 0.5,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "4cOtJPuqVRjfOhHB",
+            "YA8fZy2hWi5BJ7Rt",
+            "1MWEPTw9sNNfUm0r"
+          ]
+        },
+        {
+          "book": "২য় পত্র",
+          "chapter": "জ্যামিতিক আলোকবিজ্ঞান",
+          "display_name": "২য় পত্র — জ্যামিতিক আলোকবিজ্ঞান",
+          "total_5_sessions": 3,
+          "avg_per_40": 1.2,
+          "by_session": {
+            "25-26": 1,
+            "24-25": 0,
+            "19-20": 1,
+            "18-19": 0,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 1.25,
+            "24-25": 0.0,
+            "19-20": 6.67,
+            "18-19": 0.0,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": -2.3,
+            "mark": "↓",
+            "comparable": true
+          },
+          "question_ids": [
+            "u6W7epSg-8g6Ifs8",
+            "9M-lJfGzesyWxgQi",
+            "Stb12hAuVhFect01"
+          ]
+        },
+        {
+          "book": "১ম পত্র",
+          "chapter": "ভৌতজগত ও পরিমাপ",
+          "display_name": "১ম পত্র — ভৌতজগত ও পরিমাপ",
+          "total_5_sessions": 2,
+          "avg_per_40": 0.8,
+          "by_session": {
+            "25-26": 1,
+            "24-25": 1,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 0
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 1.25,
+            "24-25": 1.11,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 0.0
+          },
+          "trend": {
+            "delta": 1.2,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "TDPDTA9LRH6xnxql",
+            "vwh-KPvc8fnuFW-T"
+          ]
+        },
+        {
+          "book": "২য় পত্র",
+          "chapter": "জ্যোতির্বিজ্ঞান",
+          "display_name": "২য় পত্র — জ্যোতির্বিজ্ঞান",
+          "total_5_sessions": 2,
+          "avg_per_40": 0.8,
+          "by_session": {
+            "25-26": 0,
+            "24-25": 1,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 0.0,
+            "24-25": 1.11,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": -0.2,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "-2fnjrSDa_GCsG-e",
+            "OyyEk_1l08Sa-rW5"
+          ]
+        },
+        {
+          "book": "২য় পত্র",
+          "chapter": "স্থির তড়িৎ",
+          "display_name": "২য় পত্র — স্থির তড়িৎ",
+          "total_5_sessions": 2,
+          "avg_per_40": 0.8,
+          "by_session": {
+            "25-26": 1,
+            "24-25": 1,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 0
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 1.25,
+            "24-25": 1.11,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 0.0
+          },
+          "trend": {
+            "delta": 1.2,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "zzQf5hXE0dQdi2w_",
+            "GF75sjEv5UFNxAb3"
+          ]
+        }
+      ]
+    },
+    "রসায়ন": {
+      "total_5_sessions": 98,
+      "session_totals": {
+        "25-26": 32,
+        "24-25": 36,
+        "19-20": 6,
+        "18-19": 6,
+        "17-18": 18
+      },
+      "chapters": [
+        {
+          "book": "১ম পত্র",
+          "chapter": "মৌলের পর্যায়বৃত্ত ধর্ম ও রাসায়নিক বন্ধন",
+          "display_name": "১ম পত্র — মৌলের পর্যায়বৃত্ত ধর্ম ও রাসায়নিক বন্ধন",
+          "total_5_sessions": 19,
+          "avg_per_40": 7.8,
+          "by_session": {
+            "25-26": 7,
+            "24-25": 9,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 3
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 8.75,
+            "24-25": 10.0,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 6.67
+          },
+          "trend": {
+            "delta": 7.2,
+            "mark": "↑",
+            "comparable": true
+          },
+          "question_ids": [
+            "k9vTc9uEpYgBs95I",
+            "VAwTxbGCWs15VEgm",
+            "0f7tM9EM9scpIomO",
+            "Z2GLJVQiLPkTIRbH",
+            "nJXX0Ga1Rf32OlIQ",
+            "8N8CxuBC-VAZx8cf",
+            "hYpMlKD0OXs5vFmA",
+            "3pXklkqGUGzNg2C-",
+            "dlZ4xiDHKviVU3zo",
+            "UMJS5ZjHnz8SLrQN",
+            "iOhQENuF_jmpOzNT",
+            "i59D_9ZkOf8PNi6f",
+            "LkCiDLELuli0I578",
+            "KSEAXw2lV0CHURY7",
+            "GUtqzLy_paz9HyBn",
+            "pI2NS2ODi-xb1xoG",
+            "sUNcYr56eN0eUFCa",
+            "wtFSVrhljKQmw7ez",
+            "0UyxLI2h2UA-pT-F"
+          ]
+        },
+        {
+          "book": "১ম পত্র",
+          "chapter": "রাসায়নিক পরিবর্তন",
+          "display_name": "১ম পত্র — রাসায়নিক পরিবর্তন",
+          "total_5_sessions": 19,
+          "avg_per_40": 7.8,
+          "by_session": {
+            "25-26": 8,
+            "24-25": 5,
+            "19-20": 1,
+            "18-19": 2,
+            "17-18": 3
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 10.0,
+            "24-25": 5.56,
+            "19-20": 6.67,
+            "18-19": 13.33,
+            "17-18": 6.67
+          },
+          "trend": {
+            "delta": -1.1,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "4BI6JUiO3HjePS4P",
+            "whTgxCzHwc0wFDqZ",
+            "WO-2uQmVlsvN3hgS",
+            "YAwZd-IZCIuKCgu6",
+            "h-x_wPgHZmxVkJrf",
+            "mhAeOQb9QgFjuOWx",
+            "1pfZoaZhr5s1ndrt",
+            "J_0hgxFODgMCzUFU",
+            "5-mlP2hVelXCOBlV",
+            "FRooIlZHrtNhNatR",
+            "6rfwyJgxrcJnlfxt",
+            "dF1dAN5U-1wGW8Eq",
+            "-DQsxltlnZvCEbDN",
+            "abc--PfftivnLDuRrtJr",
+            "MEpsG4M33DE75mNl",
+            "fhIPh0823SXFzeg-",
+            "6_Lc2-2ysbC_jedY",
+            "EHVnsL-0lOFdIdDs",
+            "meu-xKOlmr3qLiIo"
+          ]
+        },
+        {
+          "book": "২য় পত্র",
+          "chapter": "জৈব যৌগ",
+          "display_name": "২য় পত্র — জৈব যৌগ",
+          "total_5_sessions": 17,
+          "avg_per_40": 6.9,
+          "by_session": {
+            "25-26": 5,
+            "24-25": 7,
+            "19-20": 1,
+            "18-19": 1,
+            "17-18": 3
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 6.25,
+            "24-25": 7.78,
+            "19-20": 6.67,
+            "18-19": 6.67,
+            "17-18": 6.67
+          },
+          "trend": {
+            "delta": 0.3,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "Uh7zFeTumBcB8dFY",
+            "FlJ9aiXZuMhNq2x-",
+            "VKXZnW8I-wEyhYkK",
+            "XHr4UtTWSg9efBW9",
+            "xLV9X9jsgzUtTGxE",
+            "49TopbOpZVXiQACZ",
+            "omDBwmtDfCZ5gKX_",
+            "TaEB3Zhp098y0Yg4",
+            "K-_zer-aSSol8aug",
+            "0WnNYdk7_Lr8nhL2",
+            "cgHA1GPvq239bs-H",
+            "HXzA1j74v0VbdxsQ",
+            "fvAMPDg0F2L8E2eu",
+            "abc-1Tw24Fbct8tS_Vfp",
+            "6xhPZ7FED2nwDgXv",
+            "2ua1OlQMnkVLuqFe",
+            "PQsLy-un6DYsH-bf"
+          ]
+        },
+        {
+          "book": "১ম পত্র",
+          "chapter": "গুণগত রসায়ন",
+          "display_name": "১ম পত্র — গুণগত রসায়ন",
+          "total_5_sessions": 14,
+          "avg_per_40": 5.7,
+          "by_session": {
+            "25-26": 2,
+            "24-25": 4,
+            "19-20": 1,
+            "18-19": 2,
+            "17-18": 5
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 2.5,
+            "24-25": 4.44,
+            "19-20": 6.67,
+            "18-19": 13.33,
+            "17-18": 11.11
+          },
+          "trend": {
+            "delta": -6.9,
+            "mark": "↓",
+            "comparable": true
+          },
+          "question_ids": [
+            "slEZXaIqlww2gkaK",
+            "ST2WNkw9ODBu-KCh",
+            "Xum3QXOE8oSARhk6",
+            "j3DBJwZM2KRAXrc4",
+            "PZ-hVm2K3URCk3mW",
+            "C5HO3rm3Newaj_Hg",
+            "abc-00kiVVdyokjk8FRH",
+            "abc-3DSCSlCsOkYE_CvT",
+            "abc-BoLfKv2kqvSfWdJ3",
+            "rDKGEChUaf551UE0",
+            "pxC2KwIvgOR2ZdIE",
+            "9z3STOx54wIEY-2T",
+            "oXcQrqbB6n1N0hGm",
+            "-UjRPVlSqVIaGznh"
+          ]
+        },
+        {
+          "book": "২য় পত্র",
+          "chapter": "পরিমাণগত রসায়ন",
+          "display_name": "২য় পত্র — পরিমাণগত রসায়ন",
+          "total_5_sessions": 12,
+          "avg_per_40": 4.9,
+          "by_session": {
+            "25-26": 5,
+            "24-25": 5,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 2
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 6.25,
+            "24-25": 5.56,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 4.44
+          },
+          "trend": {
+            "delta": 4.4,
+            "mark": "↑",
+            "comparable": true
+          },
+          "question_ids": [
+            "l_kPVpelafVNAqKV",
+            "xfU62NUqAWXeuzGh",
+            "A85jVMz_-q9FAFX-",
+            "KheSq0JxQ_H5zI6W",
+            "ikm_i008OLNw9d6B",
+            "iRQ5q82RFNvm-fNK",
+            "rsci9VaJ7coPRTup",
+            "PohbllZ8bi849rkA",
+            "qg5epCIQvfv458i-",
+            "8e7amEFOL-lN9ngC",
+            "kTa1kLbgXD_bLr9C",
+            "M3Pr7eJe_nESTG32"
+          ]
+        },
+        {
+          "book": "২য় পত্র",
+          "chapter": "পরিবেশ রসায়ন",
+          "display_name": "২য় পত্র — পরিবেশ রসায়ন",
+          "total_5_sessions": 7,
+          "avg_per_40": 2.9,
+          "by_session": {
+            "25-26": 2,
+            "24-25": 2,
+            "19-20": 1,
+            "18-19": 1,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 2.5,
+            "24-25": 2.22,
+            "19-20": 6.67,
+            "18-19": 6.67,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": -2.8,
+            "mark": "↓",
+            "comparable": true
+          },
+          "question_ids": [
+            "YHv1iKV6YbcPIiA3",
+            "h6sKv6-A3r0aMmEB",
+            "-5m7A9T8DiGcoX4Y",
+            "NcE9IP9zW55Fi5VN",
+            "abc-6qWG13Wr6VhMHqam",
+            "abc-hVuVu0bZHqBNXX6B",
+            "s4ciku9K7rdDaDJs"
+          ]
+        },
+        {
+          "book": "১ম পত্র",
+          "chapter": "কর্মমুখী রসায়ন",
+          "display_name": "১ম পত্র — কর্মমুখী রসায়ন",
+          "total_5_sessions": 5,
+          "avg_per_40": 2.0,
+          "by_session": {
+            "25-26": 2,
+            "24-25": 1,
+            "19-20": 1,
+            "18-19": 0,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 2.5,
+            "24-25": 1.11,
+            "19-20": 6.67,
+            "18-19": 0.0,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": -1.2,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "bKuf36wNKsNONONJ",
+            "PfYjdrW4wJ-1DBhu",
+            "8MbMw8K2GPMVSxVO",
+            "abc-F_JVkUOQ-GLC9z-6",
+            "7Q9AlyKAMk0xbDt6"
+          ]
+        },
+        {
+          "book": "২য় পত্র",
+          "chapter": "অর্থনৈতিক রসায়ন",
+          "display_name": "২য় পত্র — অর্থনৈতিক রসায়ন",
+          "total_5_sessions": 3,
+          "avg_per_40": 1.2,
+          "by_session": {
+            "25-26": 0,
+            "24-25": 2,
+            "19-20": 1,
+            "18-19": 0,
+            "17-18": 0
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 0.0,
+            "24-25": 2.22,
+            "19-20": 6.67,
+            "18-19": 0.0,
+            "17-18": 0.0
+          },
+          "trend": {
+            "delta": -1.1,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "PiZuT1ggRLgBBbMR",
+            "t4l4vAFLdZZJgEgQ",
+            "abc-ncmkLR9FH878pxHi"
+          ]
+        },
+        {
+          "book": "২য় পত্র",
+          "chapter": "তড়িৎ রসায়ন",
+          "display_name": "২য় পত্র — তড়িৎ রসায়ন",
+          "total_5_sessions": 2,
+          "avg_per_40": 0.8,
+          "by_session": {
+            "25-26": 1,
+            "24-25": 1,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 0
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 1.25,
+            "24-25": 1.11,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 0.0
+          },
+          "trend": {
+            "delta": 1.2,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "YmRnEqMbE-ZPTIEU",
+            "Xkq9gtBxDj0RYtRV"
+          ]
+        }
+      ]
+    },
+    "উচ্চতর গণিত": {
+      "total_5_sessions": 97,
+      "session_totals": {
+        "25-26": 32,
+        "24-25": 36,
+        "19-20": 5,
+        "18-19": 6,
+        "17-18": 18
+      },
+      "chapters": [
+        {
+          "book": "১ম পত্র",
+          "chapter": "অন্তরীকরণ",
+          "display_name": "১ম পত্র — অন্তরীকরণ",
+          "total_5_sessions": 16,
+          "avg_per_40": 6.6,
+          "by_session": {
+            "25-26": 4,
+            "24-25": 8,
+            "19-20": 2,
+            "18-19": 1,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 5.0,
+            "24-25": 8.89,
+            "19-20": 16.0,
+            "18-19": 6.67,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": -1.4,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "KBxV6BbtfILSqXyd",
+            "O_v30VV8C_PDXEv1",
+            "ATlcY9Ap_eTXEYJ3",
+            "wDQZoUrwSsJJB0kU",
+            "Mffv4v8-bHlqyeb8",
+            "d5fUz-egytxPOCXz",
+            "_V76U281tIcHFg_Y",
+            "TqkVHpjJ_2ekc6D0",
+            "-1xFACpEeYlAfjn2",
+            "XgRRzg6w0AwosodO",
+            "ke9xj71bxvw_hZ1S",
+            "EUXkoJ-ZEPdW080G",
+            "IAOX94TQaEzGo6lQ",
+            "abc-VBasYa7l2oW5xcu2",
+            "abc-MgJjAMqXh_KC_LoM",
+            "jX0qVd3oMq81iK_2"
+          ]
+        },
+        {
+          "book": "১ম পত্র",
+          "chapter": "যোগজীকরণ",
+          "display_name": "১ম পত্র — যোগজীকরণ",
+          "total_5_sessions": 11,
+          "avg_per_40": 4.5,
+          "by_session": {
+            "25-26": 4,
+            "24-25": 5,
+            "19-20": 0,
+            "18-19": 1,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 5.0,
+            "24-25": 5.56,
+            "19-20": 0.0,
+            "18-19": 6.67,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": 2.3,
+            "mark": "↑",
+            "comparable": true
+          },
+          "question_ids": [
+            "WWHdaQgVssjORkEZ",
+            "TO95gV9SF4sv-F-i",
+            "MywV8JAwZ-mUqDzV",
+            "M9mI7Wmlj5kDFPpq",
+            "aww6s8DPElVYYj9n",
+            "OsIfUqieG2peli83",
+            "Ci_MohU5MZV9DzzX",
+            "w2usimrjndlkHa-p",
+            "mlMiJ5Im4ARdjp0y",
+            "U8Uer66KjTZRYLud",
+            "cWx7P35QbVnXXL1f"
+          ]
+        },
+        {
+          "book": "২য় পত্র",
+          "chapter": "বিপরীত ত্রিকোণমিতিক ফাংশন ও ত্রিকোণমিতিক সমীকরণ",
+          "display_name": "২য় পত্র — বিপরীত ত্রিকোণমিতিক ফাংশন ও ত্রিকোণমিতিক সমীকরণ",
+          "total_5_sessions": 8,
+          "avg_per_40": 3.3,
+          "by_session": {
+            "25-26": 2,
+            "24-25": 5,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 2.5,
+            "24-25": 5.56,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": 3.3,
+            "mark": "↑",
+            "comparable": true
+          },
+          "question_ids": [
+            "LMCpNYb2_n9oDZO-",
+            "8ht7DMHP1R7gOpVR",
+            "V3myS40D12z3atTo",
+            "4Cz-naTIqKsJHXTR",
+            "zdSNP63jxwez7Epd",
+            "wGi-oCrWdMuA0E3A",
+            "UhFXsU66nuuGCrFY",
+            "a_ZoyZRQhuEPJiIL"
+          ]
+        },
+        {
+          "book": "১ম পত্র",
+          "chapter": "বৃত্ত",
+          "display_name": "১ম পত্র — বৃত্ত",
+          "total_5_sessions": 7,
+          "avg_per_40": 2.9,
+          "by_session": {
+            "25-26": 2,
+            "24-25": 4,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 2.5,
+            "24-25": 4.44,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": 2.7,
+            "mark": "↑",
+            "comparable": true
+          },
+          "question_ids": [
+            "SlyzuWb3DpZMfHSP",
+            "_uQSW1FRP4oMkpeB",
+            "ZdKDM6I_HFUQoWy5",
+            "HpsdVq00tMJteYLa",
+            "p3SQChsRPem09bcf",
+            "h4RlS3prkKyVQlRT",
+            "1jyM2eYGhd_toyqN"
+          ]
+        },
+        {
+          "book": "২য় পত্র",
+          "chapter": "কণিক",
+          "display_name": "২য় পত্র — কণিক",
+          "total_5_sessions": 7,
+          "avg_per_40": 2.9,
+          "by_session": {
+            "25-26": 2,
+            "24-25": 4,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 2.5,
+            "24-25": 4.44,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": 2.7,
+            "mark": "↑",
+            "comparable": true
+          },
+          "question_ids": [
+            "QanYcdbY571sUeDi",
+            "qZavjpgTJuVNj6be",
+            "KLd856qX0_ZB8VH7",
+            "K46v7aepMHZSqucj",
+            "I1KvAGzb1lWOzEXF",
+            "-PmOwSQ20Kdy8nQU",
+            "isTLKOij23HS-23V"
+          ]
+        },
+        {
+          "book": "২য় পত্র",
+          "chapter": "স্থিতিবিদ্যা",
+          "display_name": "২য় পত্র — স্থিতিবিদ্যা",
+          "total_5_sessions": 6,
+          "avg_per_40": 2.5,
+          "by_session": {
+            "25-26": 1,
+            "24-25": 2,
+            "19-20": 1,
+            "18-19": 1,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 1.25,
+            "24-25": 2.22,
+            "19-20": 8.0,
+            "18-19": 6.67,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": -3.9,
+            "mark": "↓",
+            "comparable": true
+          },
+          "question_ids": [
+            "6mqB0XAYIZfzt4MS",
+            "sUCKdSqVmyaB3sHP",
+            "VAIWe2BlIqDuXkIP",
+            "riAwnX2FNUxTlLng",
+            "abc-V7Tx47PXRcmko6c7",
+            "rmfN6EbIb9yrP_0K"
+          ]
+        },
+        {
+          "book": "১ম পত্র",
+          "chapter": "সরলরেখা",
+          "display_name": "১ম পত্র — সরলরেখা",
+          "total_5_sessions": 5,
+          "avg_per_40": 2.1,
+          "by_session": {
+            "25-26": 2,
+            "24-25": 1,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 2
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 2.5,
+            "24-25": 1.11,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 4.44
+          },
+          "trend": {
+            "delta": 0.3,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "4B-eeKg46QJ3lq5X",
+            "0KDWPbt5I3RfM2dm",
+            "DCYwpj8SGYKrCL8R",
+            "YiKXGVYBbYfJCuQ7",
+            "gODuT0cSRKlNLt7l"
+          ]
+        },
+        {
+          "book": "১ম পত্র",
+          "chapter": "বিন্যাস ও সমাবেশ",
+          "display_name": "১ম পত্র — বিন্যাস ও সমাবেশ",
+          "total_5_sessions": 4,
+          "avg_per_40": 1.6,
+          "by_session": {
+            "25-26": 1,
+            "24-25": 1,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 2
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 1.25,
+            "24-25": 1.11,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 4.44
+          },
+          "trend": {
+            "delta": -0.3,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "9MZbSx10f07X5uZf",
+            "QTl438QEB5gE26xw",
+            "RxINPILEAp6RkEKq",
+            "4oz87f5pLzCNQmpT"
+          ]
+        },
+        {
+          "book": "১ম পত্র",
+          "chapter": "সংযুক্ত ও যৌগিক কোণের ত্রিকোণমিতিক অনুপাত",
+          "display_name": "১ম পত্র — সংযুক্ত ও যৌগিক কোণের ত্রিকোণমিতিক অনুপাত",
+          "total_5_sessions": 4,
+          "avg_per_40": 1.6,
+          "by_session": {
+            "25-26": 2,
+            "24-25": 1,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 2.5,
+            "24-25": 1.11,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": 1.1,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "6a0U20cx5MpO00Oc",
+            "JNnOJNG_jlQhwZdN",
+            "T9g-JCgzcCPVE6ko",
+            "v0WjPPxA_Tjj8oNH"
+          ]
+        },
+        {
+          "book": "২য় পত্র",
+          "chapter": "দ্বিপদী বিস্তৃতি",
+          "display_name": "২য় পত্র — দ্বিপদী বিস্তৃতি",
+          "total_5_sessions": 4,
+          "avg_per_40": 1.6,
+          "by_session": {
+            "25-26": 1,
+            "24-25": 0,
+            "19-20": 1,
+            "18-19": 1,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 1.25,
+            "24-25": 0.0,
+            "19-20": 8.0,
+            "18-19": 6.67,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": -5.0,
+            "mark": "↓",
+            "comparable": true
+          },
+          "question_ids": [
+            "NVEYAIeRtYUoJmK8",
+            "gjrvXZTjLwpk9bJx",
+            "abc-IDSYtoN9XMbxeBGl",
+            "-NPcT_OFPgFIu4LW"
+          ]
+        },
+        {
+          "book": "২য় পত্র",
+          "chapter": "বহুপদী ও বহুপদী সমীকরণ",
+          "display_name": "২য় পত্র — বহুপদী ও বহুপদী সমীকরণ",
+          "total_5_sessions": 4,
+          "avg_per_40": 1.6,
+          "by_session": {
+            "25-26": 1,
+            "24-25": 3,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 0
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 1.25,
+            "24-25": 3.33,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 0.0
+          },
+          "trend": {
+            "delta": 2.3,
+            "mark": "↑",
+            "comparable": true
+          },
+          "question_ids": [
+            "LPUQOCoZqCpCjyW5",
+            "MEf8R_eKusWtuJVE",
+            "h_L4b40gVHyCvkz4",
+            "uVjkllqXONUV9ADG"
+          ]
+        },
+        {
+          "book": "২য় পত্র",
+          "chapter": "বিস্তার পরিমাপ ও সম্ভাবনা",
+          "display_name": "২য় পত্র — বিস্তার পরিমাপ ও সম্ভাবনা",
+          "total_5_sessions": 4,
+          "avg_per_40": 1.6,
+          "by_session": {
+            "25-26": 1,
+            "24-25": 0,
+            "19-20": 1,
+            "18-19": 1,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 1.25,
+            "24-25": 0.0,
+            "19-20": 8.0,
+            "18-19": 6.67,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": -5.0,
+            "mark": "↓",
+            "comparable": true
+          },
+          "question_ids": [
+            "zTi-qyVYS1BYLwAo",
+            "tXH5NlYOQZh1nyTo",
+            "abc-YoO1ug_272VoUBsJ",
+            "dZbIQzZ2Y0Uyg6-v"
+          ]
+        },
+        {
+          "book": "১ম পত্র",
+          "chapter": "ফাংশন ও ফাংশনের লেখচিত্র",
+          "display_name": "১ম পত্র — ফাংশন ও ফাংশনের লেখচিত্র",
+          "total_5_sessions": 3,
+          "avg_per_40": 1.2,
+          "by_session": {
+            "25-26": 2,
+            "24-25": 0,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 2.5,
+            "24-25": 0.0,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": 0.5,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "Jx_DND8VpE_DY_CP",
+            "MhPBf8stoKD38tpi",
+            "ltR8KBiOWMwtmLrp"
+          ]
+        },
+        {
+          "book": "১ম পত্র",
+          "chapter": "ম্যাট্রিক্স ও নির্ণায়ক",
+          "display_name": "১ম পত্র — ম্যাট্রিক্স ও নির্ণায়ক",
+          "total_5_sessions": 3,
+          "avg_per_40": 1.2,
+          "by_session": {
+            "25-26": 2,
+            "24-25": 0,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 2.5,
+            "24-25": 0.0,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": 0.5,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "uoSBVyv9TkyDr_pn",
+            "-UxGoxIARXys51sM",
+            "UzfIU9z8vH08Fr2i"
+          ]
+        },
+        {
+          "book": "২য় পত্র",
+          "chapter": "জটিল সংখ্যা",
+          "display_name": "২য় পত্র — জটিল সংখ্যা",
+          "total_5_sessions": 3,
+          "avg_per_40": 1.2,
+          "by_session": {
+            "25-26": 1,
+            "24-25": 1,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 1.25,
+            "24-25": 1.11,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": 0.4,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "TwM3c7OM6bifrMes",
+            "3XZJKxE4LNKQ7uMn",
+            "mZIBjZKozSfevcGH"
+          ]
+        },
+        {
+          "book": "২য় পত্র",
+          "chapter": "বাস্তব সংখ্যা ও অসমতা",
+          "display_name": "২য় পত্র — বাস্তব সংখ্যা ও অসমতা",
+          "total_5_sessions": 3,
+          "avg_per_40": 1.2,
+          "by_session": {
+            "25-26": 1,
+            "24-25": 0,
+            "19-20": 0,
+            "18-19": 1,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 1.25,
+            "24-25": 0.0,
+            "19-20": 0.0,
+            "18-19": 6.67,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": -2.3,
+            "mark": "↓",
+            "comparable": true
+          },
+          "question_ids": [
+            "GvvA8Hu375WXcqRf",
+            "abc-Gkzj3jSLoCXvDW3-",
+            "ds9pe3O2-PKxc865"
+          ]
+        },
+        {
+          "book": "২য় পত্র",
+          "chapter": "সমতলে বস্তুকণার গতি",
+          "display_name": "২য় পত্র — সমতলে বস্তুকণার গতি",
+          "total_5_sessions": 3,
+          "avg_per_40": 1.2,
+          "by_session": {
+            "25-26": 2,
+            "24-25": 0,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 2.5,
+            "24-25": 0.0,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": 0.5,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "oHqPU2mlqrJ9orzc",
+            "HEeiDSB9_Vd_tsBv",
+            "iT7z3C9_fhTAKPae"
+          ]
+        },
+        {
+          "book": "বীজগণিত",
+          "chapter": "অসীম ধারা",
+          "display_name": "বীজগণিত — অসীম ধারা",
+          "total_5_sessions": 1,
+          "avg_per_40": 0.4,
+          "by_session": {
+            "25-26": 0,
+            "24-25": 1,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 0
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 0.0,
+            "24-25": 1.11,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 0.0
+          },
+          "trend": {
+            "delta": 0.6,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "z5kE39ORzbwmU_Nl"
+          ]
+        },
+        {
+          "book": "১ম পত্র",
+          "chapter": "ভেক্টর",
+          "display_name": "১ম পত্র — ভেক্টর",
+          "total_5_sessions": 1,
+          "avg_per_40": 0.4,
+          "by_session": {
+            "25-26": 1,
+            "24-25": 0,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 0
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 1.25,
+            "24-25": 0.0,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 0.0
+          },
+          "trend": {
+            "delta": 0.6,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "uyo43_77BlnWOtdt"
+          ]
+        }
+      ]
+    },
+    "জীববিজ্ঞান": {
+      "total_5_sessions": 97,
+      "session_totals": {
+        "25-26": 32,
+        "24-25": 36,
+        "19-20": 5,
+        "18-19": 6,
+        "17-18": 18
+      },
+      "chapters": [
+        {
+          "book": "১ম পত্র (বোটানি)",
+          "chapter": "কোষ ও এর গঠন",
+          "display_name": "১ম পত্র (বোটানি) — কোষ ও এর গঠন",
+          "total_5_sessions": 12,
+          "avg_per_40": 4.9,
+          "by_session": {
+            "25-26": 3,
+            "24-25": 5,
+            "19-20": 2,
+            "18-19": 0,
+            "17-18": 2
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 3.75,
+            "24-25": 5.56,
+            "19-20": 16.0,
+            "18-19": 0.0,
+            "17-18": 4.44
+          },
+          "trend": {
+            "delta": -2.2,
+            "mark": "↓",
+            "comparable": true
+          },
+          "question_ids": [
+            "e-O0Ro_KrTDk9_Rp",
+            "Ohi_XK9jLfHU6v9S",
+            "Gy-WyQLZF9WpO9PZ",
+            "B8fPVLDb7JbimQHf",
+            "O7RP66W4o2iYmX00",
+            "dcxDOwcdPH0KDQU3",
+            "Y_lKDBTvXJGLbWIQ",
+            "fUmrF6oT-TmAhRP-",
+            "abc-BOTxYFUnyWxmJTIh",
+            "plP12WiNUwLXP9nW",
+            "pot-bfe0J1JybN1G",
+            "JEUEt3Wzgf_nEccC"
+          ]
+        },
+        {
+          "book": "২য় পত্র (জুওলোজি)",
+          "chapter": "প্রাণীর ভিন্নতা ও শ্রেণিবিন্যাস",
+          "display_name": "২য় পত্র (জুওলোজি) — প্রাণীর ভিন্নতা ও শ্রেণিবিন্যাস",
+          "total_5_sessions": 10,
+          "avg_per_40": 4.1,
+          "by_session": {
+            "25-26": 3,
+            "24-25": 5,
+            "19-20": 1,
+            "18-19": 1,
+            "17-18": 0
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 3.75,
+            "24-25": 5.56,
+            "19-20": 8.0,
+            "18-19": 6.67,
+            "17-18": 0.0
+          },
+          "trend": {
+            "delta": -0.2,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "vOl3Xk_IHOdRP9-K",
+            "SWXgL4CcwJLMgFKJ",
+            "-71dUIJMQFA5i8XY",
+            "W0LG72-dnDiCq_4e",
+            "RYJAC8uQhZafLZT3",
+            "gSYzizh_norgmOOf",
+            "OrlERFVj62_HpL-U",
+            "ekuAiW2AAz26OZe5",
+            "H48jXo7Hty",
+            "n6pv5WeIk8nWaO1m"
+          ]
+        },
+        {
+          "book": "১ম পত্র (বোটানি)",
+          "chapter": "অণুজীব",
+          "display_name": "১ম পত্র (বোটানি) — অণুজীব",
+          "total_5_sessions": 9,
+          "avg_per_40": 3.7,
+          "by_session": {
+            "25-26": 3,
+            "24-25": 2,
+            "19-20": 1,
+            "18-19": 2,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 3.75,
+            "24-25": 2.22,
+            "19-20": 8.0,
+            "18-19": 13.33,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": -4.9,
+            "mark": "↓",
+            "comparable": true
+          },
+          "question_ids": [
+            "DV0KqtMfLgPC2JZM",
+            "ZY_TH-FWi_aOOpjj",
+            "74BV4Rn84HPDw6EQ",
+            "bdbw6QHbVgrbDSe9",
+            "kP8HFkA2jNoApCxi",
+            "xBXJgdULxNZQyLwT",
+            "abc-PMNycumJBDPCwsaW",
+            "flXIWVnAx3lB1bXz",
+            "2bqS9Xba9DscDhRG"
+          ]
+        },
+        {
+          "book": "২য় পত্র (জুওলোজি)",
+          "chapter": "জিনতত্ত্ব ও বিবর্তন",
+          "display_name": "২য় পত্র (জুওলোজি) — জিনতত্ত্ব ও বিবর্তন",
+          "total_5_sessions": 7,
+          "avg_per_40": 2.9,
+          "by_session": {
+            "25-26": 2,
+            "24-25": 3,
+            "19-20": 1,
+            "18-19": 0,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 2.5,
+            "24-25": 3.33,
+            "19-20": 8.0,
+            "18-19": 0.0,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": -0.5,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "1xTWkN9NuDJnp1o_",
+            "cilcy1zw8aBhtrLc",
+            "pZq8rxyWxrAf-r9k",
+            "nLd9j6JFwAfU4scL",
+            "jHUK-Oh6KYWF-Kd-",
+            "abc-fgm3ZBSo8n39txOd",
+            "QebMg25YcXKAUmJh"
+          ]
+        },
+        {
+          "book": "২য় পত্র (জুওলোজি)",
+          "chapter": "প্রাণীর পরিচিতি",
+          "display_name": "২য় পত্র (জুওলোজি) — প্রাণীর পরিচিতি",
+          "total_5_sessions": 7,
+          "avg_per_40": 2.9,
+          "by_session": {
+            "25-26": 3,
+            "24-25": 4,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 0
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 3.75,
+            "24-25": 4.44,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 0.0
+          },
+          "trend": {
+            "delta": 4.1,
+            "mark": "↑",
+            "comparable": true
+          },
+          "question_ids": [
+            "7u5Igw_iEuQbGMoe",
+            "HMwzYb38OATqr5F1",
+            "4z1hccNGXZnzjRUU",
+            "6PqxOhw6VqndUn-K",
+            "Nhj-DdiiTBJP2GDM",
+            "M08Df6RTDZKtKU5M",
+            "n_jQWVPW666mLS_2"
+          ]
+        },
+        {
+          "book": "২য় পত্র (জুওলোজি)",
+          "chapter": "রক্ত সঞ্চালন",
+          "display_name": "২য় পত্র (জুওলোজি) — রক্ত সঞ্চালন",
+          "total_5_sessions": 7,
+          "avg_per_40": 2.9,
+          "by_session": {
+            "25-26": 1,
+            "24-25": 2,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 4
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 1.25,
+            "24-25": 2.22,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 8.89
+          },
+          "trend": {
+            "delta": -1.2,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "KHemiT98dnX8VQlT",
+            "XBno1uSvRuD6XKAv",
+            "S5uIi-MBRIqM5MNp",
+            "VCMBvVy8T6eyly6o",
+            "hl8_6Tnjh9JXbvG3",
+            "ahMuJ7DCCzCg1-96",
+            "-9VFTilOIyhbYFAA"
+          ]
+        },
+        {
+          "book": "১ম পত্র (বোটানি)",
+          "chapter": "নগ্নবীজী ও আবৃতবীজী উদ্ভিদ",
+          "display_name": "১ম পত্র (বোটানি) — নগ্নবীজী ও আবৃতবীজী উদ্ভিদ",
+          "total_5_sessions": 6,
+          "avg_per_40": 2.5,
+          "by_session": {
+            "25-26": 2,
+            "24-25": 3,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 2.5,
+            "24-25": 3.33,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": 2.2,
+            "mark": "↑",
+            "comparable": true
+          },
+          "question_ids": [
+            "aA3H8pMvybKy6sDf",
+            "iyRax3NqeXYysywx",
+            "LfnzxQtGVb-MRGpN",
+            "hnNhWT6LN_uPi5GA",
+            "tDJlyv3wqzT9-Wba",
+            "qp669Rru6QmcQx5F"
+          ]
+        },
+        {
+          "book": "১ম পত্র (বোটানি)",
+          "chapter": "শৈবাল ও ছত্রাক",
+          "display_name": "১ম পত্র (বোটানি) — শৈবাল ও ছত্রাক",
+          "total_5_sessions": 6,
+          "avg_per_40": 2.5,
+          "by_session": {
+            "25-26": 1,
+            "24-25": 2,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 3
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 1.25,
+            "24-25": 2.22,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 6.67
+          },
+          "trend": {
+            "delta": -0.5,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "PPXvjlzPIRDjHN5n",
+            "jd0ceq1UhMhrVMIQ",
+            "zP5Eeic4ZoT2a9V0",
+            "WWOaWSELjQgI7HUB",
+            "-Gq2gPJjfNhhYYxv",
+            "MR0vdBulIMKZhUYp"
+          ]
+        },
+        {
+          "book": "২য় পত্র (জুওলোজি)",
+          "chapter": "সমন্বয় ও নিয়ন্ত্রণ",
+          "display_name": "২য় পত্র (জুওলোজি) — সমন্বয় ও নিয়ন্ত্রণ",
+          "total_5_sessions": 6,
+          "avg_per_40": 2.5,
+          "by_session": {
+            "25-26": 3,
+            "24-25": 1,
+            "19-20": 0,
+            "18-19": 1,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 3.75,
+            "24-25": 1.11,
+            "19-20": 0.0,
+            "18-19": 6.67,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": -0.5,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "kqu9z6QhWIJ0iks2",
+            "oHo7ydCFU4X8C4gb",
+            "tVETWidza_QXenB3",
+            "85EkTLuSM4zyDetV",
+            "abc-NryhNs1E3EE4x7kK",
+            "yXkch0yZH02BbhjO"
+          ]
+        },
+        {
+          "book": "১ম পত্র (বোটানি)",
+          "chapter": "উদ্ভিদ শরীরতত্ত্ব",
+          "display_name": "১ম পত্র (বোটানি) — উদ্ভিদ শরীরতত্ত্ব",
+          "total_5_sessions": 4,
+          "avg_per_40": 1.6,
+          "by_session": {
+            "25-26": 1,
+            "24-25": 1,
+            "19-20": 0,
+            "18-19": 1,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 1.25,
+            "24-25": 1.11,
+            "19-20": 0.0,
+            "18-19": 6.67,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": -1.8,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "Lrj1K5tJuuVXTx-p",
+            "t1KbwiEckGp0KNEK",
+            "abc-yMswm9XscZaSU0dM",
+            "R9xC9cRdcnGepnuR"
+          ]
+        },
+        {
+          "book": "১ম পত্র (বোটানি)",
+          "chapter": "জীব প্রযুক্তি",
+          "display_name": "১ম পত্র (বোটানি) — জীব প্রযুক্তি",
+          "total_5_sessions": 4,
+          "avg_per_40": 1.6,
+          "by_session": {
+            "25-26": 1,
+            "24-25": 1,
+            "19-20": 0,
+            "18-19": 1,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 1.25,
+            "24-25": 1.11,
+            "19-20": 0.0,
+            "18-19": 6.67,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": -1.8,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "okftQNbdKUDQxckq",
+            "U1yEKAOwaGGhu2BD",
+            "kkF6D0nOQ-Yp8qEf",
+            "1p9-HNImyNIT3W3M"
+          ]
+        },
+        {
+          "book": "১ম পত্র (বোটানি)",
+          "chapter": "কোষ রসায়ন",
+          "display_name": "১ম পত্র (বোটানি) — কোষ রসায়ন",
+          "total_5_sessions": 3,
+          "avg_per_40": 1.2,
+          "by_session": {
+            "25-26": 0,
+            "24-25": 1,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 2
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 0.0,
+            "24-25": 1.11,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 4.44
+          },
+          "trend": {
+            "delta": -0.9,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "9PzUi_TQ40vgom-T",
+            "dc8UW0sk8cmlkhr4",
+            "aNNhKoBTHqqZTNVQ"
+          ]
+        },
+        {
+          "book": "২য় পত্র (জুওলোজি)",
+          "chapter": "মানবদেহের প্রতিরক্ষা",
+          "display_name": "২য় পত্র (জুওলোজি) — মানবদেহের প্রতিরক্ষা",
+          "total_5_sessions": 3,
+          "avg_per_40": 1.2,
+          "by_session": {
+            "25-26": 2,
+            "24-25": 1,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 0
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 2.5,
+            "24-25": 1.11,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 0.0
+          },
+          "trend": {
+            "delta": 1.8,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "XDpIab4tTij4_-jU",
+            "RTkoJBFNwuseTwfS",
+            "kNGxyq-_Wa"
+          ]
+        },
+        {
+          "book": "১ম পত্র (বোটানি)",
+          "chapter": "টিসু ও টিসুতন্ত্র",
+          "display_name": "১ম পত্র (বোটানি) — টিসু ও টিসুতন্ত্র",
+          "total_5_sessions": 2,
+          "avg_per_40": 0.8,
+          "by_session": {
+            "25-26": 1,
+            "24-25": 0,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 1.25,
+            "24-25": 0.0,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 2.22
+          },
+          "trend": {
+            "delta": -0.1,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "2arMTpIP4fydgZQ5",
+            "shkoX1NVAotqyNj8"
+          ]
+        },
+        {
+          "book": "১ম পত্র (বোটানি)",
+          "chapter": "ব্রায়োফাইটা ও টেরিডোফাইটা",
+          "display_name": "১ম পত্র (বোটানি) — ব্রায়োফাইটা ও টেরিডোফাইটা",
+          "total_5_sessions": 2,
+          "avg_per_40": 0.8,
+          "by_session": {
+            "25-26": 0,
+            "24-25": 2,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 0
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 0.0,
+            "24-25": 2.22,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 0.0
+          },
+          "trend": {
+            "delta": 1.1,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "44tSf4fGFmxFI3Sz",
+            "Dd8QJjjaL1mEA6JX"
+          ]
+        },
+        {
+          "book": "২য় পত্র (জুওলোজি)",
+          "chapter": "চলন ও অঙ্গচালনা",
+          "display_name": "২য় পত্র (জুওলোজি) — চলন ও অঙ্গচালনা",
+          "total_5_sessions": 2,
+          "avg_per_40": 0.8,
+          "by_session": {
+            "25-26": 1,
+            "24-25": 1,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 0
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 1.25,
+            "24-25": 1.11,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 0.0
+          },
+          "trend": {
+            "delta": 1.2,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "qRQ3_4DfSXC6hS2W",
+            "w5wp4dnvRCzo10KJ"
+          ]
+        },
+        {
+          "book": "২য় পত্র (জুওলোজি)",
+          "chapter": "প্রাণীর আচরণ",
+          "display_name": "২য় পত্র (জুওলোজি) — প্রাণীর আচরণ",
+          "total_5_sessions": 2,
+          "avg_per_40": 0.8,
+          "by_session": {
+            "25-26": 1,
+            "24-25": 1,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 0
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 1.25,
+            "24-25": 1.11,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 0.0
+          },
+          "trend": {
+            "delta": 1.2,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "3MKbHvd4bK2jLuYb",
+            "LEV9CkYim3pYSJi0"
+          ]
+        },
+        {
+          "book": "১ম পত্র (বোটানি)",
+          "chapter": "উদ্ভিদ প্রজনন",
+          "display_name": "১ম পত্র (বোটানি) — উদ্ভিদ প্রজনন",
+          "total_5_sessions": 1,
+          "avg_per_40": 0.4,
+          "by_session": {
+            "25-26": 1,
+            "24-25": 0,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 0
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 1.25,
+            "24-25": 0.0,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 0.0
+          },
+          "trend": {
+            "delta": 0.6,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "79pWLsB-Qu9NzUBc"
+          ]
+        },
+        {
+          "book": "১ম পত্র (বোটানি)",
+          "chapter": "কোষ বিভাজন",
+          "display_name": "১ম পত্র (বোটানি) — কোষ বিভাজন",
+          "total_5_sessions": 1,
+          "avg_per_40": 0.4,
+          "by_session": {
+            "25-26": 1,
+            "24-25": 0,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 0
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 1.25,
+            "24-25": 0.0,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 0.0
+          },
+          "trend": {
+            "delta": 0.6,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "r7tr24ya1EXOwNEE"
+          ]
+        },
+        {
+          "book": "১ম পত্র (বোটানি)",
+          "chapter": "বিস্তার ও সংরক্ষণ,জীবের পরিবেশ",
+          "display_name": "১ম পত্র (বোটানি) — বিস্তার ও সংরক্ষণ,জীবের পরিবেশ",
+          "total_5_sessions": 1,
+          "avg_per_40": 0.4,
+          "by_session": {
+            "25-26": 0,
+            "24-25": 1,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 0
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 0.0,
+            "24-25": 1.11,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 0.0
+          },
+          "trend": {
+            "delta": 0.6,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "6W_vBwiiesmAvE7e"
+          ]
+        },
+        {
+          "book": "২য় পত্র (জুওলোজি)",
+          "chapter": "বর্জ্য নিষ্কাশন",
+          "display_name": "২য় পত্র (জুওলোজি) — বর্জ্য নিষ্কাশন",
+          "total_5_sessions": 1,
+          "avg_per_40": 0.4,
+          "by_session": {
+            "25-26": 1,
+            "24-25": 0,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 0
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 1.25,
+            "24-25": 0.0,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 0.0
+          },
+          "trend": {
+            "delta": 0.6,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "3W0HSSkZ9bzHSktj"
+          ]
+        },
+        {
+          "book": "২য় পত্র (জুওলোজি)",
+          "chapter": "শ্বাসক্রিয়া শ্বসন",
+          "display_name": "২য় পত্র (জুওলোজি) — শ্বাসক্রিয়া শ্বসন",
+          "total_5_sessions": 1,
+          "avg_per_40": 0.4,
+          "by_session": {
+            "25-26": 1,
+            "24-25": 0,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 0
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 1.25,
+            "24-25": 0.0,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 0.0
+          },
+          "trend": {
+            "delta": 0.6,
+            "mark": "→",
+            "comparable": true
+          },
+          "question_ids": [
+            "kW-BU7yHyAYcjyCF"
+          ]
+        }
+      ]
+    },
+    "বাংলা": {
+      "total_5_sessions": 18,
+      "session_totals": {
+        "25-26": 0,
+        "24-25": 0,
+        "19-20": 0,
+        "18-19": 0,
+        "17-18": 18
+      },
+      "chapters": [
+        {
+          "book": "বাংলা প্রথম পত্র",
+          "chapter": "গদ্য",
+          "display_name": "বাংলা প্রথম পত্র — গদ্য",
+          "total_5_sessions": 8,
+          "avg_per_40": 17.8,
+          "by_session": {
+            "25-26": 0,
+            "24-25": 0,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 8
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 0.0,
+            "24-25": 0.0,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 17.78
+          },
+          "trend": {
+            "delta": -5.9,
+            "mark": "—",
+            "comparable": false
+          },
+          "question_ids": [
+            "b8fTG_Nwg0b0U4Gd",
+            "S0bjShCEHnvIZUmW",
+            "ObyyULbeWgDTtmtM",
+            "jvkfz9TCScGfveB_",
+            "ngG7waBAMd1Lr8tv",
+            "-GGRWpm10w0j539u",
+            "GcB5_OSeort42AwS",
+            "-TJvss8Dm1mn0NC7"
+          ]
+        },
+        {
+          "book": "বাংলা ২য় পত্র",
+          "chapter": "ব্যকরণ",
+          "display_name": "বাংলা ২য় পত্র — ব্যকরণ",
+          "total_5_sessions": 6,
+          "avg_per_40": 13.3,
+          "by_session": {
+            "25-26": 0,
+            "24-25": 0,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 6
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 0.0,
+            "24-25": 0.0,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 13.33
+          },
+          "trend": {
+            "delta": -4.4,
+            "mark": "—",
+            "comparable": false
+          },
+          "question_ids": [
+            "7UMlDpHXNeeSVHz-",
+            "GsE6SgJFQm-kbHib",
+            "B0lP51hG5oJjr-e-",
+            "Aa-uUalCEcyGVzoo",
+            "Q1ZnKrLJxYGTj6DS",
+            "e3xpMCvpPsbqhyXk"
+          ]
+        },
+        {
+          "book": "বাংলা প্রথম পত্র",
+          "chapter": "পদ্য",
+          "display_name": "বাংলা প্রথম পত্র — পদ্য",
+          "total_5_sessions": 4,
+          "avg_per_40": 8.9,
+          "by_session": {
+            "25-26": 0,
+            "24-25": 0,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 4
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 0.0,
+            "24-25": 0.0,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 8.89
+          },
+          "trend": {
+            "delta": -3.0,
+            "mark": "—",
+            "comparable": false
+          },
+          "question_ids": [
+            "cndqrXkgAIAMpEyG",
+            "Kzpb4RotAqd_WBx9",
+            "EfCFtjJQ3lZZzsur",
+            "6s7p-cXArW8hG-HX"
+          ]
+        }
+      ]
+    },
+    "ইংরেজি": {
+      "total_5_sessions": 14,
+      "session_totals": {
+        "25-26": 0,
+        "24-25": 0,
+        "19-20": 0,
+        "18-19": 0,
+        "17-18": 14
+      },
+      "chapters": [
+        {
+          "book": "English Admission",
+          "chapter": "Grammar Part",
+          "display_name": "English Admission — Grammar Part",
+          "total_5_sessions": 8,
+          "avg_per_40": 22.9,
+          "by_session": {
+            "25-26": 0,
+            "24-25": 0,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 8
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 0.0,
+            "24-25": 0.0,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 22.86
+          },
+          "trend": {
+            "delta": -7.6,
+            "mark": "—",
+            "comparable": false
+          },
+          "question_ids": [
+            "EG8-pD-wRpP4h-xO",
+            "ZI-A1Y9Wu5P3nhCW",
+            "ogJP7F0t3AE_8fLY",
+            "KnAWHQ4PY2ZKN7-M",
+            "VlUk-hC02GiKhRCK",
+            "jFiGJ5OvIPS12SR2",
+            "ZTUi3q-Ggq0PDTiN",
+            "Ns9HRTgu3dlhYUHe"
+          ]
+        },
+        {
+          "book": "English Admission",
+          "chapter": "Memorizing Part",
+          "display_name": "English Admission — Memorizing Part",
+          "total_5_sessions": 4,
+          "avg_per_40": 11.4,
+          "by_session": {
+            "25-26": 0,
+            "24-25": 0,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 4
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 0.0,
+            "24-25": 0.0,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 11.43
+          },
+          "trend": {
+            "delta": -3.8,
+            "mark": "—",
+            "comparable": false
+          },
+          "question_ids": [
+            "SwJC4mTCk_UGdTmC",
+            "ZPPjUD0HMwZAYTPQ",
+            "kdi2fG1MEYemfbPL",
+            "kv9kUhFFsCCTdybC"
+          ]
+        },
+        {
+          "book": "English Admission",
+          "chapter": "Comprehension/ Passage",
+          "display_name": "English Admission — Comprehension/ Passage",
+          "total_5_sessions": 1,
+          "avg_per_40": 2.9,
+          "by_session": {
+            "25-26": 0,
+            "24-25": 0,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 0.0,
+            "24-25": 0.0,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 2.86
+          },
+          "trend": {
+            "delta": -1.0,
+            "mark": "—",
+            "comparable": false
+          },
+          "question_ids": [
+            "pLSSZ4YIdhEfHuKl"
+          ]
+        },
+        {
+          "book": "English Admission",
+          "chapter": "Literature Part",
+          "display_name": "English Admission — Literature Part",
+          "total_5_sessions": 1,
+          "avg_per_40": 2.9,
+          "by_session": {
+            "25-26": 0,
+            "24-25": 0,
+            "19-20": 0,
+            "18-19": 0,
+            "17-18": 1
+          },
+          "scaled_per_40_by_session": {
+            "25-26": 0.0,
+            "24-25": 0.0,
+            "19-20": 0.0,
+            "18-19": 0.0,
+            "17-18": 2.86
+          },
+          "trend": {
+            "delta": -1.0,
+            "mark": "—",
+            "comparable": false
+          },
+          "question_ids": [
+            "dAbFIdMtWK4TT3qC"
+          ]
+        }
+      ]
+    }
+  },
+  "top_25_chapters": [
+    {
+      "subject": "রসায়ন",
+      "book": "১ম পত্র",
+      "chapter": "মৌলের পর্যায়বৃত্ত ধর্ম ও রাসায়নিক বন্ধন",
+      "display_name": "রসায়ন: ১ম পত্র — মৌলের পর্যায়বৃত্ত ধর্ম ও রাসায়নিক বন্ধন",
+      "total_5_sessions": 19,
+      "avg_per_40": 7.8,
+      "trend": {
+        "delta": 7.2,
+        "mark": "↑",
+        "comparable": true
+      }
+    },
+    {
+      "subject": "রসায়ন",
+      "book": "১ম পত্র",
+      "chapter": "রাসায়নিক পরিবর্তন",
+      "display_name": "রসায়ন: ১ম পত্র — রাসায়নিক পরিবর্তন",
+      "total_5_sessions": 19,
+      "avg_per_40": 7.8,
+      "trend": {
+        "delta": -1.1,
+        "mark": "→",
+        "comparable": true
+      }
+    },
+    {
+      "subject": "রসায়ন",
+      "book": "২য় পত্র",
+      "chapter": "জৈব যৌগ",
+      "display_name": "রসায়ন: ২য় পত্র — জৈব যৌগ",
+      "total_5_sessions": 17,
+      "avg_per_40": 6.9,
+      "trend": {
+        "delta": 0.3,
+        "mark": "→",
+        "comparable": true
+      }
+    },
+    {
+      "subject": "উচ্চতর গণিত",
+      "book": "১ম পত্র",
+      "chapter": "অন্তরীকরণ",
+      "display_name": "উচ্চতর গণিত: ১ম পত্র — অন্তরীকরণ",
+      "total_5_sessions": 16,
+      "avg_per_40": 6.6,
+      "trend": {
+        "delta": -1.4,
+        "mark": "→",
+        "comparable": true
+      }
+    },
+    {
+      "subject": "রসায়ন",
+      "book": "১ম পত্র",
+      "chapter": "গুণগত রসায়ন",
+      "display_name": "রসায়ন: ১ম পত্র — গুণগত রসায়ন",
+      "total_5_sessions": 14,
+      "avg_per_40": 5.7,
+      "trend": {
+        "delta": -6.9,
+        "mark": "↓",
+        "comparable": true
+      }
+    },
+    {
+      "subject": "রসায়ন",
+      "book": "২য় পত্র",
+      "chapter": "পরিমাণগত রসায়ন",
+      "display_name": "রসায়ন: ২য় পত্র — পরিমাণগত রসায়ন",
+      "total_5_sessions": 12,
+      "avg_per_40": 4.9,
+      "trend": {
+        "delta": 4.4,
+        "mark": "↑",
+        "comparable": true
+      }
+    },
+    {
+      "subject": "জীববিজ্ঞান",
+      "book": "১ম পত্র (বোটানি)",
+      "chapter": "কোষ ও এর গঠন",
+      "display_name": "জীববিজ্ঞান: ১ম পত্র (বোটানি) — কোষ ও এর গঠন",
+      "total_5_sessions": 12,
+      "avg_per_40": 4.9,
+      "trend": {
+        "delta": -2.2,
+        "mark": "↓",
+        "comparable": true
+      }
+    },
+    {
+      "subject": "উচ্চতর গণিত",
+      "book": "১ম পত্র",
+      "chapter": "যোগজীকরণ",
+      "display_name": "উচ্চতর গণিত: ১ম পত্র — যোগজীকরণ",
+      "total_5_sessions": 11,
+      "avg_per_40": 4.5,
+      "trend": {
+        "delta": 2.3,
+        "mark": "↑",
+        "comparable": true
+      }
+    },
+    {
+      "subject": "জীববিজ্ঞান",
+      "book": "২য় পত্র (জুওলোজি)",
+      "chapter": "প্রাণীর ভিন্নতা ও শ্রেণিবিন্যাস",
+      "display_name": "জীববিজ্ঞান: ২য় পত্র (জুওলোজি) — প্রাণীর ভিন্নতা ও শ্রেণিবিন্যাস",
+      "total_5_sessions": 10,
+      "avg_per_40": 4.1,
+      "trend": {
+        "delta": -0.2,
+        "mark": "→",
+        "comparable": true
+      }
+    },
+    {
+      "subject": "পদার্থবিজ্ঞান",
+      "book": "১ম পত্র",
+      "chapter": "নিউটনিয়ান বলবিদ্যা",
+      "display_name": "পদার্থবিজ্ঞান: ১ম পত্র — নিউটনিয়ান বলবিদ্যা",
+      "total_5_sessions": 9,
+      "avg_per_40": 3.7,
+      "trend": {
+        "delta": 2.6,
+        "mark": "↑",
+        "comparable": true
+      }
+    },
+    {
+      "subject": "জীববিজ্ঞান",
+      "book": "১ম পত্র (বোটানি)",
+      "chapter": "অণুজীব",
+      "display_name": "জীববিজ্ঞান: ১ম পত্র (বোটানি) — অণুজীব",
+      "total_5_sessions": 9,
+      "avg_per_40": 3.7,
+      "trend": {
+        "delta": -4.9,
+        "mark": "↓",
+        "comparable": true
+      }
+    },
+    {
+      "subject": "ইংরেজি",
+      "book": "English Admission",
+      "chapter": "Grammar Part",
+      "display_name": "ইংরেজি: English Admission — Grammar Part",
+      "total_5_sessions": 8,
+      "avg_per_40": 22.9,
+      "trend": {
+        "delta": -7.6,
+        "mark": "—",
+        "comparable": false
+      }
+    },
+    {
+      "subject": "বাংলা",
+      "book": "বাংলা প্রথম পত্র",
+      "chapter": "গদ্য",
+      "display_name": "বাংলা: বাংলা প্রথম পত্র — গদ্য",
+      "total_5_sessions": 8,
+      "avg_per_40": 17.8,
+      "trend": {
+        "delta": -5.9,
+        "mark": "—",
+        "comparable": false
+      }
+    },
+    {
+      "subject": "পদার্থবিজ্ঞান",
+      "book": "১ম পত্র",
+      "chapter": "মহাকর্ষ ও অভিকর্ষ",
+      "display_name": "পদার্থবিজ্ঞান: ১ম পত্র — মহাকর্ষ ও অভিকর্ষ",
+      "total_5_sessions": 8,
+      "avg_per_40": 3.3,
+      "trend": {
+        "delta": 1.9,
+        "mark": "→",
+        "comparable": true
+      }
+    },
+    {
+      "subject": "উচ্চতর গণিত",
+      "book": "২য় পত্র",
+      "chapter": "বিপরীত ত্রিকোণমিতিক ফাংশন ও ত্রিকোণমিতিক সমীকরণ",
+      "display_name": "উচ্চতর গণিত: ২য় পত্র — বিপরীত ত্রিকোণমিতিক ফাংশন ও ত্রিকোণমিতিক সমীকরণ",
+      "total_5_sessions": 8,
+      "avg_per_40": 3.3,
+      "trend": {
+        "delta": 3.3,
+        "mark": "↑",
+        "comparable": true
+      }
+    },
+    {
+      "subject": "পদার্থবিজ্ঞান",
+      "book": "১ম পত্র",
+      "chapter": "ভেক্টর",
+      "display_name": "পদার্থবিজ্ঞান: ১ম পত্র — ভেক্টর",
+      "total_5_sessions": 7,
+      "avg_per_40": 2.9,
+      "trend": {
+        "delta": -0.1,
+        "mark": "→",
+        "comparable": true
+      }
+    },
+    {
+      "subject": "পদার্থবিজ্ঞান",
+      "book": "২য় পত্র",
+      "chapter": "তাপগতিবিদ্যা",
+      "display_name": "পদার্থবিজ্ঞান: ২য় পত্র — তাপগতিবিদ্যা",
+      "total_5_sessions": 7,
+      "avg_per_40": 2.9,
+      "trend": {
+        "delta": -0.0,
+        "mark": "→",
+        "comparable": true
+      }
+    },
+    {
+      "subject": "পদার্থবিজ্ঞান",
+      "book": "২য় পত্র",
+      "chapter": "পরমাণুর মডেল ও নিউক্লিয়ার পদার্থবিজ্ঞান",
+      "display_name": "পদার্থবিজ্ঞান: ২য় পত্র — পরমাণুর মডেল ও নিউক্লিয়ার পদার্থবিজ্ঞান",
+      "total_5_sessions": 7,
+      "avg_per_40": 2.9,
+      "trend": {
+        "delta": -2.8,
+        "mark": "↓",
+        "comparable": true
+      }
+    },
+    {
+      "subject": "রসায়ন",
+      "book": "২য় পত্র",
+      "chapter": "পরিবেশ রসায়ন",
+      "display_name": "রসায়ন: ২য় পত্র — পরিবেশ রসায়ন",
+      "total_5_sessions": 7,
+      "avg_per_40": 2.9,
+      "trend": {
+        "delta": -2.8,
+        "mark": "↓",
+        "comparable": true
+      }
+    },
+    {
+      "subject": "উচ্চতর গণিত",
+      "book": "১ম পত্র",
+      "chapter": "বৃত্ত",
+      "display_name": "উচ্চতর গণিত: ১ম পত্র — বৃত্ত",
+      "total_5_sessions": 7,
+      "avg_per_40": 2.9,
+      "trend": {
+        "delta": 2.7,
+        "mark": "↑",
+        "comparable": true
+      }
+    },
+    {
+      "subject": "উচ্চতর গণিত",
+      "book": "২য় পত্র",
+      "chapter": "কণিক",
+      "display_name": "উচ্চতর গণিত: ২য় পত্র — কণিক",
+      "total_5_sessions": 7,
+      "avg_per_40": 2.9,
+      "trend": {
+        "delta": 2.7,
+        "mark": "↑",
+        "comparable": true
+      }
+    },
+    {
+      "subject": "জীববিজ্ঞান",
+      "book": "২য় পত্র (জুওলোজি)",
+      "chapter": "জিনতত্ত্ব ও বিবর্তন",
+      "display_name": "জীববিজ্ঞান: ২য় পত্র (জুওলোজি) — জিনতত্ত্ব ও বিবর্তন",
+      "total_5_sessions": 7,
+      "avg_per_40": 2.9,
+      "trend": {
+        "delta": -0.5,
+        "mark": "→",
+        "comparable": true
+      }
+    },
+    {
+      "subject": "জীববিজ্ঞান",
+      "book": "২য় পত্র (জুওলোজি)",
+      "chapter": "প্রাণীর পরিচিতি",
+      "display_name": "জীববিজ্ঞান: ২য় পত্র (জুওলোজি) — প্রাণীর পরিচিতি",
+      "total_5_sessions": 7,
+      "avg_per_40": 2.9,
+      "trend": {
+        "delta": 4.1,
+        "mark": "↑",
+        "comparable": true
+      }
+    },
+    {
+      "subject": "জীববিজ্ঞান",
+      "book": "২য় পত্র (জুওলোজি)",
+      "chapter": "রক্ত সঞ্চালন",
+      "display_name": "জীববিজ্ঞান: ২য় পত্র (জুওলোজি) — রক্ত সঞ্চালন",
+      "total_5_sessions": 7,
+      "avg_per_40": 2.9,
+      "trend": {
+        "delta": -1.2,
+        "mark": "→",
+        "comparable": true
+      }
+    },
+    {
+      "subject": "বাংলা",
+      "book": "বাংলা ২য় পত্র",
+      "chapter": "ব্যকরণ",
+      "display_name": "বাংলা: বাংলা ২য় পত্র — ব্যকরণ",
+      "total_5_sessions": 6,
+      "avg_per_40": 13.3,
+      "trend": {
+        "delta": -4.4,
+        "mark": "—",
+        "comparable": false
+      }
+    }
+  ]
+}

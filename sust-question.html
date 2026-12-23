@@ -239,6 +239,11 @@ html[dir="rtl"] .select{background-position:15px 52%,10px 52%}
 .answer-panel{margin-top:10px;padding:11px 13px;border-radius:12px;background:var(--success-soft);border:1px solid color-mix(in srgb,var(--success) 35%,transparent);font-size:.88rem;color:var(--text-soft)}
 .answer-panel .ans-title{font-weight:700;color:var(--success);margin-bottom:2px}
 .answer-panel .ans-exp{margin-top:6px;padding-top:6px;border-top:1px dashed color-mix(in srgb,var(--success) 30%,transparent)}
+.explain-panel{margin-top:10px;padding:11px 13px;border-radius:12px;background:var(--primary-soft);border:1px solid color-mix(in srgb,var(--primary) 35%,transparent);font-size:.88rem;color:var(--text-soft)}
+.explain-panel .exp-title{font-weight:700;color:var(--primary-strong);margin-bottom:3px}
+.explain-panel .exp-body{line-height:1.65}
+.explain-panel .exp-body p{margin:.3em 0}
+.explain-btn.active{border-color:var(--primary);color:var(--primary-strong)}
 .flag-note{margin-top:9px;padding:9px 12px;border-radius:10px;background:var(--warn-soft);font-size:.82rem;color:var(--text-soft)}
 .flag-note ul{margin:.25em 0 0;padding-inline-start:1.2em}
 .flag-note li{margin:2px 0}
@@ -824,7 +829,7 @@ table.data-table{width:100%;border-collapse:collapse;font-size:.87rem;min-width:
       const optText = (q.options || []).map(function (o) {
         return o.label + ' ' + String(o.text || '').replace(/<[^>]*>/g, ' ');
       }).join(' ');
-      const blob = [q.id, q.yearLabel, q.subjectLabel, q.no, q.question_plain, q.passage_plain, optText, q.chapterTitle]
+      const blob = [q.id, q.yearLabel, q.subjectLabel, q.no, q.question_plain, q.passage_plain, optText, q.chapterTitle, q.explanation]
         .join(' ').toLowerCase();
       state.searchBlob.set(q.id, blob);
     });
@@ -1089,6 +1094,7 @@ table.data-table{width:100%;border-collapse:collapse;font-size:.87rem;min-width:
     perPage: 10,
     page: 1,
     revealed: new Set(),
+    explained: new Set(),
     focusId: null
   };
 
@@ -1200,6 +1206,10 @@ table.data-table{width:100%;border-collapse:collapse;font-size:.87rem;min-width:
         if (action === 'toggle-reveal') {
           if (state.bank.revealed.has(id)) state.bank.revealed.delete(id);
           else state.bank.revealed.add(id);
+          renderBankList();
+        } else if (action === 'toggle-explain') {
+          if (state.bank.explained.has(id)) state.bank.explained.delete(id);
+          else state.bank.explained.add(id);
           renderBankList();
         } else if (action === 'toggle-bookmark') {
           toggleBookmark(id);
@@ -1330,6 +1340,8 @@ table.data-table{width:100%;border-collapse:collapse;font-size:.87rem;min-width:
     const bm = state.bookmarks.has(q.id);
     const st = state.studied.has(q.id);
     const rev = state.bank.revealed.has(q.id);
+    const exp = state.bank.explained.has(q.id);
+    const hasExplanation = !!(q.explanation && String(q.explanation).trim());
     const hasAnswer = q.answer != null && typeof q.answer === 'number';
     const chips = [];
     chips.push('<span class="chip">' + esc(q.yearLabel) + '</span>');
@@ -1376,9 +1388,18 @@ table.data-table{width:100%;border-collapse:collapse;font-size:.87rem;min-width:
       }
     }
 
+    const explainHtml = hasExplanation && exp
+      ? '<div class="explain-panel" id="explain-' + esc(q.id) + '">' +
+          '<div class="exp-title">💡 ব্যাখ্যা / Explanation</div>' +
+          '<div class="exp-body">' + esc(q.explanation) + '</div>' +
+        '</div>'
+      : '';
     const revealBtn = hasAnswer
       ? '<button type="button" class="btn btn-sm btn-soft" data-action="toggle-reveal" data-id="' + esc(q.id) + '" aria-expanded="' + (rev ? 'true' : 'false') + '">' + (rev ? 'উত্তর লুকান' : 'উত্তর দেখুন') + '</button>'
       : '<span class="chip warn">উত্তর নেই</span>';
+    const explainBtn = hasExplanation
+      ? '<button type="button" class="btn btn-sm btn-soft explain-btn' + (exp ? ' active' : '') + '" data-action="toggle-explain" data-id="' + esc(q.id) + '" aria-expanded="' + (exp ? 'true' : 'false') + '" aria-controls="explain-' + esc(q.id) + '">' + (exp ? 'Hide Explanation' : 'Explain') + '</button>'
+      : '';
 
     return '<article class="q-card' + (q.verified ? '' : ' unverified') + (state.bank.focusId === q.id ? ' focused' : '') + '" data-qid="' + esc(q.id) + '">' +
       '<div class="q-head">' +
@@ -1392,10 +1413,11 @@ table.data-table{width:100%;border-collapse:collapse;font-size:.87rem;min-width:
       '<div class="q-text">' + (q.question_html || esc(q.question_plain || '')) + '</div>' +
       '<ol class="options">' + optionsHtml + '</ol>' +
       flagHtml +
+      explainHtml +
       answerHtml +
       '<div class="q-foot">' +
         '<span class="chapter-line">📖 ' + esc(q.chapterTitle || q.chapter) + '</span>' +
-        '<div class="q-actions">' + revealBtn + '</div>' +
+        '<div class="q-actions">' + explainBtn + revealBtn + '</div>' +
       '</div>' +
     '</article>';
   }

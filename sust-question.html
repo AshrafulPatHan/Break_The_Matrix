@@ -238,10 +238,11 @@ html[dir="rtl"] .select{background-position:15px 52%,10px 52%}
 .opt.muted-opt{opacity:.78}
 .answer-panel{margin-top:10px;padding:11px 13px;border-radius:12px;background:var(--success-soft);border:1px solid color-mix(in srgb,var(--success) 35%,transparent);font-size:.88rem;color:var(--text-soft)}
 .answer-panel .ans-title{font-weight:700;color:var(--success);margin-bottom:2px}
-.answer-panel .ans-exp{margin-top:6px;padding-top:6px;border-top:1px dashed color-mix(in srgb,var(--success) 30%,transparent)}
+.answer-panel .ans-exp{margin-top:6px;padding-top:6px;border-top:1px dashed color-mix(in srgb,var(--success) 30%,transparent);white-space:pre-line}
+.quiz-feedback .fb-exp{margin-top:5px;white-space:pre-line}
 .explain-panel{margin-top:10px;padding:11px 13px;border-radius:12px;background:var(--primary-soft);border:1px solid color-mix(in srgb,var(--primary) 35%,transparent);font-size:.88rem;color:var(--text-soft)}
 .explain-panel .exp-title{font-weight:700;color:var(--primary-strong);margin-bottom:3px}
-.explain-panel .exp-body{line-height:1.65}
+.explain-panel .exp-body{line-height:1.65;white-space:pre-line}
 .explain-panel .exp-body p{margin:.3em 0}
 .explain-btn.active{border-color:var(--primary);color:var(--primary-strong)}
 .flag-note{margin-top:9px;padding:9px 12px;border-radius:10px;background:var(--warn-soft);font-size:.82rem;color:var(--text-soft)}
@@ -1952,7 +1953,7 @@ table.data-table{width:100%;border-collapse:collapse;font-size:.87rem;min-width:
         '<div class="fb-title">' + (ok ? '✅ সঠিক হয়েছে!' : '❌ ভুল হয়েছে — সঠিক উত্তর: (' + esc(correctOpt.label) + ')') + '</div>' +
         (ok ? '' : '<div style="margin-bottom:4px">আপনার উত্তর: (' + esc(yourOpt ? yourOpt.label : '—') + ') ' + (yourOpt ? yourOpt.text : '') + '</div>') +
         (!ok ? '<div style="margin-bottom:4px"><strong>সঠিক উত্তর:</strong> (' + esc(correctOpt.label) + ') ' + correctOpt.text + '</div>' : '') +
-        (q.explanation ? '<div style="margin-top:5px"><strong>ব্যাখ্যা:</strong> ' + esc(q.explanation) + '</div>' : '') +
+        (q.explanation ? '<div class="fb-exp"><strong>ব্যাখ্যা:</strong> ' + esc(q.explanation) + '</div>' : '') +
         '<div class="chip-row" style="margin-top:7px">' +
           '<span class="chip ' + (ok ? 'success' : 'danger') + '">উৎস: ' + esc(SOURCE_LABELS[q.answerSource] || q.answerSource || 'যাচাইকৃত') + '</span>' +
           '<button type="button" class="bookmark-btn' + (state.bookmarks.has(q.id) ? ' on' : '') + '" data-quiz-action="bookmark" data-id="' + esc(q.id) + '" data-bookmark-id="' + esc(q.id) + '" aria-pressed="' + (state.bookmarks.has(q.id) ? 'true' : 'false') + '">' + (state.bookmarks.has(q.id) ? '★ বুকমার্ক' : '☆ বুকমার্ক') + '</button>' +

@@ -1,0 +1,11 @@
+{
+  "name": "bangla-text-to-voice",
+  "version": "1.0.0",
+  "private": true,
+  "description": "বাংলা টেক্সট টু ভয়েস জেনারেটর — Bun.js সার্ভার ও ভ্যানিলা ওয়েব অ্যাপ",
+  "type": "module",
+  "scripts": {
+    "start": "bun run server.js",
+    "dev": "bun --watch server.js"
+  }
+}

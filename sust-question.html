@@ -238,12 +238,22 @@ html[dir="rtl"] .select{background-position:15px 52%,10px 52%}
 .opt.muted-opt{opacity:.78}
 .answer-panel{margin-top:10px;padding:11px 13px;border-radius:12px;background:var(--success-soft);border:1px solid color-mix(in srgb,var(--success) 35%,transparent);font-size:.88rem;color:var(--text-soft)}
 .answer-panel .ans-title{font-weight:700;color:var(--success);margin-bottom:2px}
-.answer-panel .ans-exp{margin-top:6px;padding-top:6px;border-top:1px dashed color-mix(in srgb,var(--success) 30%,transparent);white-space:pre-line}
-.quiz-feedback .fb-exp{margin-top:5px;white-space:pre-line}
+.answer-panel .ans-exp{margin-top:6px;padding-top:6px;border-top:1px dashed color-mix(in srgb,var(--success) 30%,transparent);line-height:1.7}
+.quiz-feedback .fb-exp{margin-top:5px;line-height:1.7}
 .explain-panel{margin-top:10px;padding:11px 13px;border-radius:12px;background:var(--primary-soft);border:1px solid color-mix(in srgb,var(--primary) 35%,transparent);font-size:.88rem;color:var(--text-soft)}
 .explain-panel .exp-title{font-weight:700;color:var(--primary-strong);margin-bottom:3px}
-.explain-panel .exp-body{line-height:1.65;white-space:pre-line}
-.explain-panel .exp-body p{margin:.3em 0}
+.explain-panel .exp-body{line-height:1.7;white-space:normal}
+.ans-exp>strong,.fb-exp>strong{display:inline-block;margin-bottom:2px}
+.exp-heading{font-weight:700;color:var(--primary-strong);margin:.15em 0 .45em}
+.exp-list{margin:.3em 0 .55em;padding-inline-start:1.15em;display:grid;gap:.38em}
+.exp-list li{margin:0;padding-inline-start:.1em}
+.exp-step{display:flex;gap:.45em;margin:.34em 0;align-items:flex-start}
+.exp-step-no{flex:0 0 auto;min-width:1.7em;font-weight:700;color:var(--primary-strong);font-variant-numeric:tabular-nums}
+.exp-step-text{flex:1;min-width:0;overflow-wrap:anywhere}
+.exp-body p,.ans-exp p,.fb-exp p{margin:.35em 0}
+.exp-answer{margin-top:.8em;padding:.5em .7em;border-radius:9px;background:var(--success-soft);border:1px solid color-mix(in srgb,var(--success) 35%,transparent);color:var(--success);font-weight:700;line-height:1.55}
+.exp-answer.warn{background:var(--warn-soft);border-color:color-mix(in srgb,var(--warn) 35%,transparent);color:var(--warn)}
+.exp-answer-label{font-weight:700}
 .explain-btn.active{border-color:var(--primary);color:var(--primary-strong)}
 .flag-note{margin-top:9px;padding:9px 12px;border-radius:10px;background:var(--warn-soft);font-size:.82rem;color:var(--text-soft)}
 .flag-note ul{margin:.25em 0 0;padding-inline-start:1.2em}
@@ -598,6 +608,52 @@ table.data-table{width:100%;border-collapse:collapse;font-size:.87rem;min-width:
     return String(value == null ? '' : value)
       .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
       .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+
+  // Format stored explanation text into readable blocks:
+  // - lines "1. ..." / "২. ..." become numbered steps (math)
+  // - lines starting with "• " become bullet points (text subjects)
+  // - final "উত্তর: (ঙ)" line becomes a highlighted answer box
+  function explanationHtml(value) {
+    const raw = String(value == null ? '' : value).replace(/\r\n?/g, '\n').trim();
+    if (!raw) return '';
+    const lines = raw.split('\n');
+    let html = '', listOpen = false;
+    function closeList() {
+      if (listOpen) { html += '</ul>'; listOpen = false; }
+    }
+    lines.forEach(function (line) {
+      const t = line.trim();
+      if (!t) { closeList(); return; }
+      let m;
+      if ((m = t.match(/^(উত্তর|Answer)\s*[:：]\s*(.*)$/i))) {
+        closeList();
+        const ansBody = m[2] || '—';
+        const unverified = /যাচাই করা হয়নি|unverified/i.test(ansBody);
+        html += '<div class="exp-answer' + (unverified ? ' warn' : '') + '">' +
+          '<span class="exp-answer-label">' + esc(m[1]) + ':</span> ' + esc(ansBody) + '</div>';
+        return;
+      }
+      if ((m = t.match(/^[•\-]\s+(.*)$/))) {
+        if (!listOpen) { html += '<ul class="exp-list">'; listOpen = true; }
+        html += '<li>' + esc(m[1]) + '</li>';
+        return;
+      }
+      if ((m = t.match(/^([০-৯]+)[.)]\s+(.*)$/))) {
+        closeList();
+        html += '<div class="exp-step"><span class="exp-step-no">' + esc(m[1]) + '.</span>' +
+          '<span class="exp-step-text">' + esc(m[2]) + '</span></div>';
+        return;
+      }
+      closeList();
+      if (t === 'সমাধান:' || /^[^।.!?]{1,36}:$/.test(t)) {
+        html += '<div class="exp-heading">' + esc(t) + '</div>';
+        return;
+      }
+      html += '<p>' + esc(t) + '</p>';
+    });
+    closeList();
+    return html;
   }
   function debounce(fn, wait) {
     let timer = null;
@@ -1384,7 +1440,7 @@ table.data-table{width:100%;border-collapse:collapse;font-size:.87rem;min-width:
           '<div class="ans-title">সঠিক উত্তর: (' + esc(label) + ')' + (correctOpt ? ' ' + correctOpt.text : '') + '</div>' +
           '<div class="chip-row" style="margin-top:5px"><span class="chip success">উৎস: ' + esc(src) + '</span>' +
           (q.explanation ? '' : '<span class="chip">ব্যাখ্যা: প্রশ্নব্যাংকের সংক্ষিপ্ত উত্তর</span>') + '</div>' +
-          (q.explanation ? '<div class="ans-exp"><strong>ব্যাখ্যা:</strong> ' + esc(q.explanation) + '</div>' : '') +
+          (q.explanation ? '<div class="ans-exp"><strong>ব্যাখ্যা:</strong>' + explanationHtml(q.explanation) + '</div>' : '') +
           '</div>';
       }
     }
@@ -1392,7 +1448,7 @@ table.data-table{width:100%;border-collapse:collapse;font-size:.87rem;min-width:
     const explainHtml = hasExplanation && exp
       ? '<div class="explain-panel" id="explain-' + esc(q.id) + '">' +
           '<div class="exp-title">💡 ব্যাখ্যা / Explanation</div>' +
-          '<div class="exp-body">' + esc(q.explanation) + '</div>' +
+          '<div class="exp-body">' + explanationHtml(q.explanation) + '</div>' +
         '</div>'
       : '';
     const revealBtn = hasAnswer
@@ -1953,7 +2009,7 @@ table.data-table{width:100%;border-collapse:collapse;font-size:.87rem;min-width:
         '<div class="fb-title">' + (ok ? '✅ সঠিক হয়েছে!' : '❌ ভুল হয়েছে — সঠিক উত্তর: (' + esc(correctOpt.label) + ')') + '</div>' +
         (ok ? '' : '<div style="margin-bottom:4px">আপনার উত্তর: (' + esc(yourOpt ? yourOpt.label : '—') + ') ' + (yourOpt ? yourOpt.text : '') + '</div>') +
         (!ok ? '<div style="margin-bottom:4px"><strong>সঠিক উত্তর:</strong> (' + esc(correctOpt.label) + ') ' + correctOpt.text + '</div>' : '') +
-        (q.explanation ? '<div class="fb-exp"><strong>ব্যাখ্যা:</strong> ' + esc(q.explanation) + '</div>' : '') +
+        (q.explanation ? '<div class="fb-exp"><strong>ব্যাখ্যা:</strong>' + explanationHtml(q.explanation) + '</div>' : '') +
         '<div class="chip-row" style="margin-top:7px">' +
           '<span class="chip ' + (ok ? 'success' : 'danger') + '">উৎস: ' + esc(SOURCE_LABELS[q.answerSource] || q.answerSource || 'যাচাইকৃত') + '</span>' +
           '<button type="button" class="bookmark-btn' + (state.bookmarks.has(q.id) ? ' on' : '') + '" data-quiz-action="bookmark" data-id="' + esc(q.id) + '" data-bookmark-id="' + esc(q.id) + '" aria-pressed="' + (state.bookmarks.has(q.id) ? 'true' : 'false') + '">' + (state.bookmarks.has(q.id) ? '★ বুকমার্ক' : '☆ বুকমার্ক') + '</button>' +
@@ -2187,7 +2243,7 @@ table.data-table{width:100%;border-collapse:collapse;font-size:.87rem;min-width:
       answerHtml += '<div class="chip-row" style="margin-top:6px"><span class="chip success">উৎস: ' + esc(SOURCE_LABELS[q.answerSource] || q.answerSource || 'যাচাইকৃত') + '</span>' +
         (q.explanation ? '' : '<span class="chip">সংক্ষিপ্ত ব্যাখ্যা: প্রশ্নব্যাংকের যাচাইকৃত উত্তর</span>') + '</div>';
       if (q.explanation) {
-        answerHtml += '<div class="ans-exp"><strong>ব্যাখ্যা:</strong> ' + esc(q.explanation) + '</div>';
+        answerHtml += '<div class="ans-exp"><strong>ব্যাখ্যা:</strong>' + explanationHtml(q.explanation) + '</div>';
       }
       answerHtml += '</div>';
 

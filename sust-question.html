@@ -407,19 +407,70 @@ table.data-table{width:100%;border-collapse:collapse;font-size:.87rem;min-width:
 .study-order li::before{content:counter(s);flex:0 0 auto;width:24px;height:24px;border-radius:8px;background:var(--info-soft);color:var(--info);display:grid;place-items:center;font-size:.76rem;font-weight:700;margin-top:2px}
 
 /* ===== Formulas ===== */
+.formula-guide{border:1px solid var(--border);border-radius:16px;background:var(--surface);box-shadow:var(--shadow-sm);margin-bottom:16px;overflow:hidden}
+.formula-guide>summary{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:13px 15px;cursor:pointer;list-style:none;font-weight:700;background:linear-gradient(135deg,var(--primary-soft),transparent 58%)}
+.formula-guide>summary::-webkit-details-marker{display:none}
+.formula-guide>summary:focus-visible{outline:2px solid var(--primary);outline-offset:-2px}
+.fg-title{display:flex;align-items:center;gap:8px;flex:1 1 auto;min-width:0;font-size:1rem;line-height:1.45}
+.fg-title .ico{color:var(--primary);flex:0 0 auto}
+.fg-summary-meta{display:flex;gap:6px;flex-wrap:wrap}
+.fg-chev{display:inline-flex;color:var(--muted);transition:transform .2s ease}
+.fg-chev .ico{width:1.1em;height:1.1em}
+.formula-guide[open] .fg-chev{transform:rotate(90deg)}
+.formula-guide-body{padding:14px 15px 16px;border-top:1px solid var(--border)}
+.guide-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:18px}
+.guide-col-title{display:flex;align-items:center;gap:7px;margin:0 0 9px;font-size:.98rem;color:var(--text)}
+.guide-col-title .ico{color:var(--primary);flex:0 0 auto}
+.guide-steps,.eq-notes{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.guide-steps li{display:flex;gap:9px;align-items:flex-start;padding:9px 11px;border-radius:11px;background:var(--surface-2);border:1px solid var(--border)}
+.guide-steps .gs-ico,.eq-notes .en-ico{flex:0 0 auto;display:inline-flex;margin-top:.18em;color:var(--primary)}
+.guide-steps .gs-ico .ico,.eq-notes .en-ico .ico{width:1.08em;height:1.08em}
+.eq-notes li{display:flex;gap:8px;align-items:flex-start;font-size:.92rem;line-height:1.65;padding:7px 9px;border-radius:9px;border:1px solid transparent}
+.eq-notes li:nth-child(odd){background:var(--surface-2);border-color:var(--border)}
+.guide-steps b,.eq-notes b{display:block;color:var(--text);font-size:.95rem;line-height:1.45;margin-bottom:1px}
+.guide-steps p,.eq-notes p{margin:0;color:var(--text-soft);font-size:.92rem;line-height:1.65}
 .formula-toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:14px}
 .formula-toolbar .pill-tabs{margin-bottom:0}
-.formula-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
-.formula-card{padding:16px;border:1px solid var(--border);border-radius:16px;background:var(--surface);box-shadow:var(--shadow-sm);display:flex;flex-direction:column;gap:9px;min-width:0}
+.formula-sections{display:grid;gap:20px}
+.formula-subject{padding:16px;border:1px solid var(--border);border-radius:18px;background:var(--surface);box-shadow:var(--shadow-sm);min-width:0}
+.fs-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.fs-head h3{display:flex;align-items:center;gap:8px;margin:0;font-size:1.18rem;line-height:1.4;font-family:var(--font-display)}
+.fs-head h3 .ico{color:var(--primary);flex:0 0 auto}
+.fs-head-chips{display:flex;gap:6px;flex-wrap:wrap}
+.fs-intro{margin:8px 0 0;color:var(--text-soft);font-size:.96rem;line-height:1.75}
+.formula-groups{display:grid;gap:18px;margin-top:16px}
+.formula-group{min-width:0}
+.fg-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 10px;padding-bottom:7px;border-bottom:1px dashed var(--border-strong)}
+.fg-head h4{display:flex;align-items:center;gap:7px;margin:0;font-size:1.02rem;line-height:1.45;color:var(--text)}
+.fg-head h4::before{content:"";width:4px;height:1.02em;border-radius:99px;background:var(--primary);flex:0 0 auto}
+.fg-count{font-size:.84rem;color:var(--muted)}
+.formula-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(400px,1fr));gap:14px;align-items:start}
+.formula-card{padding:16px;border:1px solid var(--border);border-radius:16px;background:var(--surface);box-shadow:var(--shadow-sm);display:flex;flex-direction:column;gap:10px;min-width:0}
 .formula-card .fc-head{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;min-width:0}
-.formula-card h3{font-size:1.02rem;margin:0;line-height:1.45;overflow-wrap:anywhere}
-.fc-section{font-size:.87rem;color:var(--text-soft);line-height:1.65;overflow-wrap:anywhere}
-.fc-section .fc-label{display:flex;align-items:center;gap:5px;font-size:.73rem;font-weight:700;letter-spacing:.01em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.formula-card h3{font-size:1.04rem;margin:0;line-height:1.45;overflow-wrap:anywhere}
+.formula-card .formula-block{background:linear-gradient(135deg,var(--primary-soft),var(--surface-2) 62%);border-color:color-mix(in srgb,var(--primary) 34%,var(--border))}
+.fc-formula-wrap{display:flex;flex-direction:column;gap:6px;min-width:0}
+.fc-copy{align-self:flex-end}
+.fc-section{font-size:.94rem;color:var(--text-soft);line-height:1.68;overflow-wrap:anywhere;min-width:0}
+.fc-section .fc-label{display:flex;align-items:center;gap:5px;font-size:.79rem;font-weight:700;letter-spacing:.01em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
+.fc-section .fc-label .ico{flex:0 0 auto;width:1.05em;height:1.05em}
+.fc-section.fc-vars{background:var(--surface-2);border:1px solid var(--border);border-radius:12px;padding:9px 11px}
+.fc-section.fc-theory{background:var(--info-soft);border:1px solid transparent;border-radius:11px;padding:8px 11px}
+.fc-section.fc-theory .fc-label{color:var(--info)}
+.fc-section.fc-notes{padding:0 2px}
 .fc-section.fc-units{background:var(--surface-2);border:1px solid var(--border);border-radius:10px;padding:7px 10px}
 .fc-section.fc-trap{background:var(--warn-soft);border-radius:10px;padding:7px 10px}
 .fc-section.fc-trap .fc-label{color:var(--warn)}
 .fc-section.fc-shortcut{background:var(--primary-soft);border-radius:10px;padding:7px 10px}
 .fc-section.fc-shortcut .fc-label{color:var(--primary-strong)}
+.var-list{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:6px}
+.var-row{display:grid;grid-template-columns:minmax(64px,auto) minmax(0,1fr);gap:8px;align-items:start;line-height:1.55}
+.var-sym{display:inline-flex;align-items:center;justify-content:center;min-width:46px;max-width:100%;padding:2px 8px;border-radius:8px;background:var(--surface);border:1px solid var(--border);color:var(--primary-strong);font-size:.9rem;overflow-wrap:anywhere}
+.var-meaning{color:var(--text-soft);font-size:.93rem}
+.var-unit{display:inline-block;margin-inline-start:5px;font-size:.78rem;color:var(--muted);background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:0 7px;white-space:normal}
+.fc-note-list{list-style:none;margin:3px 0 0;padding:0;display:grid;gap:6px}
+.fc-note-list li{position:relative;padding-inline-start:16px;line-height:1.66}
+.fc-note-list li::before{content:"";position:absolute;inset-inline-start:2px;top:.66em;width:6px;height:6px;border-radius:50%;background:var(--primary)}
 .seen-row{display:flex;flex-wrap:wrap;gap:5px;align-items:center;font-size:.75rem;color:var(--muted);min-width:0}
 .seen-chip{background:var(--surface-2);border:1px solid var(--border);border-radius:999px;padding:1px 8px;font-size:.73rem;color:var(--text-soft);white-space:nowrap}
 
@@ -473,6 +524,7 @@ table.data-table{width:100%;border-collapse:collapse;font-size:.87rem;min-width:
   .filter-grid.second{grid-template-columns:repeat(3,minmax(0,1fr))}
   .quiz-setup{grid-template-columns:1fr}
   .formula-grid{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+  .guide-grid{grid-template-columns:1fr}
 }
 @media (max-width:680px){
   body{font-size:15px}
@@ -498,6 +550,8 @@ table.data-table{width:100%;border-collapse:collapse;font-size:.87rem;min-width:
   .mode-grid{grid-template-columns:1fr}
   .result-stats{grid-template-columns:repeat(2,1fr)}
   .formula-grid{grid-template-columns:1fr}
+  .formula-subject{padding:13px;border-radius:15px}
+  .formula-guide-body{padding:12px 13px 14px}
   .formula-toolbar{align-items:stretch}
   .formula-toolbar .pill-tabs{width:100%}
   .formula-toolbar .search-wrap{width:100%}
@@ -984,12 +1038,39 @@ body{font-size:16px}
     noteMathUnavailable();
     fallbackMath(root);
   }
+  function displayFormulaLatex(latex) {
+    const s = String(latex || '');
+    const chunks = [];
+    let cur = '', depth = 0;
+    for (let i = 0; i < s.length; i++) {
+      const ch = s[i];
+      if (ch === '\\') {
+        const rest = s.slice(i);
+        if (depth === 0 && (rest.startsWith('\\qquad') || rest.startsWith('\\quad'))) {
+          const token = rest.startsWith('\\qquad') ? '\\qquad' : '\\quad';
+          if (cur.trim()) chunks.push(cur.trim());
+          cur = '';
+          i += token.length - 1;
+          continue;
+        }
+        cur += ch;
+        if (i + 1 < s.length) { cur += s[i + 1]; i++; }
+        continue;
+      }
+      if (ch === '{') depth++;
+      else if (ch === '}') depth = Math.max(0, depth - 1);
+      cur += ch;
+    }
+    if (cur.trim()) chunks.push(cur.trim());
+    if (chunks.length <= 1) return s;
+    return '\\begin{gathered}' + chunks.join(' \\\\[4pt] ') + '\\end{gathered}';
+  }
   function renderFormulaBlock(el, latex) {
     if (!el) return;
     el.innerHTML = '';
     if (window.katex && typeof window.katex.render === 'function') {
       try {
-        window.katex.render(latex, el, { displayMode: true, throwOnError: false });
+        window.katex.render(displayFormulaLatex(latex), el, { displayMode: true, throwOnError: false });
         return;
       } catch (err) { console.warn('KaTeX formula render failed:', err); }
     }
@@ -2734,9 +2815,79 @@ body{font-size:16px}
   function formulaCardById(id) {
     return allFormulaCards().find(function (c) { return c.id === id; }) || null;
   }
+  function fText(text) {
+    return esc(text == null ? '' : text).replace(/\*([^*]+)\*/g, '<em>$1</em>');
+  }
+  function fUnit(text) {
+    const sup = { '0': '⁰', '1': '¹', '2': '²', '3': '³', '4': '⁴', '5': '⁵', '6': '⁶', '7': '⁷', '8': '⁸', '9': '⁹', '-': '⁻', '+': '⁺' };
+    const plain = String(text == null ? '' : text).replace(/\^\{?([0-9+-]+)\}?/g, function (_, pow) {
+      return pow.split('').map(function (ch) { return sup[ch] || ch; }).join('');
+    });
+    return fText(plain);
+  }
   function formulaSearchBlob(c) {
-    return [c.title, c.formula, (c.seenIn || []).join(' '), c.units, c.trap, c.shortcut, c.subjectLabel]
-      .join(' ').toLowerCase();
+    const vars = (Array.isArray(c.variables) ? c.variables : []).map(function (v) {
+      return [v.symbol, v.meaning, v.unit].join(' ');
+    }).join(' ');
+    return [
+      c.title, c.group, c.formula, (c.seenIn || []).join(' '), c.units, c.trap,
+      c.shortcut, c.theory, (c.notes || []).join(' '), vars, c.subjectLabel,
+      typeof subjectLabel === 'function' ? subjectLabel(c.subject) : c.subject
+    ].join(' ').toLowerCase();
+  }
+  function formulaCardHtml(c) {
+    const seen = (c.seenIn || []).map(function (s) {
+      return '<span class="seen-chip">' + esc(s) + '</span>';
+    }).join('');
+    const vars = (Array.isArray(c.variables) ? c.variables : []).map(function (v) {
+      const unit = v.unit && v.unit !== '—' ? '<span class="var-unit">' + fUnit(v.unit) + '</span>' : '';
+      return '<li class="var-row">' +
+        '<span class="var-sym">\\(' + esc(v.symbol) + '\\)</span>' +
+        '<span class="var-meaning">' + fText(v.meaning) + unit + '</span>' +
+      '</li>';
+    }).join('');
+    const varsHtml = vars ? '<div class="fc-section fc-vars"><div class="fc-label">' + icon('book-open') + ' প্রতীকের অর্থ</div><ul class="var-list">' + vars + '</ul></div>' : '';
+    const theoryHtml = c.theory ? '<div class="fc-section fc-theory"><div class="fc-label">' + icon('bulb') + ' ধারণা ও ব্যাখ্যা</div><div>' + fText(c.theory) + '</div></div>' : '';
+    const notes = (Array.isArray(c.notes) ? c.notes : []).map(function (n) {
+      return '<li>' + fText(n) + '</li>';
+    }).join('');
+    const notesHtml = notes ? '<div class="fc-section fc-notes"><div class="fc-label">' + icon('notes') + ' সাধারণ নোট</div><ul class="fc-note-list">' + notes + '</ul></div>' : '';
+    return '<article class="formula-card">' +
+      '<div class="fc-head">' +
+        '<div><h3>' + esc(c.title) + '</h3>' +
+          '<div class="seen-row" style="margin-top:5px"><span class="tiny muted">Seen in:</span>' + seen + '</div></div>' +
+      '</div>' +
+      '<div class="fc-formula-wrap">' +
+        '<div class="formula-block"><div class="formula-render" data-latex="' + esc(c.formula) + '"></div></div>' +
+        '<button type="button" class="btn btn-xs btn-ghost fc-copy" data-formula-copy="' + esc(c.id) + '" title="কাঁচা LaTeX কপি করুন">' + icon('copy') + ' LaTeX কপি</button>' +
+      '</div>' +
+      varsHtml +
+      theoryHtml +
+      notesHtml +
+      '<div class="fc-section fc-units"><div class="fc-label">' + icon('ruler') + ' একক ও মান</div><div>' + fText(c.units) + '</div></div>' +
+      '<div class="fc-section fc-trap"><div class="fc-label">' + icon('alert') + ' ট্র্যাপ / ভুলের ফাঁদ</div><div>' + fText(c.trap) + '</div></div>' +
+      '<div class="fc-section fc-shortcut"><div class="fc-label">' + icon('zap') + ' শর্টকাট / প্রয়োগ</div><div>' + fText(c.shortcut) + '</div></div>' +
+    '</article>';
+  }
+  function formulaGuideHtml(meta) {
+    meta = meta || {};
+    const steps = Array.isArray(meta.guideSteps) ? meta.guideSteps : [];
+    const eq = Array.isArray(meta.equationNotes) ? meta.equationNotes : [];
+    if (!steps.length && !eq.length) return '';
+    const stepsHtml = steps.length ? '<div class="guide-col"><h3 class="guide-col-title">' + icon('target') + ' সূত্র পড়ার ধাপ</h3><ol class="guide-steps">' +
+      steps.map(function (s) {
+        return '<li><span class="gs-ico" aria-hidden="true">' + icon('bulb') + '</span><div><b>' + fText(s.title) + '</b><p>' + fText(s.text) + '</p></div></li>';
+      }).join('') + '</ol></div>' : '';
+    const eqHtml = eq.length ? '<div class="guide-col"><h3 class="guide-col-title">' + icon('compass') + ' সমীকরণ ব্যবহারের সাধারণ নিয়ম</h3><ol class="eq-notes">' +
+      eq.map(function (s) {
+        return '<li><span class="en-ico" aria-hidden="true">' + icon('check-circle') + '</span><div><b>' + fText(s.title) + '</b><p>' + fText(s.text) + '</p></div></li>';
+      }).join('') + '</ol></div>' : '';
+    return '<details class="formula-guide" id="formula-guide" open>' +
+      '<summary><span class="fg-title">' + icon('compass') + ' সূত্র পড়ার ধাপ ও সমীকরণের সাধারণ নিয়ম</span>' +
+        '<span class="fg-summary-meta"><span class="chip">' + toBn(steps.length) + ' ধাপ</span><span class="chip">' + toBn(eq.length) + ' নিয়ম</span></span>' +
+        '<span class="fg-chev" aria-hidden="true">' + icon('chevron-right') + '</span></summary>' +
+      '<div class="formula-guide-body"><div class="guide-grid">' + stepsHtml + eqHtml + '</div></div>' +
+    '</details>';
   }
   function copyText(text) {
     if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -2779,31 +2930,51 @@ body{font-size:16px}
     });
     if (metaEl) {
       metaEl.innerHTML = '<span><b>' + toBn(shown.length) + 'টি</b> কার্ড দেখানো হচ্ছে · মোট ' + toBn(cards.length) + 'টি</span>' +
-        '<span class="tiny">প্রতিটি কার্ডে সূত্র, একক/মান, ভুলের ফাঁদ ও শর্টকাট আলাদা করা আছে</span>';
+        '<span class="tiny">সূত্র → প্রতীকের অর্থ → ধারণা → নোট → একক → ট্র্যাপ → শর্টকাট</span>';
     }
     if (!shown.length) {
-      grid.innerHTML = '<div class="empty-state" style="grid-column:1/-1"><span class="big" aria-hidden="true">' + icon('calculator') + '</span><strong>কোনো সূত্র কার্ড মেলেনি</strong><p>অন্য বিষয় বেছে দেখুন বা সার্চ শব্দ মুছে দিন।</p><button type="button" class="btn btn-sm btn-soft" data-formula-reset="1">সব কার্ড দেখুন</button></div>';
+      grid.innerHTML = '<div class="empty-state"><span class="big" aria-hidden="true">' + icon('calculator') + '</span><strong>কোনো সূত্র কার্ড মেলেনি</strong><p>অন্য বিষয় বেছে দেখুন বা সার্চ শব্দ মুছে দিন।</p><button type="button" class="btn btn-sm btn-soft" data-formula-reset="1">সব কার্ড দেখুন</button></div>';
       return;
     }
-    grid.innerHTML = shown.map(function (c) {
-      const seen = (c.seenIn || []).map(function (s) {
-        return '<span class="seen-chip">' + esc(s) + '</span>';
+    const F = state.formulas || {};
+    const bySubject = {};
+    shown.forEach(function (c) {
+      if (!bySubject[c.subject]) bySubject[c.subject] = [];
+      bySubject[c.subject].push(c);
+    });
+    const html = [];
+    SUBJECT_ORDER.forEach(function (sid) {
+      const list = bySubject[sid];
+      if (!list || !list.length) return;
+      const subj = (F.subjects && F.subjects[sid]) || {};
+      const groups = [];
+      const groupMap = {};
+      list.forEach(function (c) {
+        const g = c.group || 'অন্যান্য';
+        if (!groupMap[g]) { groupMap[g] = []; groups.push(g); }
+        groupMap[g].push(c);
+      });
+      const label = subj.label || list[0].subjectLabel || subjectLabel(sid);
+      const groupsHtml = groups.map(function (g) {
+        const glist = groupMap[g];
+        return '<div class="formula-group">' +
+          '<div class="fg-head"><h4>' + esc(g) + '</h4><span class="fg-count">' + toBn(glist.length) + 'টি কার্ড</span></div>' +
+          '<div class="formula-grid">' + glist.map(formulaCardHtml).join('') + '</div>' +
+        '</div>';
       }).join('');
-      return '<article class="formula-card">' +
-        '<div class="fc-head">' +
-          '<div><h3>' + esc(c.title) + '</h3>' +
-            '<div class="seen-row" style="margin-top:5px"><span class="tiny muted">Seen in:</span>' + seen + '</div></div>' +
-          '<span class="chip primary nowrap">' + icon(SUBJECT_ICONS[c.subject] || 'book-open') + ' ' + esc(c.subjectLabel || subjectLabel(c.subject)) + '</span>' +
-        '</div>' +
-        '<div class="formula-block"><div class="formula-render" data-latex="' + esc(c.formula) + '"></div></div>' +
-        '<div class="fc-section fc-units"><div class="fc-label">' + icon('ruler') + ' একক ও মান</div><div>' + c.units + '</div></div>' +
-        '<div class="fc-section fc-trap"><div class="fc-label">' + icon('alert') + ' ট্র্যাপ / ভুলের ফাঁদ</div><div>' + c.trap + '</div></div>' +
-        '<div class="fc-section fc-shortcut"><div class="fc-label">' + icon('zap') + ' শর্টকাট / প্রয়োগ</div><div>' + c.shortcut + '</div></div>' +
-        '<div style="display:flex;justify-content:flex-end;margin-top:auto;padding-top:2px">' +
-          '<button type="button" class="btn btn-xs btn-ghost" data-formula-copy="' + esc(c.id) + '" title="কাঁচা LaTeX কপি করুন">' + icon('copy') + ' LaTeX কপি</button>' +
-        '</div>' +
-      '</article>';
-    }).join('');
+      html.push(
+        '<section class="formula-subject" aria-labelledby="fsub-' + sid + '">' +
+          '<div class="fs-head">' +
+            '<h3 id="fsub-' + sid + '">' + icon(SUBJECT_ICONS[sid] || 'book-open') + ' ' + esc(label) + '</h3>' +
+            '<div class="fs-head-chips"><span class="chip primary">' + icon('calculator') + ' ' + toBn(list.length) + ' সূত্র</span>' +
+              '<span class="chip">' + toBn(groups.length) + ' টপিক</span></div>' +
+          '</div>' +
+          (subj.intro ? '<p class="fs-intro">' + fText(subj.intro) + '</p>' : '') +
+          '<div class="formula-groups">' + groupsHtml + '</div>' +
+        '</section>'
+      );
+    });
+    grid.innerHTML = html.join('');
     typeset(grid);
     typesetFormulaBlocks(grid);
   }
@@ -2831,12 +3002,13 @@ body{font-size:16px}
         '<p>' + esc((F.meta && F.meta.subtitle) || '') + '</p></div>' +
       '</div>' +
       '<div class="notice" style="margin-bottom:14px"><span class="n-ico" aria-hidden="true">' + icon('pin') + '</span><span>' + esc((F.meta && F.meta.note) || '') + '</span></div>' +
+      formulaGuideHtml(F.meta) +
       '<div class="formula-toolbar">' +
         '<div class="pill-tabs" id="formula-pills" role="tablist" aria-label="সূত্রের বিষয়">' + pills + '</div>' +
-        '<div class="search-wrap" style="min-width:230px;flex:0 1 320px"><input type="search" id="formula-search" class="input" placeholder="সূত্র/নিয়ম খুঁজুন…" aria-label="সূত্র খুঁজুন" autocomplete="off" value="' + esc(state.formulaSearch) + '"></div>' +
+        '<div class="search-wrap" style="min-width:230px;flex:0 1 320px"><input type="search" id="formula-search" class="input" placeholder="সূত্র/প্রতীক/নিয়ম খুঁজুন…" aria-label="সূত্র খুঁজুন" autocomplete="off" value="' + esc(state.formulaSearch) + '"></div>' +
       '</div>' +
       '<div class="filter-meta" id="formula-meta" style="margin-top:-4px"></div>' +
-      '<div class="formula-grid" id="formula-grid"></div>';
+      '<div class="formula-sections" id="formula-grid"></div>';
 
     const search = root.querySelector('#formula-search');
     const onSearch = debounce(function () {
@@ -2876,6 +3048,8 @@ body{font-size:16px}
         }
       });
     }
+    const guideEl = root.querySelector('#formula-guide');
+    if (guideEl) typeset(guideEl);
     renderFormulaGrid();
   }
   // ============================================================

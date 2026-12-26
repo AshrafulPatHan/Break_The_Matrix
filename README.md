@@ -1,6 +1,6 @@
 ## Jagannath university Admission Suggestion
 - [JNU 26-25](analysis-24-26-ju-all.md)
-- [JNU Full](./Jnu/JNU-5yr-analysis.md)
+- [JNU 26-17](./Jnu/JNU-5yr-analysis.md)
 
 ## S.U.S.T Admission Suggestion
 - [SUST 26-25](sust-dk-review.md)
